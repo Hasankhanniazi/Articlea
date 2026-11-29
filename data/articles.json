@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T22:35:35.270Z",
+  "updatedAt": "2026-11-29T03:15:25.512Z",
   "articles": [
     {
       "title": "Match of the Day",
@@ -11,6 +11,398 @@
       "image": "https://ichef.bbci.co.uk/images/ic/1024x576/p0ppp681.jpg",
       "regions": [
         "GLOBAL"
+      ],
+      "subcategory": "Football"
+    },
+    {
+      "title": "Yemen crisis",
+      "url": "https://www.dawn.com/news/2047831/yemen-crisis",
+      "summary": "THE meeting between members of the Makkah alliance, which wrapped up in Islamabad on Friday, struck a cautious balance between expressing solidarity with Saudi Arabia, and highlighting the need for a peaceful resolution of regional disputes. This is understandable because while continuing attacks by Yemen’s Houthi Ansarallah group on the kingdom are a matter",
+      "publisher": "Dawn",
+      "category": "World News",
+      "publishedAt": "2026-11-29T03:11:25.000Z",
+      "image": "https://i.dawn.com/medium/2026/11/28145119e5ebec2.webp",
+      "regions": [
+        "PK",
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Legendary Space Opera Designer Reveals 46-Year Grudge Against Original Ending",
+      "url": "https://www.cbr.com/space-battleship-yamato-designer-original-ending-grudge/",
+      "summary": "The designer behind Be Forever Yamato: Rebel 3199 opens up about his decades-long grudge against the original film's controversial ending.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-11-29T03:00:22.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/space-battleship-yamato.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Movies"
+    },
+    {
+      "title": "5 Near-Perfect Open-World RPGs No One Ever Talks About",
+      "url": "https://www.cbr.com/near-perfect-open-world-rpgs-no-one-talks-about/",
+      "summary": "Open-world RPGs like Dread Delusion and Divinity II deserve more love.",
+      "publisher": "Comic Book Resources",
+      "category": "World News",
+      "publishedAt": "2026-11-29T03:00:22.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/10/example-of-one-of-the-enemies-players-can-fight-in-dread-delusion.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "World Affairs"
+    },
+    {
+      "title": "Fargo Goes Full Psycho in A&E’s 50-Episode Crime Thriller Series",
+      "url": "https://www.cbr.com/bates-motel-psycho-meets-fargo/",
+      "summary": "Some crime fans might not have realized that A&E's Bates Motel horror hit is a near-perfect Fargo replacement.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-11-29T03:00:22.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/norma-bates-vera-farmiga-turns-in-surprise-in-bates-motel.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "TV Shows"
+    },
+    {
+      "title": "Anya Taylor-Joy's Viking Epic is Headed to Peacock in Just 5 Days",
+      "url": "https://www.cbr.com/anya-taylor-joy-the-northman-viking-peacock-december-2026/",
+      "summary": "Anya Taylor-Joy's Viking action epic The Northman is moving to a new streaming home very soon.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-11-29T03:00:22.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/04/anya-taylor-joy-at-the-paris-fashion-week.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "TV Shows"
+    },
+    {
+      "title": "John Wick Confirms New Timeline for Sequel",
+      "url": "https://www.cbr.com/john-wick-confirms-new-timeline-for-sequel/",
+      "summary": "The upcoming animated prequel in the John Wick franchise, starring Keanu Reeves, will be the first film in the main series to be set in the past.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-11-29T03:00:22.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/12/keanu-reeves-in-john-wick-chapter-2.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Trade deficit with nine states widens by 26pc",
+      "url": "https://www.dawn.com/news/2047769/trade-deficit-with-nine-states-widens-by-26pc",
+      "summary": "ISLAMABAD: Pakistan’s trade deficit with nine regional countries widened by 25.99 per cent to $6.464 billion in the first quarter of FY 2026-27 from $5.131bn in the same period a year earlier. This reflects a contraction in Pakistan’s exports to regional markets, largely due to reduced shipments to Bangladesh, followed by Afghanistan and Sri Lanka. Trade wit",
+      "publisher": "Dawn",
+      "category": "World News",
+      "publishedAt": "2026-11-29T02:57:03.000Z",
+      "image": "https://i.dawn.com/large/2026/09/10074342cd83c5e.webp",
+      "regions": [
+        "PK"
+      ],
+      "subcategory": "Business"
+    },
+    {
+      "title": "Outdoor drone ban in Punjab extended for another month",
+      "url": "https://www.dawn.com/news/2047752/outdoor-drone-ban-in-punjab-extended-for-another-month",
+      "summary": "LAHORE: The Punjab home department has extended the ban on outdoor drone flights for 30 days across the province under Section 144(6) of the Code of Criminal Procedure, 1898. The order will remain in effect till Dec 26. According to the notification, the provincial government has imposed the restriction on outdoor drone use in view of security concerns. A li",
+      "publisher": "Dawn",
+      "category": "World News",
+      "publishedAt": "2026-11-29T02:56:50.000Z",
+      "image": "https://i.dawn.com/large/2026/02/25155724329979a.webp",
+      "regions": [
+        "PK"
+      ],
+      "subcategory": "Politics"
+    },
+    {
+      "title": "Victorian election 2026 live results: Greens leader says election result is ‘a fundamental reshaping of politics’; Socialists hail funding win",
+      "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
+      "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making Election",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-11-29T02:56:28.000Z",
+      "image": "https://i.guim.co.uk/img/media/6c96c44b5f5b60a7befa98a5def2c63ebdd7ba55/760_0_4037_3230/master/4037.jpg?width=140&quality=85&auto=format&fit=max&s=39085f0161da501d3b42f69b08a2a440",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Politics"
+    },
+    {
+      "title": "CM Bugti bans transport of oil in passenger buses",
+      "url": "https://www.dawn.com/news/2047762/cm-bugti-bans-transport-of-oil-in-passenger-buses",
+      "summary": "GWADAR: A high-level meeting chaired by Balochistan Chief Minister Mir Sarfraz Bugti in Gwadar decided to impose a complete ban on the transportation of Iranian oil in passenger buses operating on the Makran route. The meeting directed the authorities to take immediate and strict legal action against passenger buses and transport companies found violating th",
+      "publisher": "Dawn",
+      "category": "World News",
+      "publishedAt": "2026-11-29T02:52:55.000Z",
+      "image": "https://i.dawn.com/large/2025/12/130832063418d18.webp",
+      "regions": [
+        "PK"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Pakistan’s digital talent falls short of rising demand: World Bank",
+      "url": "https://www.dawn.com/news/2047758/pakistans-digital-talent-falls-short-of-rising-demand-world-bank",
+      "summary": "• Report finds talent pipeline weakest in AI, cloud computing, cybersecurity • Theory-heavy curricula, weak industry links, fragmented governance stall job entry • World Bank urges unified national standards, industry-linked internships, rural upskilling ISLAMABAD: Pakistan’s skills ecosystem has not kept pace with the evolving requirements of its digital ec",
+      "publisher": "Dawn",
+      "category": "Technology",
+      "publishedAt": "2026-11-29T02:47:41.000Z",
+      "image": "https://i.dawn.com/large/2021/06/60bb9e7b02deb.jpg",
+      "regions": [
+        "PK"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "10 Masterpiece Anime Better Than Naruto",
+      "url": "https://www.cbr.com/masterpiece-anime-better-than-naruto-list/",
+      "summary": "Naruto is a classic anime, but anime like Vinland Saga are even better.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-11-29T02:45:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/10/itachi-uchiha-with-a-determined-face-in-naruto-shippuden-1.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Anime"
+    },
+    {
+      "title": "‘N’ courts PPP for smooth sailing in parliament",
+      "url": "https://www.dawn.com/news/2047777/n-courts-ppp-for-smooth-sailing-in-parliament",
+      "summary": "• Dar-led delegation meets Bilawal ahead of NA, Senate sessions • PPP rules out blanket support for govt legislation, says it will assess bills on merit • Zardari meets Naqvi amid debate over referendum and new provinces • Bilawal phones Fazl to express ‘solidarity’ ISLAMABAD: Amid growing political tensions over calls for a referendum on the creation of new",
+      "publisher": "Dawn",
+      "category": "World News",
+      "publishedAt": "2026-11-29T02:41:50.000Z",
+      "image": "https://i.dawn.com/large/2026/11/2903050839ccf5a.webp",
+      "regions": [
+        "PK"
+      ],
+      "subcategory": "Politics"
+    },
+    {
+      "title": "Steven Spielberg's Beloved '80s Adventure Classic Returns to HBO Max Ahead of Long-Awaited Sequel",
+      "url": "https://www.cbr.com/the-goonies-hbo-max-december-2026/",
+      "summary": "This classic adventure film is coming to HBO Max on Dec. 1.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-11-29T02:30:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/06/steven-spielberg-disclosure-day-ny-premiere2.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "TV Shows"
+    },
+    {
+      "title": "7 Masterpiece Jurassic Park Games, Ranked",
+      "url": "https://www.cbr.com/jurassic-park-greatest-games-ranked/",
+      "summary": "From LEGO Jurassic World to Jurassic Park: Operation Genesis, these games bring the classic franchise to life.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-11-29T02:25:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/10/the-t-rex-in-front-of-the-upside-down-car-with-alan-grant-waving-a-flare-from-jurassic-park.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Greens could become Victoria’s official opposition, leader says, as party doubles its numbers",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing",
+      "summary": "Combined statewide vote of Greens and Victorian Socialists currently slightly higher than Labor and just below One Nation Live votes tracker, map and seat counts Victorian election 2026 live results: Liberals celebrate historic victory The leader of the Victorian Greens says her party could become the official opposition tasked with holding the Coalition acc",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-11-29T02:22:50.000Z",
+      "image": "https://i.guim.co.uk/img/media/d3fc38bfc028223ae73cdf2f8563163c5e45f90d/412_0_5040_4032/master/5040.jpg?width=140&quality=85&auto=format&fit=max&s=b31a49c6d2b9028dc5e0831490182c0e",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Politics"
+    },
+    {
+      "title": "ABC's 4-Part Sherlock Holmes-Style Crime Drama Is a Hit With Almost Half a Billion Views",
+      "url": "https://www.cbr.com/abc-will-trent-nielsen-charts-november-2026/",
+      "summary": "ABC's hit crime drama Will Trent is a streaming hit with almost half a billion views, and it comes just ahead of the Season 5 premiere in January.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-11-29T02:00:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/kevin-daniels-as-franklin-wilks-iantha-richardson-as-faith-mitchell-and-jake-mclaughlin-as-michael-ormewood-on-will-trent.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "TV Shows"
+    },
+    {
+      "title": "Disney+'s Forgotten Alien Sci-Fi Still Has the Best Final Scene of the Decade",
+      "url": "https://www.cbr.com/disney-plus-predator-badlands-best-sci-fi-final-scene/",
+      "summary": "The best sci-fi movie of the decade blended two exemplary franchises perfectly.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-11-29T02:00:12.000Z",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Movies"
+    },
+    {
+      "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
+      "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+      "summary": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing Taiwan’s ruling party secured its best result in a decade in Saturday’s local elections , doubling the number of constituencies it controls, in an outcome expected to anger Beijing. The Democratic Progressive party (DPP) won 10 of Taiwan’s 22 mayoral and county ma",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-11-29T01:41:18.000Z",
+      "image": "https://i.guim.co.uk/img/media/1f0eb7fd86d1d5b48750744f4d17758191b19de3/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=4f78362ca34c955940579c9c2a2263c6",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "No, you won't be able to kill the alien in Alien Isolation 2: 'You can't escape, you can't kill it'",
+      "url": "https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/",
+      "summary": "Making the alien despawn by glitching it through a wall doesn't count.",
+      "publisher": "PC Gamer",
+      "category": "Gaming",
+      "publishedAt": "2026-11-29T01:22:19.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/yM6Lf4QfCbZ9Mxw4vf84pG-1920-80.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "The Eminence in Shadow: Phantom Echoes Game to Launch on May 13",
+      "url": "https://www.animenewsnetwork.com/news/2026-11-28/the-eminence-in-shadow-phantom-echoes-game-to-launch-on-may-13/.244274",
+      "summary": "Game to run on PS5, Switch 2, PC",
+      "publisher": "Anime News Network",
+      "category": "Entertainment",
+      "publishedAt": "2026-11-29T00:45:45.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGD/youtube/dKYMMUQgzjU.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Pakistan still in grip of measles amid decline in global deaths",
+      "url": "https://www.dawn.com/news/2047753/pakistan-still-in-grip-of-measles-amid-decline-in-global-deaths",
+      "summary": "• Country ranks sixth globally with 8,201 confirmed cases from April to September • National tally logs 83 child deaths in Jan-May; Sindh leads fatalities • Bangladesh, Indonesia, Guatemala, India and Yemen also report high prevalence • WHO chief warns measles ‘does not forgive complacency’ WASHINGTON: Measles deaths worldwide have fallen to their lowest rec",
+      "publisher": "Dawn",
+      "category": "World News",
+      "publishedAt": "2026-11-29T00:23:49.000Z",
+      "image": "https://i.dawn.com/large/2026/11/2903043872e1bc9.webp",
+      "regions": [
+        "PK",
+        "GLOBAL"
+      ],
+      "subcategory": "World Affairs"
+    },
+    {
+      "title": "Car imports surge amid lack of clarity on auto policy",
+      "url": "https://www.dawn.com/news/2047770/car-imports-surge-amid-lack-of-clarity-on-auto-policy",
+      "summary": "KARACHI: Amid uncertainty over the delayed announcement and subsequent non-implementation of the new auto policy, buyers continued purchasing new and used cars, as well as locally assembled vehicles, pushing up imports of auto parts and completely built-up (CBU) units. Meanwhile, new entrants continued launching imported models before moving towards full-fle",
+      "publisher": "Dawn",
+      "category": "World News",
+      "publishedAt": "2026-11-29T00:23:19.000Z",
+      "image": "https://i.dawn.com/large/2026/07/201100475e9fb19.webp",
+      "regions": [
+        "PK"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Kinnow exports begin",
+      "url": "https://www.dawn.com/news/2047763/kinnow-exports-begin",
+      "summary": "LAHORE: The national citrus export season began last week following government authorisation and the issuance of clearance directives to airports, seaports and border crossings nationwide. Authorities have set a seasonal target of 200,000 tonnes of kinnow, expected to generate about $100 million in foreign exchange. According to Chaudhry Shoaib Ahmed Basra,",
+      "publisher": "Dawn",
+      "category": "World News",
+      "publishedAt": "2026-11-29T00:23:19.000Z",
+      "image": "https://i.dawn.com/large/2021/12/61ad90ee2ab79.jpg",
+      "regions": [
+        "PK",
+        "GLOBAL"
+      ],
+      "subcategory": "Politics"
+    },
+    {
+      "title": "Govt asked to allow private wheat imports",
+      "url": "https://www.dawn.com/news/2047765/govt-asked-to-allow-private-wheat-imports",
+      "summary": "HYDERABAD: A leader of the Federation of Pakistan Chambers of Commerce and Industry (FPCCI) has urged the government to allow private wheat imports alongside public procurement, warning that the shortage is too severe for the Trading Corporation of Pakistan to manage alone. Adeel Siddiqui, a member of the FPCCI Executive Committee from Hyderabad, said in a s",
+      "publisher": "Dawn",
+      "category": "World News",
+      "publishedAt": "2026-11-29T00:23:19.000Z",
+      "image": "https://i.dawn.com/large/2026/11/29024405937231e.webp",
+      "regions": [
+        "PK"
+      ],
+      "subcategory": "Politics"
+    },
+    {
+      "title": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks",
+      "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
+      "summary": "Fire department goes into earthquake mode and deploys teams from 106 stations to examine buildings for damage A magnitude 5 earthquake hit the area of Manhattan Beach, California , on Saturday morning, according to the United States Geological Survey (USGS), triggering more than 40 aftershocks. The Los Angeles fire department went into earthquake mode, deplo",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-11-29T00:12:00.000Z",
+      "image": "https://i.guim.co.uk/img/media/82dac316681460a479b8e7522214b9943af5da96/338_0_3975_3180/master/3975.jpg?width=140&quality=85&auto=format&fit=max&s=ac7c0f616f1decb14bfad634db2c0518",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Environment"
+    },
+    {
+      "title": "What Farke is doing right at Leeds United",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq7420v0ene3o",
+      "summary": "Kasper Schmeichel and Danny Murphy talk about how Daniel Farke has got Leeds United playing so well as they get another good win in the Premier League.",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-11-29T00:02:04.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/14b3/live/f6381960-eb87-11f1-a094-5fdc692f3e33.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Football"
+    },
+    {
+      "title": "How 'clever' Damsgaard picked apart Man Utd",
+      "url": "https://www.bbc.co.uk/sport/football/videos/crlyeqw8ve0lo",
+      "summary": "Danny Murphy and Kasper Schmeichel break down the starring role Mikkel Damsgaard played for Brentford in their 4-0 win at Manchester United in the Premier League.",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-11-29T00:02:01.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/41d7/live/de7ef2d0-eb87-11f1-99b6-a35a62fa4264.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Football"
+    },
+    {
+      "title": "Bondi hero Ahmed al-Ahmed awarded highest civilian bravery honour",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/29/bondi-hero-ahmed-al-ahmed-civilian-bravery-award-ntwnfb",
+      "summary": "Posthumous awards were also given to Boris and Sofia Gurman and Reuven Morrison, who died while intervening in the attack Get our breaking news email , free app or daily news podcast The hero who disarmed one of the Bondi beach gunmen has become just the sixth recipient of Australia’s highest civilian bravery honour. Ahmed al-Ahmed – who tackled one of the t",
+      "publisher": "The Guardian",
+      "category": "Entertainment",
+      "publishedAt": "2026-11-28T23:36:34.000Z",
+      "image": "https://i.guim.co.uk/img/media/bfe0553bc2ae2d65ef897b5b191015407d3ed4c4/683_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=8187f22d21def1ec154f68c0697095b7",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Real Madrid suffer shock home defeat by Alaves in La Liga as Bellingham sees red",
+      "url": "https://www.dawn.com/news/2047781/real-madrid-suffer-shock-home-defeat-by-alaves-in-la-liga-as-bellingham-sees-red",
+      "summary": "Real Madrid were stunned 2-1 by Deportivo Alaves in La Liga on Saturday as their 10-game winning run in all competitions ended with their first home defeat this season, and Jude Bellingham was sent off. Toni Martinez scored in the first half, and Angel Perez struck in the second before Kylian Mbappe pulled a goal back. Bellingham was dismissed after picking",
+      "publisher": "Dawn",
+      "category": "Sports",
+      "publishedAt": "2026-11-28T23:07:33.000Z",
+      "image": "https://i.dawn.com/large/2026/11/290403370518f01.webp",
+      "regions": [
+        "PK"
       ],
       "subcategory": "Football"
     },
@@ -78,19 +470,6 @@
         "GLOBAL"
       ],
       "subcategory": "Anime"
-    },
-    {
-      "title": "Victorian election 2026 live results: Labor counts cost as Jess Wilson celebrates historic Liberal victory",
-      "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
-      "summary": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making Election",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "publishedAt": "2026-11-28T22:15:08.000Z",
-      "image": "https://i.guim.co.uk/img/media/23f4bde596676162f0b63e32153df4dc732bbdc9/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=c679bf1b04f1975e323854003ae7d4ec",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Politics"
     },
     {
       "title": "Kate Beckinsale's R-Rated Action Movie That Launched a 5-Film Franchise Is Free to Stream in Just 3 Days",
@@ -275,6 +654,19 @@
       "subcategory": "World Affairs"
     },
     {
+      "title": "Saudis intercept more Houthi ballistic missile attacks",
+      "url": "https://www.nation.com.pk/29-Nov-2026/saudis-intercept-houthi-ballistic-missile-attacks",
+      "summary": "RIYADH/ SANAA - Saudi Air Defences intercepted and destroyed a cruise missile launched by the terrorist Houthi militia toward the Riyadh region, Maj.",
+      "publisher": "The Nation",
+      "category": "World News",
+      "publishedAt": "2026-11-28T20:34:00.000Z",
+      "image": "https://www.nation.com.pk/epaper_image/medium/2026-11-29/Lahore/epaper_img_1795919313.jpg",
+      "regions": [
+        "PK"
+      ],
+      "subcategory": "Conflicts"
+    },
+    {
       "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
       "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
       "summary": "Likud leader, who is fighting for political survival, offered to rotate Israeli premiership with main rival Israeli premiership hopeful Gadi Eisenkot on Saturday invited Benjamin Netanyahu to immediate talks after the caretaker prime minister, who is fighting for political survival, suggested a unity government with a rotation deal for the top job. Netanyahu",
@@ -444,19 +836,6 @@
       "subcategory": "World Affairs"
     },
     {
-      "title": "Magnitude 5 earthquake hits Los Angeles area",
-      "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
-      "summary": "Fire department goes into earthquake mode and deploys teams from 106 stations to examine buildings for damage A magnitude 5 earthquake hit the area of Manhattan Beach, California , on Saturday morning, according to the United States Geological Survey (USGS). There were no immediate reports of injuries or damage. The Los Angeles fire department went into eart",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "publishedAt": "2026-11-28T18:29:42.000Z",
-      "image": "https://i.guim.co.uk/img/media/39160b0d2f12e4c4ba134bb0a041f0c388509e69/639_0_4475_3580/master/4475.jpg?width=140&quality=85&auto=format&fit=max&s=991a6c28433f1f782850c6c57a366599",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Environment"
-    },
-    {
       "title": "GTA 6 money glitch earns you $1M in 5 minutes, but it's so easy it'll probably be fixed soon",
       "url": "https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/",
       "summary": "Try it while you can.",
@@ -585,19 +964,6 @@
         "GLOBAL"
       ],
       "subcategory": "Football"
-    },
-    {
-      "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
-      "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
-      "summary": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing Taiwan’s ruling party secured its best result in a decade in Saturday’s local elections , doubling the number of constituencies it controls, in an outcome expected to anger Beijing. The Democratic Progressive party (DPP) won 10 of Taiwan’s 22 mayoral and county ma",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "publishedAt": "2026-11-28T17:39:53.000Z",
-      "image": "https://i.guim.co.uk/img/media/1f0eb7fd86d1d5b48750744f4d17758191b19de3/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=4f78362ca34c955940579c9c2a2263c6",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
     },
     {
       "title": "At risk of losing power, Netanyahu makes long-shot unity appeal to rival Eisenkot",
@@ -64808,369 +65174,6 @@
         "GLOBAL"
       ],
       "subcategory": "Politics"
-    },
-    {
-      "title": "Mississippi Democrat flips US Senate seat in stunning upset",
-      "url": "https://arynews.tv/mississippi-democrat-flips-us-senate-seat-stunning-upset",
-      "summary": "Mississippi Democrat flips US Senate seat in stunning upset",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-11-12T05:38:45.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/US-Senate.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": "Politics"
-    },
-    {
-      "title": "Beau Lamarre-Condon says he was diagnosed with cancer by naturopath but doesn’t recall which one, trial hears",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/12/beau-lamarre-condon-jesse-baird-phone-murder-trial-ntwnfb",
-      "summary": "Former police officer questioned about Instagram message he asked friend to send to Jessie Baird referencing ‘cancerous tumour’ Get our breaking news email , free app or daily news podcast Beau Lamarre-Condon has claimed in court that he was diagnosed with cancer by a naturopath and has been questioned about a post-breakup message to Jesse Baird where he ref",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "publishedAt": "2026-11-12T05:38:27.000Z",
-      "image": "https://i.guim.co.uk/img/media/69a781da23f48b2cde91996a93de7520bc4ee220/516_503_2306_1845/master/2306.jpg?width=140&quality=85&auto=format&fit=max&s=44c734af5ce7f77b7461e525a37c0f06",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Terrorist attack on police station in D.I. Khan foiled",
-      "url": "https://arynews.tv/terrorist-attack-on-police-station-in-d-i-khan-foiled",
-      "summary": "Terrorist attack on police station in D.I. Khan foiled",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-11-12T05:36:04.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/10/KP-police.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "President, PM condole martyrdom of 10 policemen in Kohat, vow to continue fight against terrorism",
-      "url": "https://www.dawn.com/news/2044005/president-pm-condole-martyrdom-of-10-policemen-in-kohat-vow-to-continue-fight-against-terrorism",
-      "summary": "President Asif Ali Zardari and Prime Minister Shehbaz Sharif on Thursday expressed grief over the martyrdom of 10 police personnel in a terrorist attack on a police team in Khyber Pakhtunkhwa’s Kohat district. Eighteen terrorists were killed and 10 police personnel were martyred on Wednesday when a police team came under attack while returning from an operat",
-      "publisher": "Dawn",
-      "category": "World News",
-      "publishedAt": "2026-11-12T05:27:54.000Z",
-      "image": "https://i.dawn.com/large/2026/08/2113010650d2d45.webp",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": "Politics"
-    },
-    {
-      "title": "Transport fares slashed following petrol and diesel price cuts",
-      "url": "https://arynews.tv/transport-fares-slashed-following-petrol-and-diesel-price-cuts",
-      "summary": "Transport fares slashed following petrol and diesel price cuts",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-11-12T05:04:09.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Trnasport-fares-fuel-prices.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "PPP has no objection to creation of new provinces, except in Sindh: CM Murad",
-      "url": "https://www.dawn.com/news/2043859/ppp-has-no-objection-to-creation-of-new-provinces-except-in-sindh-cm-murad",
-      "summary": "THATTA: Chief Minister Syed Murad Ali Shah said on Wednesday that, except for Sindh, the Pakistan Peoples Party (PPP) had no objection to the creation of new provinces in other parts of the country if their people so desired. He said this while talking to the media after attending the urs of Pir Syed Ghulam Jilani Shah Jilani in Makli on Wednesday evening. H",
-      "publisher": "Dawn",
-      "category": "World News",
-      "publishedAt": "2026-11-12T04:58:45.000Z",
-      "image": "https://i.dawn.com/large/2026/11/12095451e24425a.webp",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Mike Myers Confirms Austin Powers 4 Is Happening With Smashing Update on Long-Awaited Sequel",
-      "url": "https://www.cbr.com/austin-powers-4-script-mike-myers/",
-      "summary": "Mike Myers officially confirms that Austin Powers 4 is finally happening.",
-      "publisher": "Comic Book Resources",
-      "category": "Entertainment",
-      "publishedAt": "2026-11-12T04:55:35.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/goldmember.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "4 Forgotten SNES Games That Aged Like Fine Wine",
-      "url": "https://www.cbr.com/best-forgotten-snes-games-hold-up-today/",
-      "summary": "The SNES is home to some of the most loved video games ever made, but there are also some underrated gems that still hold up today.",
-      "publisher": "Comic Book Resources",
-      "category": "Gaming",
-      "publishedAt": "2026-11-12T04:45:12.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/01/featured-image-art-1.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Wales' James warns of Norwegian revenge in Oslo",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c623jl1kenvyo",
-      "summary": "Winger Dan James says Wales proved a point when they beat Norway – but is wary Erling Haaland's team will now want to do the same to them.",
-      "publisher": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-11-12T04:32:42.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/cc28/live/64a5da40-ddeb-11f1-9204-cdcddf7d901c.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Football"
-    },
-    {
-      "title": "Dollar rises to 19-month high",
-      "url": "https://arynews.tv/dollar-rises-to-19-month-high-12-november-2026",
-      "summary": "Dollar rises to 19-month high",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-11-12T04:31:54.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/07/ARY-1200-x-675-px-70.png",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Netflix's 8-Episode Supernatural Fantasy Is Still 1 of TV's Greatest Book Adaptations",
-      "url": "https://www.cbr.com/netflix-lockwood-and-co-best-fantasy-book-adaptation-ever/",
-      "summary": "Netflix's Lockwood & Co. is a must-watch supernatural adaptation that pays homage to the original book series while creating captivating characters.",
-      "publisher": "Comic Book Resources",
-      "category": "Entertainment",
-      "publishedAt": "2026-11-12T04:30:12.000Z",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "TV Shows"
-    },
-    {
-      "title": "10 Hilarious Calvin and Hobbes Comics With Pop Culture References",
-      "url": "https://www.cbr.com/best-calvin-and-hobbes-comics-pop-culture-references/",
-      "summary": "Calvin and Hobbes may follow a six-year-old boy and his stuffed tiger, but that doesn't stop it from including dozens of pop culture references.",
-      "publisher": "Comic Book Resources",
-      "category": "Entertainment",
-      "publishedAt": "2026-11-12T04:30:12.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/06/the-best-calvin-and-hobbes-comics-with-pop-culture-references.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Comics"
-    },
-    {
-      "title": "Robert Englund Officially Starts Shooting Sequel 25-Year-Old Horror Cult Classic",
-      "url": "https://www.cbr.com/behind-the-mask-the-rise-of-leslie-vernon-sequel-filming/",
-      "summary": "With Freddy Krueger behind him, Robert Englund is returning to another slasher franchise.",
-      "publisher": "Comic Book Resources",
-      "category": "Entertainment",
-      "publishedAt": "2026-11-12T04:18:14.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/04/robert-englund-behind-the-mask-the-rise-of-leslie-vernon.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "BJP accuses Sonia Gandhi of ‘camouflaging Congress sins’ in memoir",
-      "url": "https://www.dawn.com/news/2043967/bjp-accuses-sonia-gandhi-of-camouflaging-congress-sins-in-memoir",
-      "summary": "NEW DELHI: India’s ruling Bharatiya Janata Party has accused opposition leader Sonia Gandhi of whitewashing historical wrongs by her Congress party in a memoir, sparking a new faceoff between the two sides ahead of key state elections. Congress party leaders have in turn accused Prime Minister Narendra Modi’s BJP of trying to create a spectacle and give the",
-      "publisher": "Dawn",
-      "category": "World News",
-      "publishedAt": "2026-11-12T04:17:44.000Z",
-      "image": "https://i.dawn.com/large/2022/07/62da2c45d90e6.png",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Politics"
-    },
-    {
-      "title": "Oil prices drop more than $1 as hopes for Iran, Ukraine peace talks pressure markets",
-      "url": "https://arynews.tv/oil-prices-drop-more-than-1-amid-iran-ukraine-peace-talks",
-      "summary": "Oil prices drop more than $1 as hopes for Iran, Ukraine peace talks pressure markets",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-11-12T04:15:58.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/09/Oil-prices-fall-Iran-war.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Business"
-    },
-    {
-      "title": "10 Best N64 Games That Still Hold Up Today",
-      "url": "https://www.cbr.com/throwback-n64-games-masterpieces-aged-best-list/",
-      "summary": "The greatest N64 games, like Perfect Dark, are just as good now as they were in the '90s and early 2000s.",
-      "publisher": "Comic Book Resources",
-      "category": "Entertainment",
-      "publishedAt": "2026-11-12T04:15:12.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/11/n64-with-games-and-coca-cola-bottle.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Transformers Reveals Massive New 256-Page G1 Release From Original G1 Designer",
-      "url": "https://www.cbr.com/transformers-kojin-ono-history-release/",
-      "summary": "A new book promises to look back at the development of TakaraTomy's Transformers figures through the lens of a designer who was there for it all.",
-      "publisher": "Comic Book Resources",
-      "category": "Entertainment",
-      "publishedAt": "2026-11-12T04:10:11.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/09/hasbro-updates-transformers-with-brand-s-most-unique-trademark-more-than-40-years-on.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Famed ship SS United States deliberately sunk off Florida coast to become a reef",
-      "url": "https://www.bbc.co.uk/news/articles/c3x298n87rn2o",
-      "summary": "Activists wanted the historic liner to be turned into a museum, but it will instead become the world's largest artificial ocean reef.",
-      "publisher": "BBC World News",
-      "category": "World News",
-      "publishedAt": "2026-11-12T04:03:13.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5661/live/7c6e9130-ddeb-11f1-9204-cdcddf7d901c.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "World Affairs"
-    },
-    {
-      "title": "Nvidia board weighs Jensen Huang’s future amid allegations of affairs",
-      "url": "https://arynews.tv/nvidia-board-weighs-jensen-huangs-future-amid-affair-allegations",
-      "summary": "Nvidia board weighs Jensen Huang’s future amid allegations of affairs",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-11-12T03:59:09.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/NVIDIA-CEO.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Rei Mikamoto Ends Blood Friend Manga in December",
-      "url": "https://www.animenewsnetwork.com/news/2026-11-11/rei-mikamoto-ends-blood-friend-manga-in-december/.243738",
-      "summary": "Series debuted in December 2025",
-      "publisher": "Anime News Network",
-      "category": "Entertainment",
-      "publishedAt": "2026-11-12T03:52:30.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJA/cms/news.10/243738/91qy4sapjtl.sl1500.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Manga"
-    },
-    {
-      "title": "Scott Colom claims victory as he addresses supporters in Mississippi following his historic Senate victory – as it happened",
-      "url": "https://www.theguardian.com/us-news/live/2026/nov/11/donald-trump-pete-hegseth-impeachment-democrats-republicans-arlington-latest-news-updates",
-      "summary": "Colom beat Republican Cindy Hyde-Smith after race was called eight days after midterm election day Democrat Scott Colom wins race for US Senate in Mississippi How Colom won deep-red Mississippi with little help from Democrats Sign up for the US Breaking News email Some Democrats, out of the 11 who missed the key procedural vote on Tuesday to impeach Pete Heg",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "publishedAt": "2026-11-12T03:46:55.000Z",
-      "image": "https://i.guim.co.uk/img/media/94dc17433aba4186d1d5c3aeaa90b0a28a0a1ded/865_0_4664_3732/master/4664.jpg?width=140&quality=85&auto=format&fit=max&s=67df36ccb42b19c4f756517bdbc5196e",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Politics"
-    },
-    {
-      "title": "Duel Masters GT Manga's Part 3 Ends",
-      "url": "https://www.animenewsnetwork.com/news/2026-11-11/duel-masters-gt-manga-part-3-ends/.243737",
-      "summary": "3rd part launched on August 12",
-      "publisher": "Anime News Network",
-      "category": "Entertainment",
-      "publishedAt": "2026-11-12T03:43:38.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG8/cms/news.9/240533/duelmastersgt3.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Manga"
-    },
-    {
-      "title": "Tsugumi Project Anime Reveals January 2027 Premiere",
-      "url": "https://www.animenewsnetwork.com/news/2026-11-11/tsugumi-project-anime-reveals-january-2027-premiere/.243744",
-      "summary": "New visual also unveiled",
-      "publisher": "Anime News Network",
-      "category": "Entertainment",
-      "publishedAt": "2026-11-12T03:38:17.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gED/cms/news.10/243744/tsugumiproject-kv2.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Anime"
-    },
-    {
-      "title": "The Seven Knights of the Marronnier Kingdom Anime Casts Yūsuke Kobayashi",
-      "url": "https://www.animenewsnetwork.com/news/2026-11-11/the-seven-knights-of-the-marronnier-kingdom-anime-casts-yusuke-kobayashi/.243743",
-      "summary": "Yūsuke plays \"mysterious boy\" debuting in episode 7 on Saturday",
-      "publisher": "Anime News Network",
-      "category": "Entertainment",
-      "publishedAt": "2026-11-12T03:34:25.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEG/cms/news.10/243743/marronnieranime-ep7-00001.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Anime"
-    },
-    {
-      "title": "5 Most Unwatchable Classic 2010s Anime",
-      "url": "https://www.cbr.com/most-unwatchable-classic-2010s-anime-list/",
-      "summary": "Anime like Tokyo Ghoul were hits when they aired in the 2010s, but they're much harder to watch today.",
-      "publisher": "Comic Book Resources",
-      "category": "Entertainment",
-      "publishedAt": "2026-11-12T03:15:12.000Z",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/10/attack-on-titan-season-1-review.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Anime"
-    },
-    {
-      "title": "External sector turning points",
-      "url": "https://www.dawn.com/news/2043974/external-sector-turning-points",
-      "summary": "THE slight increase in workers’ remittances reported for October prompted a host of questions directed to me. Here are the responses. The rise is too small to matter. In fact, it falls far short of what it needs to be to serve its purpose: helping plug the trade deficit. There is no reason in the world for celebration based on one data outturn. What matters",
-      "publisher": "Dawn",
-      "category": "World News",
-      "publishedAt": "2026-11-12T03:12:41.000Z",
-      "image": "https://i.dawn.com/large/2025/10/68dde55226d0b.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Welsh & Shedar Anime Launches Webtoon",
-      "url": "https://www.animenewsnetwork.com/news/2026-11-11/welsh-and-shedar-anime-launches-webtoon/.243736",
-      "summary": "12-episode webtoon features multiple artists",
-      "publisher": "Anime News Network",
-      "category": "Entertainment",
-      "publishedAt": "2026-11-12T03:10:20.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHB/cms/news.10/243736/unnamed.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Manga"
-    },
-    {
-      "title": "Historic US ocean liner sinks near Florida to become world’s largest artificial reef",
-      "url": "https://www.theguardian.com/us-news/2026/nov/11/ss-united-states-sinks-florida-reef",
-      "summary": "SS United States, which set transatlantic speed record during maiden voyage in 1952, is sunk off coast of Destin The historic SS United States has reached the end of its journey at sea, sinking Wednesday off the coast of Destin, Florida, where it will begin a new life underwater as an artificial reef. The nearly 1,000ft American-made vessel, once the fastest",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "publishedAt": "2026-11-12T03:07:16.000Z",
-      "image": "https://i.guim.co.uk/img/media/8fd60b61479519c751873c078dc512af7092ed65/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=9c566e41195cc25e767c4ccf33bd91b5",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "World Affairs"
     }
   ]
 }
