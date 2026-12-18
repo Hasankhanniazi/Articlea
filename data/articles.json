@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:42:32.057Z",
+  "updatedAt": "2026-12-18T20:28:13.056Z",
   "articles": [
     {
       "title": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
@@ -11,6 +11,932 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/506c/live/e4fce9c0-f341-11f1-99a1-253766e7ad8b.jpg",
       "regions": [
         "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o",
+      "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
+      "publisher": "BBC World News",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-18T20:23:54.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Luigi Mangione sentencing updates: Brian Thompson’s family gives emotional impact statements - live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
+      "summary": "Mangione faces a potential life sentence after he pleaded guilty to federal stalking charges Mangione to be sentenced in Manhattan at the Manhattan courthouse Luigi Mangione is expected to wear normal attire to court rather than jail garb. Continue reading...",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-18T20:19:07.000Z",
+      "image": "https://i.guim.co.uk/img/media/7df582b882ca12ff992d390e68810bede4b6591f/333_0_3180_2544/master/3180.jpg?width=140&quality=85&auto=format&fit=max&s=6357bd20d7d83992b2f11b4fdc867643",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "7 Anime Released Since 2020 That Are 10/10 Masterpieces",
+      "url": "https://www.cbr.com/best-masterpiece-anime-since-2020/",
+      "summary": "The 2020s are more than half over, but there are already flawless anime like Dandadan and Frieren that have helped define the decade.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-18T20:15:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/anime-since-the-2020s-collage-with-maomao-jjk-and-frieren.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Anime"
+    },
+    {
+      "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko",
+      "summary": "BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-18T20:14:31.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/850c/live/0ad2b970-fb00-11f1-ab45-c5c33df3b5a5.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Football"
+    },
+    {
+      "title": "Los Angeles container port set to break volume record after US-China trade truce",
+      "url": "https://arynews.tv/los-angeles-container-port-set-to-break-volume-record-after-us-china-trade-truce",
+      "summary": "Los Angeles container port set to break volume record after US-China trade truce",
+      "publisher": "ARY News",
+      "category": "World News",
+      "publishedAt": "2026-12-18T20:13:13.000Z",
+      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/Los-Angeles-container.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Business"
+    },
+    {
+      "title": "Trump’s Epstein bill veto was ‘worst thing he could have done for country, party and himself’, says critic Thomas Massie – US politics live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
+      "summary": "Outgoing congressman, who co-sponsored the legislation, says Trump ‘came out looking horrible’; survivors begin applications to force release of more files Sign up for the Breaking News US email Further to my last post, the House ethics committee said it had examined bank records that showed Cory Mills making a series of deposits at ATMs, “frequently made wi",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-18T20:11:08.000Z",
+      "image": "https://i.guim.co.uk/img/media/efeff617e2b1df899f811923c662adb9eb28409d/372_0_3724_2979/master/3724.jpg?width=140&quality=85&auto=format&fit=max&s=ac642219abf52cc2e6e21e3735d2f097",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Politics"
+    },
+    {
+      "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+      "summary": "Filimon Ghirmay had sought refuge in the US after fleeing and despite being granted protection against removal, was deported An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts said Friday. The development comes despite a US judge ruling h",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-18T20:06:26.000Z",
+      "image": "https://i.guim.co.uk/img/media/7ed364a2f3e83f4e855b77a14807ebc4f3a06742/336_0_3363_2691/master/3363.jpg?width=140&quality=85&auto=format&fit=max&s=d19c72aad785e1a8dea0d253c95520d3",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "World Affairs"
+    },
+    {
+      "title": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
+      "url": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
+      "summary": "Fly before you buy.",
+      "publisher": "PC Gamer",
+      "category": "Gaming",
+      "publishedAt": "2026-12-18T20:04:21.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/WHdkAPeoAzjZ8eHf9DwXG4-1920-80.png",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "PC Gaming"
+    },
+    {
+      "title": "Taylor Sheridan's Returning Thriller Series Hits a Rare Milestone Only Yellowstone Has Reached",
+      "url": "https://www.cbr.com/taylor-sheridan-mayor-of-kingstown-yellowstone-milestone/",
+      "summary": "Taylor Sheridan's standalone crime thriller Mayor of Kingstown will join Yellowstone's exclusive company in 2027.",
+      "publisher": "Comic Book Resources",
+      "category": "World News",
+      "publishedAt": "2026-12-18T20:00:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/kevin-costner-as-john-dutton-in-yellowstone.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Business"
+    },
+    {
+      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o",
+      "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+      "publisher": "BBC World News",
+      "category": "World News",
+      "publishedAt": "2026-12-18T19:57:35.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ddbe/live/feea8d00-fb17-11f1-ba4c-1bc97b323afe.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "World Affairs"
+    },
+    {
+      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo",
+      "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+      "publisher": "BBC World News",
+      "category": "World News",
+      "publishedAt": "2026-12-18T19:55:02.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Matlock Season 3 Trailer Reveals First Look at CBS Drama's New Era After Series Reset",
+      "url": "https://www.cbr.com/matlock-season-3-trailer/",
+      "summary": "Kathy Bates returns to Matlock, but with big changes.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-18T19:50:28.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/matlock-season-3-cast.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "TV Shows"
+    },
+    {
+      "title": "Hundreds attend funeral of Jacky Jie Cai Liang as family calls for love, not hate",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/jacky-jie-cai-liang-funeral-new-york-city",
+      "summary": "Residents, elected officials and Liang’s family from China pay respects to chef killed by youths in subway attack Hundreds of Brooklyn residents, visitors from across the country and political and religious leaders paid their respects to the family of Jacky Jie Cai Liang at a Friday funeral service for the 42-year-old chef killed in a subway attack by three",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-18T19:47:34.000Z",
+      "image": "https://i.guim.co.uk/img/media/5b498e9d22b9d600b4c7c87d8fbfbe8e149f2036/499_0_2501_2000/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=244847e6192e837b52501d5c18183b15",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "“A Holiday Miracle” - Dispatch Switch Versions Will Have Censorship Removed",
+      "url": "https://www.cbr.com/dispatch-switch-2-censorship-removal/",
+      "summary": "Superhero narrative adventure Dispatch came to Switch and Switch 2 with various scenes censored, but the developers are working on a fix.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-18T19:42:30.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/dispatch-robert-mandy.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Comics"
+    },
+    {
+      "title": "Woman in life-threatening condition after injury on ride at Glasgow indoor carnival",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
+      "summary": "Two others also in hospital after incident at Scottish Event Campus where Irn-Bru Carnival was taking place A woman is in a life-threatening condition after being injured on a ride at an indoor carnival in Glasgow. A nine-year-old girl and another woman are also in hospital after the incident at the Irn-Bru Carnival on Friday. Continue reading...",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-18T19:39:25.000Z",
+      "image": "https://i.guim.co.uk/img/media/d22190e6b42d6a2b4643fc66905eac019100c636/66_260_4825_3860/master/4825.jpg?width=140&quality=85&auto=format&fit=max&s=0a134d174f9944673a277e922b053dfc",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+      "summary": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind. We must slow AI development – now A leading researcher in Google’s elite artificial intelligence division has resigned with a warning that the industry could trigger an “AI Chernobyl”. Neel Nanda said he",
+      "publisher": "The Guardian",
+      "category": "Technology",
+      "publishedAt": "2026-12-18T19:37:05.000Z",
+      "image": "https://i.guim.co.uk/img/media/f9e7e92c7afc213ee5f07553302bd0c680f2720b/0_0_3331_2666/master/3331.jpg?width=140&quality=85&auto=format&fit=max&s=534a4116ff23636a52d743808193e31a",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Artificial Intelligence"
+    },
+    {
+      "title": "Taylor Sheridan's New Crime Thriller Gets Unfortunate Verdict From Critics",
+      "url": "https://www.cbr.com/frisco-king-paramount-plus-rotten-tomatoes-score/",
+      "summary": "Frisco King gets mixed reviews from critics.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-18T19:24:24.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/09/frisco-king-season-1-samuel-l-jackson3.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+      "summary": "Flooding caused by the climate phenomenon has also displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño. The climate phenomenon, in which the east",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-18T19:23:13.000Z",
+      "image": "https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=140&quality=85&auto=format&fit=max&s=69ef1a554613e00e2fc44d16e974d08e",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Environment"
+    },
+    {
+      "title": "Eleven former officials sue Trump administration for revoking security clearances",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/trump-administration-security-clearances-lawsuit",
+      "summary": "Officials, most of them senior ex-CIA officers, claim ‘adverse actions’ were undertaken solely for ‘political retribution’ Eleven former intelligence and military officials – including a former secretary of the US air force – are suing the Trump administration for revoking their security clearances, claiming they were singled out for “political retribution.”",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-18T19:21:16.000Z",
+      "image": "https://i.guim.co.uk/img/media/8aa6d991ba4776951bf93cdd1b8b3df2dd72487d/126_0_3781_3024/master/3781.jpg?width=140&quality=85&auto=format&fit=max&s=6d5b2fe3e700de04ebabd290c9b8d4c9",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Politics"
+    },
+    {
+      "title": "Congress demands apology from Modi over claim he wore calfskin shoes",
+      "url": "https://arynews.tv/narendra-modi-faces-criticism-over-shoe-controversy",
+      "summary": "Congress demands apology from Modi over claim he wore calfskin shoes",
+      "publisher": "ARY News",
+      "category": "World News",
+      "publishedAt": "2026-12-18T19:20:32.000Z",
+      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/10/Narendra-Modi.jpg",
+      "regions": [
+        "PK"
+      ],
+      "subcategory": "Politics"
+    },
+    {
+      "title": "First-edition copy of Copernicus’s landmark 1543 book found 30 years after being stolen",
+      "url": "https://www.theguardian.com/books/2026/dec/18/copernicus-first-edition-book-found",
+      "summary": "On the Revolutions of the Heavenly Spheres recovered in London after allegedly being smuggled from Poland in 1998 A first-edition copy of Nicolaus Copernicus’s 1543 masterpiece that first argued that the Earth orbits the sun and not the other way round has been recovered thanks to a London rare book dealer nearly 30 years after it was stolen from a Polish re",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-18T19:16:22.000Z",
+      "image": "https://i.guim.co.uk/img/media/c23b9a740d99fd3d4df4b05aa442b9092adefc72/0_741_3600_2879/master/3600.jpg?width=140&quality=85&auto=format&fit=max&s=42d02f58de6cfd6bd49c38a682692a0c",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Greatest Dragon Ball Z Sagas, Ranked Once and for All",
+      "url": "https://www.cbr.com/greatest-dragon-ball-z-sagas-ranked/",
+      "summary": "These six legendary Dragon Ball Z sagas helped define the franchise and cement its place in anime history.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-18T19:15:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/07/gohan-vs-cell-battle-in-dragon-ball-z.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Anime"
+    },
+    {
+      "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+      "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+      "summary": "Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to the exiled Tibetan spiritual leader Early screenings in China of Dune: Part Three have reportedly been cancelled after the film’s costume designer cited the Dalai Lama as an inspiration. China’s Film Bureau, the regulatory body overseeing its film indus",
+      "publisher": "The Guardian",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-18T19:13:43.000Z",
+      "image": "https://i.guim.co.uk/img/media/95a2e76347b385597fbfdc7c540ecf7d4e26db32/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=f9e3951d8080211898452498b91332a6",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Movies"
+    },
+    {
+      "title": "Dune 3 Suffers Opening-Day Box Office Setback With Key Overseas Release Canceled",
+      "url": "https://www.cbr.com/dune-3-opening-day-box-office/",
+      "summary": "Dune 3's Chinese release is at risk.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-18T19:13:03.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/timothee-chalamet-as-paul-atreides-in-dune-part-three.jpeg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Movies"
+    },
+    {
+      "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o",
+      "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
+      "publisher": "BBC World News",
+      "category": "World News",
+      "publishedAt": "2026-12-18T19:09:26.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4b91/live/e2ad5c60-fb00-11f1-ab45-c5c33df3b5a5.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Morgan Freeman's 99-Minute Time-Travel Thriller Is a Global Streaming Hit 3 Years Later",
+      "url": "https://www.cbr.com/57-seconds-sci-fi-thriller-prime-video-success-december-2026/",
+      "summary": "Morgan Freeman's 2023 sci-fi thriller, 57 Seconds, is one of the most-watched movies in the world.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-18T19:00:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/morgan-freeman-as-anton-burrell-in-57-seconds.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Japan's 10 Most Anticipated Anime of Winter 2027, Officially Ranked",
+      "url": "https://www.cbr.com/japan-most-anticipated-winter-2027-anime-ranked/",
+      "summary": "Sakamoto Days and Mashle lost first place to a surprise two-way tie in the Winter 2027 anime rankings.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-18T19:00:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/weekly_shonen_jump_issue_4_5_2024.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Anime"
+    },
+    {
+      "title": "Marvel Officially Reveals Doctor Doom's Terrifying New Design",
+      "url": "https://www.cbr.com/marvel-doctor-doom-midnight-fantastic-four-character-design/",
+      "summary": "Marvel is unleashing a terrifying new version of Doctor Doom that's ready to get vengeance on the Fantastic Four.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-18T19:00:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/09/doctor-doom-on-the-poster-for-avengers-doomsday.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "SBP brings 550 datasets from 170 agencies under one digital platform",
+      "url": "https://arynews.tv/state-bank-of-pakistan-launches-new-data-platform",
+      "summary": "SBP brings 550 datasets from 170 agencies under one digital platform",
+      "publisher": "ARY News",
+      "category": "Technology",
+      "publishedAt": "2026-12-18T18:53:27.000Z",
+      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/State-Bank-of-Pakistan.jpg",
+      "regions": [
+        "PK"
+      ],
+      "subcategory": "Apps & Software"
+    },
+    {
+      "title": "Reko Diq attack probe reaches next stage as Pakistan prepares dossier for foreign missions",
+      "url": "https://arynews.tv/pakistan-to-share-reko-diq-attack-dossier-with-foreign-missions",
+      "summary": "Reko Diq attack probe reaches next stage as Pakistan prepares dossier for foreign missions",
+      "publisher": "ARY News",
+      "category": "World News",
+      "publishedAt": "2026-12-18T18:41:18.000Z",
+      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Chagai.jpg",
+      "regions": [
+        "PK",
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "publisher": "BBC World News",
+      "category": "World News",
+      "publishedAt": "2026-12-18T18:22:59.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover",
+      "url": "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/",
+      "summary": "Epic hasn't said what kind of issue, whether technical or administrative, has created the problem.",
+      "publisher": "PC Gamer",
+      "category": "Gaming",
+      "publishedAt": "2026-12-18T18:10:17.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/ZrV4Hm6F2BXLbVX54J3eTh-1920-80.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Game Releases"
+    },
+    {
+      "title": "007 will return - James Bond game sequel revealed to be in the works",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o",
+      "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
+      "publisher": "BBC Technology",
+      "category": "Technology",
+      "publishedAt": "2026-12-18T18:08:57.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3b09/live/dc90f4b0-fb0d-11f1-a65e-c357c97eeb8b.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "The spirit of '90s FMV games is alive and well in China",
+      "url": "https://www.pcgamer.com/games/adventure/the-spirit-of-90s-fmv-games-is-alive-and-well-in-china/",
+      "summary": "The road to empress is long and winding.",
+      "publisher": "PC Gamer",
+      "category": "Gaming",
+      "publishedAt": "2026-12-18T18:00:00.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/e5kGYLNfAdHqnL3Np8wGti-1920-80.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
+      "summary": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Chil",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-18T17:58:54.000Z",
+      "image": "https://i.guim.co.uk/img/media/7f4521033b6c41ad7c41f64b9938c367b81c8f36/499_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=e671fe114779126af0c530a3a6c5879e",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Politics"
+    },
+    {
+      "title": "UK politics: ‘I sent 10-year plan to the king in advance,’ says Burnham – as it happened",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
+      "summary": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year plan Zack Polanksi said the king made a “huge mistake” in responding to Burnhham’s plans for reform to the House of Lords. Polanski said earlier that he supported the plan but that he also wanted to see electoral reform in the Commons. T",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-18T17:56:38.000Z",
+      "image": "https://i.guim.co.uk/img/media/480234dc8f2c7028fe6af68979e8d67d250ec1b1/437_69_2694_2157/master/2694.jpg?width=140&quality=85&auto=format&fit=max&s=17e287692f952546070f206e7ab99299",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Politics"
+    },
+    {
+      "title": "R4 bloc, European powers call for end to attacks on commercial shipping in Berlin talks",
+      "url": "https://www.dawn.com/news/2052106/r4-bloc-european-powers-call-for-end-to-attacks-on-commercial-shipping-in-berlin-talks",
+      "summary": "The R4 and E4 blocs said on Friday that disrupting sea lanes threatened the security and prosperity of all countries by blocking global supply chains and energy flows. The two blocs — the R4 consisting of Pakistan, Turkiye, Egypt and Saudi Arabia, and the E4 consisting of France, Italy, Germany and the United Kingdom — held a ministerial meeting in Berlin to",
+      "publisher": "Dawn",
+      "category": "World News",
+      "publishedAt": "2026-12-18T17:54:39.000Z",
+      "image": "https://i.dawn.com/large/2026/12/18230136eefaf7e.webp",
+      "regions": [
+        "PK",
+        "GLOBAL"
+      ],
+      "subcategory": "World Affairs"
+    },
+    {
+      "title": "Hipfire is the best-fire: How 'aim-down-sights' made shooters boring",
+      "url": "https://www.pcgamer.com/games/fps/hipfire-is-the-best-fire-how-aim-down-sights-made-shooters-boring/",
+      "summary": "Why must we aim down sights?",
+      "publisher": "PC Gamer",
+      "category": "Gaming",
+      "publishedAt": "2026-12-18T17:51:53.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/V4kpESS872qtsd8W3EuPgk-1920-80.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
+      "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
+      "summary": "Amal Rifi, a 60-year-old mother of 12, was detained crossing into Gaza from Egypt to spend her last days with family A 60-year-old Palestinian woman with terminal cancer has been held by Israel for two months without treatment after being detained while crossing back into Gaza from Egypt – where she was undergoing chemotherapy – because she was carrying head",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-18T17:51:44.000Z",
+      "image": "https://i.guim.co.uk/img/media/3d2ba04e8939b8d3a999d183873abfa3f76368fd/0_33_985_788/master/985.jpg?width=140&quality=85&auto=format&fit=max&s=00cf44733791b3f3fa0104b63bf03c8b",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "World Affairs"
+    },
+    {
+      "title": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
+      "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention",
+      "summary": "Prime minister says Britain cannot become a ‘museum state’ after Buckingham Palace expresses concern about his proposals The UK cannot become “a museum state”, Andy Burnham has said, as government officials and constitutional experts rounded on King Charles for publicly intervening in plans to abolish the House of Lords . Sources in Whitehall said they were",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-18T17:47:02.000Z",
+      "image": "https://i.guim.co.uk/img/media/480234dc8f2c7028fe6af68979e8d67d250ec1b1/457_19_2692_2154/master/2692.jpg?width=140&quality=85&auto=format&fit=max&s=316cc2416dfbee721f6295d09c2881be",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Politics"
+    },
+    {
+      "title": "Eisenkot says Israel will not leave Gaza for 'foreseeable future'",
+      "url": "https://www.dawn.com/news/2052174/eisenkot-says-israel-will-not-leave-gaza-for-foreseeable-future",
+      "summary": "Israeli troops will not withdraw from Gaza for a “very long time” as more than three years of war , in which thousands have died, has yet to defeat Hamas, new Prime Minister Gadi Eisenkot said on Friday. Eisenkot, a former military chief, has publicly taken a hard line on Hamas as he looks to engage further on a US-led peace plan, drawing criticism from his",
+      "publisher": "Dawn",
+      "category": "World News",
+      "publishedAt": "2026-12-18T17:31:43.000Z",
+      "image": "https://i.dawn.com/large/2026/12/18222437d866070.webp",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Conflicts"
+    },
+    {
+      "title": "CD Projekt will introduce whole new monsters in The Witcher 4 and is redesigning the old ones: 'We've made the entire beauty pass over them'",
+      "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-will-introduce-whole-new-monsters-in-the-witcher-4-and-is-redesigning-the-old-ones-weve-made-the-entire-beauty-pass-over-them/",
+      "summary": "CD Projekt wants you to be fully immersed in \"being a professional monster hunter.\"",
+      "publisher": "PC Gamer",
+      "category": "Gaming",
+      "publishedAt": "2026-12-18T17:20:22.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/uAaTrQeHXSVafVGgj2FFuA-1920-80.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo",
+      "summary": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-18T17:19:03.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7adc/live/c7ff8190-fa29-11f1-89f2-4ff09550d950.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Football"
+    },
+    {
+      "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
+      "url": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
+      "summary": "Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stopped Canada ’s top court said on Friday that laws allowing police to arbitrarily stop motorists violated their rights, as such powers disproportionately led to racial profiling. The landmark ruling related to Quebec’s highway safety code, which gave pol",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-18T17:18:16.000Z",
+      "image": "https://i.guim.co.uk/img/media/9a7d855fc69e741316920971e3b70e7ece2aad10/0_0_4132_3281/master/4132.jpg?width=140&quality=85&auto=format&fit=max&s=81f573b503b52d064bc1aaf9b3dc0aeb",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "World Affairs"
+    },
+    {
+      "title": "Miliband warns US against renewing hostilities against Iran",
+      "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
+      "summary": "UK foreign secretary underlines impact of conflict on cost of living during summit of European and Middle Eastern ministers in Berlin The start of 2027 must bring an end to the Iran conflict through diplomacy and not escalation, Ed Miliband, the UK foreign secretary, said in an attempt to send a clear message to the US that renewed military hostilities would",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-18T17:17:44.000Z",
+      "image": "https://i.guim.co.uk/img/media/34b511fbb375245b9f9a2b3f80dec62ad63bedfb/250_0_2179_1744/master/2179.jpg?width=140&quality=85&auto=format&fit=max&s=9e897a2e9d40621255e92a17251a77a1",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Conflicts"
+    },
+    {
+      "title": "‘Get on with’ delivering £5bn Leeds tram, Rachel Reeves tells ministers",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/18/leeds-tram-delivery-rachel-reeves",
+      "summary": "Exclusive: Former chancellor says there is ‘no alternative’ as transport minister ponders whether project represents value for money Rachel Reeves has urged ministers to “get on with” delivering the £5bn Leeds tram, and expressed frustration at a Whitehall review that criticised its handling by local leaders. The former chancellor said there was “no alternat",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-18T17:15:12.000Z",
+      "image": "https://i.guim.co.uk/img/media/c83a6b9fa3b657788b5594a5a22af91445e58065/0_0_5554_4444/master/5554.jpg?width=140&quality=85&auto=format&fit=max&s=afce3961f64701bf9399a05abaf2fffa",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Politics"
+    },
+    {
+      "title": "Govt keeps petrol. diesel prices unchanged",
+      "url": "https://www.dawn.com/news/2052164/govt-keeps-petrol-diesel-prices-unchanged",
+      "summary": "The prices of petrol and diesel remained unchanged from the previous day, according to a notification by the Oil and Gas Regulatory Authority (Ogra) on Friday. Petrol will continue to retail at Rs301 per litre, while diesel will cost Rs314 per litre over the weekend. The prices of HSD and petrol have gone below the July 18 rate of Rs354.35 and Rs316.15 per l",
+      "publisher": "Dawn",
+      "category": "World News",
+      "publishedAt": "2026-12-18T17:06:16.000Z",
+      "image": "https://i.dawn.com/large/2026/09/171930586b2f2e2.webp",
+      "regions": [
+        "PK"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "US Senate passes farm bill",
+      "url": "https://arynews.tv/us-senate-passes-farm-bill",
+      "summary": "US Senate passes farm bill",
+      "publisher": "ARY News",
+      "category": "World News",
+      "publishedAt": "2026-12-18T17:04:34.000Z",
+      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/US-Senate.jpg",
+      "regions": [
+        "PK"
+      ],
+      "subcategory": "Politics"
+    },
+    {
+      "title": "Petrol, diesel prices set for next three days by OGRA",
+      "url": "https://arynews.tv/petrol-diesel-prices-ogra-issues-fresh-notification",
+      "summary": "Petrol, diesel prices set for next three days by OGRA",
+      "publisher": "ARY News",
+      "category": "World News",
+      "publishedAt": "2026-12-18T17:02:42.000Z",
+      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/petrol-pump.jpg",
+      "regions": [
+        "PK"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Ipswich boss O'Neil feels supported despite uncertainty over future",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko",
+      "summary": "Ipswich Town head coach Gary O'Neil says he feels \"supported\" despite growing speculation over his future at the club.",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-18T17:02:26.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/fae0/live/32d78ed0-fb02-11f1-a65e-c357c97eeb8b.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Football"
+    },
+    {
+      "title": "The producer behind Cregger's Resident Evil film and the distributor of Exit 8 are joining forces with Red Barrels for an Outlast film",
+      "url": "https://www.pcgamer.com/movies-tv/the-producer-behind-creggers-resident-evil-film-and-the-distributor-of-exit-8-are-joining-forces-with-red-barrels-for-an-outlast-film/",
+      "summary": "I hope The Groom makes an appearance.",
+      "publisher": "PC Gamer",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-18T17:01:25.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/KGJFwuu7PbJazeNxXfWNNn-1920-80.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Movies"
+    },
+    {
+      "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
+      "url": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
+      "summary": "Prime minister points finger at predecessor and promises his government will crack down on the violence Israel’s prime minister, Gadi Eisenkot, has said that the country’s far-right opposition is inciting racist violence for political gain, after days of attacks on Palestinian citizens including a bus driver and municipal landscape gardeners. In the week sin",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-18T17:00:44.000Z",
+      "image": "https://i.guim.co.uk/img/media/2beae490d47b2c66481f3e0a14b5ec1ecc1a5eff/132_0_6358_5086/master/6358.jpg?width=140&quality=85&auto=format&fit=max&s=70b8acfa36e216a7c657f6cdf9ded495",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Politics"
+    },
+    {
+      "title": "Why Arsenal spent £850k to make Cushing head coach",
+      "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o",
+      "summary": "Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000.",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-18T17:00:07.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a8e3/live/0d2d7020-f880-11f1-9aef-8f395e25563d.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Ranulph Fiennes’s wife has lasting power of attorney suspended",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended",
+      "summary": "Judge says concerns raised by family and friends over 82-year-old explorer’s wellbeing justify further investigation The wife of Sir Ranulph Fiennes has had her lasting power of attorney over him suspended by a judge, amid concerns that family and friends have been blocked from seeing the explorer. The judge, Stephen Cobb, said on Friday that the concerns ra",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-18T16:58:07.000Z",
+      "image": "https://i.guim.co.uk/img/media/b5bd23ad3d881c7aba42ef75f98506e178a8882d/898_155_4808_3845/master/4808.jpg?width=140&quality=85&auto=format&fit=max&s=ac83313d6b76bd7f55458c073c5f1d3e",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Football regulator opens investigation into Hull City",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo",
+      "summary": "The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-18T16:40:25.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3f1b/live/e6f797f0-fafa-11f1-80c4-a99833a66197.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Football"
+    },
+    {
+      "title": "PM Sharif holds important meeting with Mohsin Naqvi in Lahore",
+      "url": "https://arynews.tv/mohsin-naqvi-meeting-with-shehbaz-sharif",
+      "summary": "PM Sharif holds important meeting with Mohsin Naqvi in Lahore",
+      "publisher": "ARY News",
+      "category": "World News",
+      "publishedAt": "2026-12-18T16:37:37.000Z",
+      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/PM-Shehbaz-Sharif-and-Mohsin-Naqvi.jpg",
+      "regions": [
+        "PK"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "'Irritated and angry' - Frank's notes reveal player welfare worries",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmlydy6k1512o",
+      "summary": "Crystal Palace manager Thomas Frank says he got \"irritated and angry\" when seeing his side's fixture schedule after they reached the semi-finals of the EFL Cup, bringing notes to highlight the issue of player welfare.",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-18T16:35:49.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/56b5/live/9b11be90-fafc-11f1-83aa-1be806eb3ef7.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Football"
+    },
+    {
+      "title": "FO calls on world to move from concern to 'concrete action' against Afghan terror threat",
+      "url": "https://www.dawn.com/news/2052167/fo-calls-on-world-to-move-from-concern-to-concrete-action-against-afghan-terror-threat",
+      "summary": "Foreign Office spokesperson Sajjad Haider Khan on Friday called on the international community to move from concern towards “concrete action” against the Afghan Taliban’s continued failure to stop terrorism emanating from its borders. Pakistan has repeatedly accused the TTP of using Afghan territory to plan and carry out attacks inside Pakistan, a charge tha",
+      "publisher": "Dawn",
+      "category": "World News",
+      "publishedAt": "2026-12-18T16:33:45.000Z",
+      "image": "https://i.dawn.com/large/2026/12/182113242464120.webp",
+      "regions": [
+        "PK",
+        "GLOBAL"
+      ],
+      "subcategory": "World Affairs"
+    },
+    {
+      "title": "Frank 'irritated and angry' as Palace face 14 matches in 45 days",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko",
+      "summary": "Thomas Frank says he is \"irritated and angry\" about Crystal Palace's upcoming schedule as the manager arrives at Friday's news conference armed with sheets of A4 paper to highlight player welfare issues.",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-18T16:30:08.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4d06/live/d41f0310-fb00-11f1-83aa-1be806eb3ef7.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Football"
+    },
+    {
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "publisher": "BBC Technology",
+      "category": "Technology",
+      "publishedAt": "2026-12-18T16:25:48.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Cybersecurity"
+    },
+    {
+      "title": "Senate erupts over Fazl's alleged detention as JUI-F seeks report from govt",
+      "url": "https://www.dawn.com/news/2052160/senate-erupts-over-fazls-alleged-detention-as-jui-f-seeks-report-from-govt",
+      "summary": "ISLAMABAD: The Senate session on Friday turned into a protest over the alleged detention of Jamiat Ulema-i-Islam-Fazl (JUI-F) chief Maulana Fazlur Rehman, with party senators calling on the government to submit a report about the JUI-F chief’s “house arrest”. The party has consistently claimed that Fazl has remained detained at his residence in Multan since",
+      "publisher": "Dawn",
+      "category": "World News",
+      "publishedAt": "2026-12-18T16:25:29.000Z",
+      "image": "https://i.dawn.com/large/2026/12/18211425db7f6c7.webp",
+      "regions": [
+        "PK"
+      ],
+      "subcategory": "Politics"
+    },
+    {
+      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo",
+      "summary": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
+      "publisher": "BBC World News",
+      "category": "World News",
+      "publishedAt": "2026-12-18T16:24:32.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d0c1/live/43ccbcb0-fb07-11f1-b462-6bbda1ac84cb.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Pakistan, Korea agree to improve livestock breeds and fodder production",
+      "url": "https://arynews.tv/pakistan-korea-agree-to-improve-livestock-breeds-and-fodder-production",
+      "summary": "Pakistan, Korea agree to improve livestock breeds and fodder production",
+      "publisher": "ARY News",
+      "category": "World News",
+      "publishedAt": "2026-12-18T16:24:24.000Z",
+      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/Pakista-Korea.jpg",
+      "regions": [
+        "PK"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Queen's Domain, 2026's best metroidvania, has sold half a million copies",
+      "url": "https://www.pcgamer.com/games/rpg/queens-domain-2026s-best-metroidvania-has-sold-half-a-million-copies/",
+      "summary": "\"Thank you so much for all the support!\"",
+      "publisher": "PC Gamer",
+      "category": "Gaming",
+      "publishedAt": "2026-12-18T16:11:57.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/xBvMyyTKsr7tJFmSV7naRn-1920-80.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Sania Mirza gets real on motherhood and life’s hardest battles",
+      "url": "https://arynews.tv/sania-mirza-gets-real-on-motherhood-and-lifes-hardest-battles",
+      "summary": "Sania Mirza gets real on motherhood and life’s hardest battles",
+      "publisher": "ARY News",
+      "category": "World News",
+      "publishedAt": "2026-12-18T16:05:24.000Z",
+      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/Sania-Mirza.jpg",
+      "regions": [
+        "PK"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Eustace wants openness and honesty around Derby takeover",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck4gnglg4d82o",
+      "summary": "Derby County head coach John Eustace says he wants openness and honesty around the latest takeover attempt at the club.",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-18T15:53:47.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c59b/live/15641c90-faf5-11f1-80c4-a99833a66197.png",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Football"
+    },
+    {
+      "title": "German states back commission to assess possible ban on far-right AfD",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o",
+      "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+      "publisher": "BBC World News",
+      "category": "World News",
+      "publishedAt": "2026-12-18T15:51:58.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/92cd/live/c3fc1920-fad6-11f1-9a3b-5d1eca5dc5f4.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "England take 222-run 1st innings lead against South Africa",
+      "url": "https://arynews.tv/england-take-222-run-1st-innings-lead-against-south-africa",
+      "summary": "England take 222-run 1st innings lead against South Africa",
+      "publisher": "ARY News",
+      "category": "World News",
+      "publishedAt": "2026-12-18T15:48:18.000Z",
+      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/1-116.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Pedri, Espart set to return for Barcelona: Flick",
+      "url": "https://arynews.tv/pedri-espart-set-to-return-for-barcelona-flick",
+      "summary": "Pedri, Espart set to return for Barcelona: Flick",
+      "publisher": "ARY News",
+      "category": "Sports",
+      "publishedAt": "2026-12-18T15:48:13.000Z",
+      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/09/1-74.jpg",
+      "regions": [
+        "PK"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "India weighs $3.6 billion plan to get airlines buy locally made smaller jets",
+      "url": "https://arynews.tv/india-plan-airlines-buy-locally-made-smaller-jets",
+      "summary": "India weighs $3.6 billion plan to get airlines buy locally made smaller jets",
+      "publisher": "ARY News",
+      "category": "World News",
+      "publishedAt": "2026-12-18T15:46:07.000Z",
+      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/10/IndiGo.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "PEMRA issues fresh directive on Quaid-e-Azam’s images and videos",
+      "url": "https://arynews.tv/pemra-issues-directive-on-quaid-e-azams-images-and-videos",
+      "summary": "PEMRA issues fresh directive on Quaid-e-Azam’s images and videos",
+      "publisher": "ARY News",
+      "category": "World News",
+      "publishedAt": "2026-12-18T15:42:31.000Z",
+      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/Quaid-e-Azam-Muhammad-Ali-Jinnah.jpg",
+      "regions": [
+        "PK"
       ],
       "subcategory": null
     },
@@ -42,32 +968,6 @@
       "subcategory": null
     },
     {
-      "title": "Trump says he has ‘nothing to hide’ as Congress overrides veto on release of Epstein files – US politics live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
-      "summary": "Survivors have begun applications to force the Department of Justice to release more files related to the disgraced financier and sex offender Sign up for the Breaking News US email Further to my last post, the House ethics committee said it had examined bank records that showed Cory Mills making a series of deposits at ATMs, “frequently made within days of",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "publishedAt": "2026-12-18T15:33:44.000Z",
-      "image": "https://i.guim.co.uk/img/media/1888c5a399397bd2352bbb6067fd0f435896f69e/266_0_2663_2131/master/2663.jpg?width=140&quality=85&auto=format&fit=max&s=43e82913c0630a67eddd36595e76f4cb",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Politics"
-    },
-    {
-      "title": "Luigi Mangione to be sentenced over killing of UnitedHealthcare CEO Brian Thompson – live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
-      "summary": "Prosecutors want judge Margaret Garnett to impose a life sentence, while Mangione’s defense requested a prison term of no more than 25 years Mangione to be sentenced in Manhattan at the Manhattan courthouse Judge Margaret Garnett, who is overseeing Mangione’s sentencing, has a busy day ahead of her. Continue reading...",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "publishedAt": "2026-12-18T15:32:50.000Z",
-      "image": "https://i.guim.co.uk/img/media/7df582b882ca12ff992d390e68810bede4b6591f/333_0_3180_2544/master/3180.jpg?width=140&quality=85&auto=format&fit=max&s=6357bd20d7d83992b2f11b4fdc867643",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Business"
-    },
-    {
       "title": "HBO Confirms New Harry Potter Release Next Week",
       "url": "https://www.cbr.com/hbo-confirms-new-harry-potter-release-next-week/",
       "summary": "The return to Hogwarts will be massive.",
@@ -81,17 +981,17 @@
       "subcategory": "TV Shows"
     },
     {
-      "title": "Britain can’t be a ‘museum state’, says PM as he denies rift with king over Lords reform – UK politics live",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
-      "summary": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year plan Zack Polanksi said the king made a “huge mistake” in responding to Burnhham’s plans for reform to the House of Lords. Polanski said earlier that he supported the plan but that he also wanted to see electoral reform in the Commons. T",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "publishedAt": "2026-12-18T15:29:15.000Z",
-      "image": "https://i.guim.co.uk/img/media/480234dc8f2c7028fe6af68979e8d67d250ec1b1/437_69_2694_2157/master/2694.jpg?width=140&quality=85&auto=format&fit=max&s=17e287692f952546070f206e7ab99299",
+      "title": "NIFL 'concerned' by planned protest before Linfield v Cliftonville",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c68949w3gvqdo",
+      "summary": "The Northern Ireland Football League (NIFL) says it will do \"everything within in its power to protect public safety\" and ensure there is no disorder surrounding Saturday's Irish Premiership game between Linfield and Cliftonville.",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-18T15:27:04.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/35ef/live/e2033020-faf4-11f1-80c4-a99833a66197.jpg",
       "regions": [
         "GLOBAL"
       ],
-      "subcategory": "Politics"
+      "subcategory": "Football"
     },
     {
       "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
@@ -118,19 +1018,6 @@
         "GLOBAL"
       ],
       "subcategory": "PlayStation"
-    },
-    {
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "publisher": "BBC World News",
-      "category": "World News",
-      "publishedAt": "2026-12-18T15:16:26.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
     },
     {
       "title": "Pakistan Customs seizes betel nut worth Rs32.5mn concealed under raw coal",
@@ -471,32 +1358,6 @@
       "subcategory": "Politics"
     },
     {
-      "title": "German states back commission to assess possible ban on far-right AfD",
-      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o",
-      "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
-      "publisher": "BBC World News",
-      "category": "World News",
-      "publishedAt": "2026-12-18T14:01:45.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/92cd/live/c3fc1920-fad6-11f1-9a3b-5d1eca5dc5f4.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "007 will return - James Bond game sequel revealed to be in the works",
-      "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o",
-      "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
-      "publisher": "BBC Technology",
-      "category": "Technology",
-      "publishedAt": "2026-12-18T14:00:56.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/db6f/live/ab3c1370-fae2-11f1-9a3b-5d1eca5dc5f4.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
       "title": "Ridley Scott & Mark Wahlberg's Oscar-Nominated Crime Thriller Is a Netflix Hit 9 Years Later",
       "url": "https://www.cbr.com/ridley-scott-crime-thriller-all-the-money-in-the-world-netflix-success-dec-2026/",
       "summary": "This critically acclaimed crime drama directed by Ridley Scott and starring Mark Wahlberg is finding new success on Netflix.",
@@ -675,19 +1536,6 @@
       "category": "World News",
       "publishedAt": "2026-12-18T13:22:23.000Z",
       "image": "https://i.guim.co.uk/img/media/7bf9a341fba5dbbab43e28b309e86834e12fbee2/589_0_2461_1969/master/2461.jpg?width=140&quality=85&auto=format&fit=max&s=296530476aa11339df96f7cace7ef3c2",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "World Affairs"
-    },
-    {
-      "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
-      "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
-      "summary": "Amal Rifi, a 60-year-old mother of 12, was detained crossing into Gaza from Egypt to spend her last days with family A 60-year-old Palestinian woman with terminal cancer has been held by Israel for two months without treatment after being detained while crossing back into Gaza from Egypt – where she was undergoing chemotherapy – because she was carrying head",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "publishedAt": "2026-12-18T13:06:17.000Z",
-      "image": "https://i.guim.co.uk/img/media/3d2ba04e8939b8d3a999d183873abfa3f76368fd/0_33_985_788/master/985.jpg?width=140&quality=85&auto=format&fit=max&s=00cf44733791b3f3fa0104b63bf03c8b",
       "regions": [
         "GLOBAL"
       ],
@@ -901,32 +1749,6 @@
         "PK"
       ],
       "subcategory": null
-    },
-    {
-      "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
-      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo",
-      "summary": "Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing.",
-      "publisher": "BBC World News",
-      "category": "World News",
-      "publishedAt": "2026-12-18T11:57:00.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/22c8/live/bdfde9d0-facd-11f1-8681-e74b0f3b9c42.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "We have never seen this many cyber-attacks. This is why they're happening",
-      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "publisher": "BBC Technology",
-      "category": "Technology",
-      "publishedAt": "2026-12-18T11:56:13.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Cybersecurity"
     },
     {
       "title": "Pakistan directs ports to develop plan for productive land use",
@@ -1175,6 +1997,19 @@
         "GLOBAL"
       ],
       "subcategory": "Football"
+    },
+    {
+      "title": "Girlfriend will help choose my new eyes, says blind BBC journalist after surgery",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr117m45pvo",
+      "summary": "The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.",
+      "publisher": "BBC Entertainment & Arts",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-18T10:22:03.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/fbd9/live/535a2530-fab4-11f1-911a-e113cdce18ed.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
     },
     {
       "title": "Arsenal look to pile misery on Man Utd",
@@ -5184,19 +6019,6 @@
       "subcategory": null
     },
     {
-      "title": "Ipswich boss O'Neil's future uncertain ahead of Brighton clash",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko",
-      "summary": "Sources tell BBC Sport that Ipswich Town boss Gary O'Neil's future is under substantial scrutiny heading into the weekend.",
-      "publisher": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-17T12:50:33.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/86db/live/51f1cdc0-fa13-11f1-837e-c9a263082d10.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Football"
-    },
-    {
       "title": "It’s not just you, some Windows updates are getting to 99% and failing this month",
       "url": "https://www.pcgamer.com/software/windows/its-not-just-you-some-windows-updates-are-getting-to-99-percent-and-failing-this-month/",
       "summary": "There is a workaround, though.",
@@ -8520,19 +9342,6 @@
         "GLOBAL"
       ],
       "subcategory": "World Affairs"
-    },
-    {
-      "title": "Arsenal agree deal to appoint Cushing as manager",
-      "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o",
-      "summary": "Arsenal have agreed a deal to appoint Denver Summit boss Nick Cushing as their new manager.",
-      "publisher": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-16T17:22:44.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a8e3/live/0d2d7020-f880-11f1-9aef-8f395e25563d.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
     },
     {
       "title": "Petrol, diesel prices revised as OGRA issues notification",
@@ -64378,813 +65187,6 @@
         "GLOBAL"
       ],
       "subcategory": "Football"
-    },
-    {
-      "title": "Karachi building collapse: Rescue operation at Baloch Colony site completed",
-      "url": "https://arynews.tv/karachi-building-collapse-rescue-operation-at-baloch-colony-site-completed",
-      "summary": "Karachi building collapse: Rescue operation at Baloch Colony site completed",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-11-30T18:28:00.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Karachi-admin-society-building-collapse.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Man held after security scare shuts German Christmas market",
-      "url": "https://www.dawn.com/news/2048153/man-held-after-security-scare-shuts-german-christmas-market",
-      "summary": "German police in the western city of Trier said on Monday that they had arrested a man after a security threat prompted the closure of the city’s Christmas market. The incident follows deadly attacks on Germany’s Christmas markets in recent years, raising security concerns around the cherished festive tradition. Police on Monday said they had “concrete infor",
-      "publisher": "Dawn",
-      "category": "World News",
-      "publishedAt": "2026-11-30T18:27:54.000Z",
-      "image": "https://i.dawn.com/large/2026/11/30232649a477870.webp",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Business"
-    },
-    {
-      "title": "DWP cyber attack likely carried out using AI, says Burnham",
-      "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o",
-      "summary": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
-      "publisher": "BBC Technology",
-      "category": "Technology",
-      "publishedAt": "2026-11-30T18:23:03.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/68df/live/2816d9b0-ece8-11f1-bea7-dbdff43ac2cf.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Meta glasses thief gave himself away by recording his face, Canadian police say",
-      "url": "https://www.theguardian.com/world/2026/nov/30/meta-smart-glasses-theft-canada",
-      "summary": "Police say they got a ‘clear view’ of a man who allegedly stole smart glasses after he recorded a video of his face Police in Canada say they got a “clear view” of a man whose ploy to swipe a pair of Meta smart glasses went wrong after he accidentally recorded a video of his own face. Authorities say a man walked into an eyewear store in Innisfil, Ontario, e",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "publishedAt": "2026-11-30T18:21:19.000Z",
-      "image": "https://i.guim.co.uk/img/media/14b50de35fcbd232b9a04e57dbccf3f6b3f73e59/0_34_1208_966/master/1208.jpg?width=140&quality=85&auto=format&fit=max&s=66884240f5ae1c1860c3fd610e487990",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "World Affairs"
-    },
-    {
-      "title": "Man City contact Pro Ref over five incidents in Arsenal draw",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o",
-      "summary": "Manchester City ask for an explanation over five incidents during Sunday's draw with Arsenal in a letter to the Premier League referees' body.",
-      "publisher": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-11-30T18:08:40.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/23e4/live/af6a6be0-ece1-11f1-bea7-dbdff43ac2cf.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Football"
-    },
-    {
-      "title": "Exclusive deal: Score a 5% discount on CCL gaming PCs, including systems with the RTX 5070, RTX 5080, and Ryzen 9800X3D",
-      "url": "https://www.pcgamer.com/hardware/gaming-pcs/exclusive-deal-score-a-5-discount-on-ccl-gaming-pcs-including-systems-with-the-rtx-5070-rtx-5080-and-ryzen-9800x3d/",
-      "summary": "Gaming PCs from budget £650 picks to absolute gaming beasts await with our exclusive discount code",
-      "publisher": "PC Gamer",
-      "category": "Gaming",
-      "publishedAt": "2026-11-30T18:07:07.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/KMuj3QTyT885evhP7x2jgn-1920-80.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "I've spent hours wearing these earbuds each day for the last 2 years, and you can grab them for $50 off for Cyber Monday",
-      "url": "https://www.pcgamer.com/hardware/earbuds-headphones/ive-spent-hours-wearing-these-earbuds-each-day-for-the-last-2-years-and-you-can-grab-them-for-usd50-off-for-cyber-monday/",
-      "summary": "Banish Bluetooth delay with a 2.4 GHz toggle.",
-      "publisher": "PC Gamer",
-      "category": "Technology",
-      "publishedAt": "2026-11-30T17:59:35.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/dL6q36wAZqgVW2xDsE2guE-1920-80.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "How to follow Women's World Cup play-off qualifiers on BBC",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm702rn9n4l4o",
-      "summary": "Our Ask Me Anything team tell you how to follow the Women's World Cup play-off qualifiers on the BBC.",
-      "publisher": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-11-30T17:54:33.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/713c/live/37e40dc0-e989-11f1-a094-5fdc692f3e33.png",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Football"
-    },
-    {
-      "title": "BBC funding must be 'fair to everyone', PM says after licence fee speculation",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewv4nkw8dno",
-      "summary": "There has been speculation in the media that viewers may need a TV licence to watch streaming services like Netflix.",
-      "publisher": "BBC Entertainment & Arts",
-      "category": "Entertainment",
-      "publishedAt": "2026-11-30T17:50:11.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ebb1/live/9882fbc0-ecb6-11f1-8c26-c73f200610dd.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "TV Shows"
-    },
-    {
-      "title": "Rescue operation at site of building collapse in Karachi's Baloch Colony concludes",
-      "url": "https://www.dawn.com/news/2048150/rescue-operation-at-site-of-building-collapse-in-karachis-baloch-colony-concludes",
-      "summary": "KARACHI: The rescue operation at the site of the building collapse in Baloch Colony’s Admin Society concluded on Monday after nearly 122 hours, the adviser to the Sindh chief minister for rehabilitation, Giyan Chand Essrani, said. On Wednesday, three people were killed and 14 others injured when the under-construction building — reportedly being constructed",
-      "publisher": "Dawn",
-      "category": "World News",
-      "publishedAt": "2026-11-30T17:39:56.000Z",
-      "image": "https://i.dawn.com/large/2026/11/26123503b5ec0b6.webp",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": "Politics"
-    },
-    {
-      "title": "The Ramparts of Ice Season 2 ‒ Episode 23",
-      "url": "https://www.animenewsnetwork.com/review/the-ramparts-of-ice-season-2/episode-23/.244291",
-      "summary": "I'm worried that this show doesn't have its priorities straight.",
-      "publisher": "Anime News Network",
-      "category": "Entertainment",
-      "publishedAt": "2026-11-30T17:30:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGI/cms/episode-review.5/244291/vlcsnap-2026-11-28-01h02m04s853.png.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "TV Shows"
-    },
-    {
-      "title": "Far-right Vox vows to be ‘decisive force’ in Spain’s future as Sánchez stands down",
-      "url": "https://www.theguardian.com/world/2026/nov/30/vox-party-spain-future-sanchez-stands-down",
-      "summary": "Party leader cites national priority and ‘remigration’ policies as it prepares for key role in formation of next government Sánchez’s defeat is latest stage of centre left’s vertiginous fall across EU Spanish general election: full results Spain’s anti-immigration Vox party has doubled down on its policies of national priority and remigration, vowing to beco",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "publishedAt": "2026-11-30T17:28:42.000Z",
-      "image": "https://i.guim.co.uk/img/media/708fb90977d3de9086cad9415cb18cc1d35aefad/2165_1173_1129_903/master/1129.jpg?width=140&quality=85&auto=format&fit=max&s=56bbfeafe040cf5afa497b464cabed98",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Politics"
-    },
-    {
-      "title": "Cross Infinite World Licenses 'I Sell One-Night Dreams, So Why Does the Hero Want Forever?' 3 More Light Novels",
-      "url": "https://www.animenewsnetwork.com/news/2026-11-30/cross-infinite-world-licenses-i-sell-one-night-dreams-so-why-does-the-hero-want-forever-3-more-/.244332",
-      "summary": "The Twilight Witch and the Daybreak Knight, We'll Make Her King!, The Banished Saint and the Cursed Wolf's Foodie Frontier Life also licensed",
-      "publisher": "Anime News Network",
-      "category": "World News",
-      "publishedAt": "2026-11-30T17:15:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH3/cms/news.10/244332/i-sell-one-night-dreams-so-why-does-the-hero-want-forever-vol.1.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "World Affairs"
-    },
-    {
-      "title": "PvE is finally coming back to Arc Raiders, but Embark still tries to manage expectations: 'We probably won't get everything right the first time'",
-      "url": "https://www.pcgamer.com/games/third-person-shooter/pve-is-finally-coming-back-to-arc-raiders-but-embark-still-tries-to-manage-expectations-we-probably-wont-get-everything-right-the-first-time/",
-      "summary": "You know what? I'll take it.",
-      "publisher": "PC Gamer",
-      "category": "Gaming",
-      "publishedAt": "2026-11-30T17:14:20.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/rvQXSxymvjQyrfibSiitKZ-1920-80.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
-      "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo",
-      "summary": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign.",
-      "publisher": "BBC World News",
-      "category": "World News",
-      "publishedAt": "2026-11-30T17:12:42.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ad74/live/e29948d0-ed02-11f1-99a1-253766e7ad8b.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Politics"
-    },
-    {
-      "title": "Who are Spain's People's Party and what do they stand for?",
-      "url": "https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o",
-      "summary": "Spain's conservative People's Party (PP) leader Alberto Núñez Feijóo has won snap elections, opening the door to the far-right taking a share of power for the first time in more than half a century.",
-      "publisher": "BBC World News",
-      "category": "World News",
-      "publishedAt": "2026-11-30T17:08:12.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5b22/live/16794f20-ece9-11f1-99a1-253766e7ad8b.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Politics"
-    },
-    {
-      "title": "Deus Ex: Invisible War's Xbox-y levels almost kicked its best part out of the game",
-      "url": "https://www.pcgamer.com/games/action/deus-ex-invisible-wars-xbox-y-levels-almost-kicked-its-best-part-out-of-the-game/",
-      "summary": "Don't talk to me till I've had my Queequeg's.",
-      "publisher": "PC Gamer",
-      "category": "Gaming",
-      "publishedAt": "2026-11-30T17:06:49.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/YYwSwb9eHUqhs6GmtMwc5m-1920-80.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Xbox"
-    },
-    {
-      "title": "From Far Away Volumes 8-14 Manga Review",
-      "url": "https://www.animenewsnetwork.com/review/from-far-away/volumes-8-14/.243797",
-      "summary": "Rewriting perceptions is a major piece of From Far Away ’s second half.",
-      "publisher": "Anime News Network",
-      "category": "Entertainment",
-      "publishedAt": "2026-11-30T17:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHI/cms/review.2/243797/from-far-away-8.png.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Manga"
-    },
-    {
-      "title": "Daniyal Chaudhry reaffirms commitment to preserving Pakistan’s culture",
-      "url": "https://arynews.tv/daniyal-chaudhry-reaffirms-commitment-to-preserving-pakistans-culture",
-      "summary": "Daniyal Chaudhry reaffirms commitment to preserving Pakistan’s culture",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-11-30T16:53:06.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/FotoJet-2026-11-30T212710.891.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "New football project set up in honour of Diogo Jota",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyl102yz8po",
-      "summary": "The project has been funded by the money raised by football fans after Jota's death.",
-      "publisher": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-11-30T16:42:30.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/fca6/live/19832800-ecce-11f1-9bde-a990e3a760d4.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Football"
-    },
-    {
-      "title": "Returning Grainger aims to prolong Wales' World Cup wait",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckx28p5x9555o",
-      "summary": "Gemma Grainger came agonisingly close to taking Wales to their first Women's World Cup but now wants to end their hopes as Norway boss.",
-      "publisher": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-11-30T16:42:14.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/07ed/live/7b68a1d0-ecb0-11f1-8c26-c73f200610dd.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Football"
-    },
-    {
-      "title": "Workers of banned group booked in Karachi for allegedly raising anti-state slogans during nationalist party rally",
-      "url": "https://www.dawn.com/news/2048141/workers-of-banned-group-booked-in-karachi-for-allegedly-raising-anti-state-slogans-during-nationalist-party-rally",
-      "summary": "KARACHI: Artillery Maidan police on Monday registered a case against workers of a proscribed group over charges of raising slogans against Pakistan during a rally of the Sindh Taraqqi-Pasand Party (STP) at Karachi’s Fawara Chowk on Sunday evening. Separately, Saddar police registered a riot case against unidentified “miscreants” who clashed with participants",
-      "publisher": "Dawn",
-      "category": "World News",
-      "publishedAt": "2026-11-30T16:40:55.000Z",
-      "image": "https://i.dawn.com/large/2026/11/3003115452e883e.webp",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Why Chelsea are backing Alonso despite another difficult run",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cv0l37ke4k7do",
-      "summary": "Xabi Alonso's start at Chelsea has drawn comparisons to predecessor Liam Rosenior, but despite some concerns over performances and tactics, the club's hierarchy remain firmly behind their manager.",
-      "publisher": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-11-30T16:33:34.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1a4d/live/fd2c6f60-eccb-11f1-9bde-a990e3a760d4.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Football"
-    },
-    {
-      "title": "Sealing of Fazl's Islamabad residence challenged in IHC",
-      "url": "https://www.dawn.com/news/2048133/sealing-of-fazls-islamabad-residence-challenged-in-ihc",
-      "summary": "ISLAMABAD: The sons of Jamiat Ulema-i-Islam-Fazl (JUI-F) chief Maulana Fazlur Rehman on Monday formally challenged the sealing of his residence in the Islamabad High Court (IHC), filing a detailed writ petition against the federation of Pakistan and the Capital Development Authority (CDA). On Saturday, the authority had sealed the JUI-F chief’s residence aft",
-      "publisher": "Dawn",
-      "category": "World News",
-      "publishedAt": "2026-11-30T16:30:14.000Z",
-      "image": "https://i.dawn.com/large/2026/11/28141924ebfaada.webp",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Black Clover Season 2 ‒ Episode 179",
-      "url": "https://www.animenewsnetwork.com/review/black-clover-season-2/episode-179/.244285",
-      "summary": "The fights are good; the plot flows naturally. And it gets pretty ridiculous in parts too. And I want it that way.",
-      "publisher": "Anime News Network",
-      "category": "Entertainment",
-      "publishedAt": "2026-11-30T16:30:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGY/cms/episode-review.5/244285/black-clover-s2-e9.png.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "TV Shows"
-    },
-    {
-      "title": "Your Apple Watch is about to listen, remember, and plan for you",
-      "url": "https://arynews.tv/your-apple-watch-is-about-to-listen-remember-and-plan-for-you",
-      "summary": "Your Apple Watch is about to listen, remember, and plan for you",
-      "publisher": "ARY News",
-      "category": "Technology",
-      "publishedAt": "2026-11-30T16:29:05.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Apple-Watch.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "MangaPlaza Releases Even Though I'm a Super Timid Noble Girl Manga in English Digitally",
-      "url": "https://www.animenewsnetwork.com/news/2026-11-30/mangaplaza-releases-even-though-im-a-super-timid-noble-girl-manga-in-english-digitally/.244299",
-      "summary": "Anime adaptation of original light novel series debuted on October 4",
-      "publisher": "Anime News Network",
-      "category": "Entertainment",
-      "publishedAt": "2026-11-30T16:15:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ1/encyc/A37914-1659510519.1760438191.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Manga"
-    },
-    {
-      "title": "PM Shehbaz arrives in Russia on 4-day official visit, scheduled to meet Putin",
-      "url": "https://www.dawn.com/news/2048113/pm-shehbaz-arrives-in-russia-on-4-day-official-visit-scheduled-to-meet-putin",
-      "summary": "Prime Minister Shehbaz Sharif arrived in Russia on Monday for a four-day official visit, with a meeting with President Vladimir Putin scheduled in Moscow. Russian news agency Sputnik said that the premier had arrived in Moscow. Later, the Prime Minister’s Office (PMO) said the premier and his delegation were welcomed at the airport by Deputy Foreign Minister",
-      "publisher": "Dawn",
-      "category": "World News",
-      "publishedAt": "2026-11-30T16:13:01.000Z",
-      "image": "https://i.dawn.com/large/2026/11/302112192066062.webp",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Politics"
-    },
-    {
-      "title": "Ulf Kristersson re-elected as Swedish prime minister despite losing election",
-      "url": "https://www.theguardian.com/world/2026/nov/30/ulf-kristersson-reelected-sweden-pm-centre-party-switches-support",
-      "summary": "Centre-right politician to lead minority government after key party in left-leaning bloc switches sides Ulf Kristersson has been re-elected as Sweden’s prime minister to lead a new right-leaning minority government after a key party in a left-leaning bloc switched sides following the collapse of coalition talks within the group. Unlike Kristersson’s previous",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "publishedAt": "2026-11-30T16:04:22.000Z",
-      "image": "https://i.guim.co.uk/img/media/d9ef8c805bb1eb504e5cea05452f2a3c96945c07/2107_227_2862_2290/master/2862.jpg?width=140&quality=85&auto=format&fit=max&s=9fbcce484c12a57e896496d8814b7922",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Politics"
-    },
-    {
-      "title": "Warhammer 40,000: Dawn of War 4 review – The best RTS since StarCraft 2",
-      "url": "https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/",
-      "summary": "King Art's four-way war is sublime.",
-      "publisher": "PC Gamer",
-      "category": "World News",
-      "publishedAt": "2026-11-30T16:00:00.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/HJhgXBuqECtJuSD2BVg6nU-1920-80.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Conflicts"
-    },
-    {
-      "title": "Observer editor-in-chief defends Huw Edwards interview after backlash",
-      "url": "https://www.bbc.co.uk/news/articles/cxzd9rvg8g68o",
-      "summary": "The Observer's boss James Harding says an interview and podcast \"is no rehabilitation exercise\".",
-      "publisher": "BBC Entertainment & Arts",
-      "category": "Entertainment",
-      "publishedAt": "2026-11-30T15:59:22.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/f591/live/13e5d5d0-eca3-11f1-b49d-d3d9eece4b14.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "FBR commissioner breaks down in tears, places hand on Quran to deny corruption charges",
-      "url": "https://arynews.tv/fbr-commissioner-breaks-down-in-tears-places-hand-on-quran-to-deny-corruption-charges",
-      "summary": "FBR commissioner breaks down in tears, places hand on Quran to deny corruption charges",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-11-30T15:51:23.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Fauzia-Iqbal.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo",
-      "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
-      "publisher": "BBC World News",
-      "category": "World News",
-      "publishedAt": "2026-11-30T15:46:43.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/ba17/live/1999d790-ecbe-11f1-99a1-253766e7ad8b.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Politics"
-    },
-    {
-      "title": "Committees formed for development of local currency bond market",
-      "url": "https://www.dawn.com/news/2048140/committees-formed-for-development-of-local-currency-bond-market",
-      "summary": "ISLAMABAD: The government on Monday constituted a steering committee and a technical committee for the development of the local currency bond market (LCBM) over a period of two years as required under the Intern­ational Monetary Fund (IMF) programme. In a notification, the Ministry of Finance said the seven-member steering committee would be led by the finan",
-      "publisher": "Dawn",
-      "category": "World News",
-      "publishedAt": "2026-11-30T15:42:20.000Z",
-      "image": "https://i.dawn.com/large/2026/11/302004442fae44a.webp",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": "Business"
-    },
-    {
-      "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o",
-      "summary": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
-      "publisher": "BBC World News",
-      "category": "World News",
-      "publishedAt": "2026-11-30T15:42:06.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/e02e/live/cfe9fdc0-eccf-11f1-9bde-a990e3a760d4.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Politics"
-    },
-    {
-      "title": "Pakistanis deported from abroad may face THESE hurdles",
-      "url": "https://arynews.tv/pakistanis-deported-from-abroad-may-face-these-hurdles",
-      "summary": "Pakistanis deported from abroad may face THESE hurdles",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-11-30T15:38:52.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Deportation-1.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Spain's likely new leader looks to his right as coalition looms",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo",
-      "summary": "Ties between the two forces must now intensify in order to form a new government - but their past relationship has been bumpy.",
-      "publisher": "BBC World News",
-      "category": "World News",
-      "publishedAt": "2026-11-30T15:36:37.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7cca/live/5c27db10-ecce-11f1-9bde-a990e3a760d4.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Politics"
-    },
-    {
-      "title": "Citizens can now verify driving licences online",
-      "url": "https://arynews.tv/citizens-can-now-verify-driving-licences-online",
-      "summary": "Citizens can now verify driving licences online",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-11-30T15:36:27.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/DTKP.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "SpaceX rejects Iran Starlink attack claims, demands apology from Washington Post",
-      "url": "https://arynews.tv/spacex-rejects-iran-starlink-attack-claims-demands-apology-from-washington-post",
-      "summary": "SpaceX rejects Iran Starlink attack claims, demands apology from Washington Post",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-11-30T15:34:29.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/SpaceX-demands.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Pakistan offers condolences after Afghan school explosion, says terrorism remains 'common threat'",
-      "url": "https://www.dawn.com/news/2048142/pakistan-offers-condolences-after-afghan-school-explosion-says-terrorism-remains-common-threat",
-      "summary": "The Foreign Office (FO) on Monday expressed condolences at the lives lost and injuries sustained in an explosion near a school in eastern Afghanistan over the weekend, saying that terrorism “remains a common and growing threat” to the people of both countries. An explosion near a school in Asadabad, the capital of Afghanistan’s Kunar province, on Saturday ki",
-      "publisher": "Dawn",
-      "category": "World News",
-      "publishedAt": "2026-11-30T15:32:06.000Z",
-      "image": "https://i.dawn.com/large/2026/03/18181528c6588b4.webp",
-      "regions": [
-        "PK",
-        "GLOBAL"
-      ],
-      "subcategory": "World Affairs"
-    },
-    {
-      "title": "JNJ-7528: Eczema drug shown to reduce skin disease severity",
-      "url": "https://arynews.tv/jnj-7528-eczema-drug-shown-to-reduce-skin-disease-severity",
-      "summary": "JNJ-7528: Eczema drug shown to reduce skin disease severity",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-11-30T15:30:25.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/JNJ-7528.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "STEEL BALL RUN JoJo's Bizarre Adventure ‒ Episode 11",
-      "url": "https://www.animenewsnetwork.com/review/steel-ball-run-jojo-bizarre-adventure/episode-11/.244284",
-      "summary": "The Scary Monsters arc is arguably the highlight of the Steel Ball Run manga’s early storylines, and I’m so happy that the anime got it right!",
-      "publisher": "Anime News Network",
-      "category": "Entertainment",
-      "publishedAt": "2026-11-30T15:30:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHI/cms/episode-review.5/244284/sbr-ep-11-review-image.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Pedro Pascal speaks of grief about his mother's death",
-      "url": "https://www.bbc.co.uk/news/articles/ck5y193llx7ro",
-      "summary": "The star describes how he has struggled with his mother's loss - and has had therapy - almost all his life.",
-      "publisher": "BBC Entertainment & Arts",
-      "category": "Entertainment",
-      "publishedAt": "2026-11-30T15:24:17.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/038f/live/33c06790-ecb1-11f1-8c26-c73f200610dd.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – as it happened",
-      "url": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news",
-      "summary": "Sánchez lost majority to rightwing parties in snap election after eight years in office Spain’s rightwing parties win majority, ending Sánchez era Sánchez also repeated his upbeat message of hope at the end of his address there: “ I know that Spain will once again find the path toward progress. I will no longer be at the helm, but I will be present for every",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "publishedAt": "2026-11-30T15:19:59.000Z",
-      "image": "https://i.guim.co.uk/img/media/35ff105f6dfce863d01926f8f889e0fd9b517786/793_204_2754_2203/master/2754.jpg?width=140&quality=85&auto=format&fit=max&s=1f36cda9e05b361965fb33cddc5a8e2b",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Politics"
-    },
-    {
-      "title": "Titan Manga Licenses A Nobody's Way Up to an Exploration Hero Manga",
-      "url": "https://www.animenewsnetwork.com/news/2026-11-30/titan-manga-licenses-a-nobody-way-up-to-an-exploration-hero-manga/.244277",
-      "summary": "Terio Teri's manga adaptation of Kaito's light novel series will release in English on June 1",
-      "publisher": "Anime News Network",
-      "category": "Entertainment",
-      "publishedAt": "2026-11-30T15:15:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gAA/cms/news.10/244277/unnamed-6.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Manga"
-    },
-    {
-      "title": "Xi Jinping invites Kim Jong-un to China for state visit",
-      "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
-      "summary": "North Korean leader could head to China by train on Monday amid speculation over Kim-Trump meeting The North Korean leader, Kim Jong-un, will travel to China at Xi Jinping’s invitation, state media in both countries reported, possibly leaving as soon as Monday, amid renewed speculation about a Trump-Kim meeting. Pyongyang’s official Korean Central News Agenc",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "publishedAt": "2026-11-30T15:10:33.000Z",
-      "image": "https://i.guim.co.uk/img/media/a406169e168f7dcf703aa177cec24da482d04190/549_79_3358_2687/master/3358.jpg?width=140&quality=85&auto=format&fit=max&s=edbfce97e0da61b2a70e676ebf92402a",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "World Affairs"
-    },
-    {
-      "title": "Bari Imam House case: IHC dismisses appeal against sealing of property",
-      "url": "https://www.dawn.com/news/2048132/bari-imam-house-case-ihc-dismisses-appeal-against-sealing-of-property",
-      "summary": "ISLAMABAD: The Islamabad High Court (IHC) dismissed on Monday an intra-court appeal (ICA) against the sealing of the Bari Imam House-related property in the federal capital, ruling that the matter required adjudication by the Capital Development Authority (CDA) in the first instance. The CDA sealed the property on Oct 30 in a joint operation with the distric",
-      "publisher": "Dawn",
-      "category": "World News",
-      "publishedAt": "2026-11-30T15:06:27.000Z",
-      "image": "https://i.dawn.com/large/2026/11/30183726228aeb5.webp",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Dragon Quest Monsters: The Withered World Game Review",
-      "url": "https://www.animenewsnetwork.com/review/game/nintendo-switch-nintendo-switch-2-playstation-5-microsoft-windows-xbox-series-x-and-series-s/dragon-/.244324",
-      "summary": "The monsters are terrific, the leads likable, and the world charming.",
-      "publisher": "Anime News Network",
-      "category": "Gaming",
-      "publishedAt": "2026-11-30T15:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFL/cms/game-review/244324/dragon-quest-monsters-the-withered-world-package-art.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Nintendo"
-    },
-    {
-      "title": "French court upholds former French president Sarkozy's jail term over Libya financing",
-      "url": "https://www.dawn.com/news/2048139/french-court-upholds-former-french-president-sarkozys-jail-term-over-libya-financing",
-      "summary": "A French appeals court on Monday upheld former president Nicolas Sarkozy’s conviction and five-year prison sentence for criminal conspiracy over seeking illegal Libyan financing for his 2007 election campaign. The court said Sarkozy played a “decisive role” in the scheme of which he was the “sole beneficiary”. If Sarkozy appeals the ruling to France’s highes",
-      "publisher": "Dawn",
-      "category": "World News",
-      "publishedAt": "2026-11-30T14:54:47.000Z",
-      "image": "https://i.dawn.com/large/2026/11/30195204fbc4cd2.webp",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Politics"
-    },
-    {
-      "title": "Arsenal’s Konsa unfazed by Arteta ban ahead of Brentford clash",
-      "url": "https://arynews.tv/arsenals-konsa-unfazed-by-arteta-ban-ahead-of-brentford-clash",
-      "summary": "Arsenal’s Konsa unfazed by Arteta ban ahead of Brentford clash",
-      "publisher": "ARY News",
-      "category": "Sports",
-      "publishedAt": "2026-11-30T14:51:55.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/09/FotoJet-2026-09-19T231648.549.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Attempted murder investigation into Marseille violence",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmlydkkg344ko",
-      "summary": "Bulgarian prosecutors open an attempted murder investigation after violence at a Europa League match between Levski Sofia and Marseille in France.",
-      "publisher": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-11-30T14:48:06.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/51d6/live/99091de0-ecc5-11f1-b324-798a232d0975.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Football"
-    },
-    {
-      "title": "PM says Channel 4 must 'listen carefully' to abuse victims over Huw Edwards film",
-      "url": "https://www.bbc.co.uk/news/articles/c9ly4zz6vr22o",
-      "summary": "Andy Burnham says hearing from perpetrators risks \"drowning out the voices of victims\".",
-      "publisher": "BBC Entertainment & Arts",
-      "category": "Entertainment",
-      "publishedAt": "2026-11-30T14:36:25.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/b4be/live/c34888b0-ecc1-11f1-b324-798a232d0975.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Movies"
-    },
-    {
-      "title": "Magic Knight Rayearth ‒ Episode 8",
-      "url": "https://www.animenewsnetwork.com/review/magic-knight-rayearth/episode-8/.244282",
-      "summary": "Congrats to Rafaga and CLAMP for predicting Black Clover and Mashle .",
-      "publisher": "Anime News Network",
-      "category": "Entertainment",
-      "publishedAt": "2026-11-30T14:30:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHT/cms/episode-review.5/244282/rayearth.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "TV Shows"
-    },
-    {
-      "title": "Sophie Cunningham fires back at losing bettors flooding her DMs",
-      "url": "https://arynews.tv/sophie-cunningham-fires-back-at-losing-bettors-flooding-her-dms",
-      "summary": "Sophie Cunningham fires back at losing bettors flooding her DMs",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-11-30T14:28:58.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Sophie-Cunningham-reads-the-DMs.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": "Environment"
-    },
-    {
-      "title": "SBCA continues crackdown on illegal constructions across Karachi",
-      "url": "https://arynews.tv/sbca-continues-crackdown-on-illegal-constructions-across-karachi",
-      "summary": "SBCA continues crackdown on illegal constructions across Karachi",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-11-30T14:24:13.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Karachi-SBCA.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Fazal ur Rehman’s close aide Amanullah’s properties ordered frozen",
-      "url": "https://arynews.tv/fazal-ur-rehman-close-aide-amanullahs-properties-ordered-frozen",
-      "summary": "Fazal ur Rehman’s close aide Amanullah’s properties ordered frozen",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-11-30T14:21:11.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/10/FotoJet-2026-10-07T234324.886.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Wandance Manga Goes on Hiatus",
-      "url": "https://www.animenewsnetwork.com/news/2026-11-30/wandance-manga-goes-on-hiatus/.244296",
-      "summary": "Manga's live-action film adaptation opened in Japan on Friday",
-      "publisher": "Anime News Network",
-      "category": "Entertainment",
-      "publishedAt": "2026-11-30T14:15:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gK3/cms/news.7/214530/wandance.jpg.png.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Manga"
-    },
-    {
-      "title": "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself",
-      "url": "https://www.dawn.com/news/2048135/anthropic-ceo-amodei-outlines-plan-to-put-speed-limit-on-ai-improving-itself",
-      "summary": "Anthropic will adopt a short waiting period before deploying any new frontier models to improve the capabilities of future AI models, CEO Dario Amodei said in a blog post on Monday, in the company’s push for safe development of AI. For the first 14 days after training each model that advances the frontier, Anthropic will not apply that model to research aime",
-      "publisher": "Dawn",
-      "category": "Technology",
-      "publishedAt": "2026-11-30T14:13:21.000Z",
-      "image": "https://i.dawn.com/large/2026/02/2809440377e3ac7.webp",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": "Artificial Intelligence"
-    },
-    {
-      "title": "Punjab takes action against businesses not using EIMS system",
-      "url": "https://arynews.tv/punjab-takes-action-against-businesses-not-using-eims-system",
-      "summary": "Punjab takes action against businesses not using EIMS system",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-11-30T14:12:41.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Electronic-Invoice-Management-System.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Sophie Cunningham embraces western style in viral photoshoot",
-      "url": "https://arynews.tv/sophie-cunningham-embraces-western-style-in-viral-photoshoot",
-      "summary": "Sophie Cunningham embraces western style in viral photoshoot",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-11-30T14:09:48.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Sophie-Cunningham-16.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Kent pupil referred to Prevent after singing Irish protest song at school",
-      "url": "https://www.theguardian.com/uk-news/2026/nov/30/kent-pupil-referred-prevent-singing-irish-protest-song-school-assembly",
-      "summary": "Parents of A-level student question whether racial stereotyping played a role in referral to counter-terrorism programme An A-level student has been referred to the counter-terrorism programme Prevent after he sang an Irish protest song at a remembrance assembly at his Kent school. Daniyal Mughal, 18, is in his final year at Maidstone grammar school for girl",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "publishedAt": "2026-11-30T14:00:54.000Z",
-      "image": "https://i.guim.co.uk/img/media/755e55d274c75f036994227e9626b0b94d2dd226/1064_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=0ece85eb8c06c3f88669365dce7dfdda",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "This Week in Mobile Games - I Can't Provide A Translation For That, Dave",
-      "url": "https://www.animenewsnetwork.com/this-week-in-mobile-games/2026-11-30/.244112",
-      "summary": "Players of the new Muv-Luv game Girls Garden got an unpleasant surprise on certain platforms this week, plus the return of LADS' catboys!",
-      "publisher": "Anime News Network",
-      "category": "Entertainment",
-      "publishedAt": "2026-11-30T14:00:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEF/cms/this-week-in-mobile-games/244112/yatayatagrass.png.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
     }
   ]
 }
