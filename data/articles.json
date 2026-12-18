@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:28:13.056Z",
+  "updatedAt": "2026-12-18T23:52:00.108Z",
   "articles": [
     {
       "title": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
@@ -15,6 +15,369 @@
       "subcategory": null
     },
     {
+      "title": "Netflix's Castlevania Studio Unveils First Trailer for Dark Animated Hamlet Movie",
+      "url": "https://www.cbr.com/hamlet-trailer-powerhouse-animation/",
+      "summary": "A first look is revealed at the world's first feature-length animated Shakespeare adaptation.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-18T23:41:56.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/hamlet-powerhouse-animation.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Game Boy Classic Officially Returns With Physical Release After 32 Years",
+      "url": "https://www.cbr.com/game-boy-classic-officially-returns-with-physical-release-after-32-years/",
+      "summary": "Even after three decades, the Game Boy Classic is still getting new, physical games that retro gamers can dive straight into and enjoy.",
+      "publisher": "Comic Book Resources",
+      "category": "Gaming",
+      "publishedAt": "2026-12-18T23:30:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/10/hardest-game-boy-games-all-time.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Immigrant detainees sue ICE contractor over wages as low as $3 a shift",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/corecivic-lawsuit-wage-theft",
+      "summary": "Private prison operator CoreCivic accused of enriching itself by not paying detainees who perform labor nationwide Immigrant detainees are suing private prison operator CoreCivic for wage theft, accusing the company of enriching itself from their labor at two New Mexico immigration detention centers while flouting the state’s minimum wage law. In a lawsuit f",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-18T23:26:27.000Z",
+      "image": "https://i.guim.co.uk/img/media/14d81584ee02c4f56827ad53f11f4c89df477951/792_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=ae691087348a1f544d4627f0819a2bb8",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Business"
+    },
+    {
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o",
+      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+      "publisher": "BBC World News",
+      "category": "World News",
+      "publishedAt": "2026-12-18T23:17:49.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "10 Greatest Single-Player RPGs of the Last 5 Years, Ranked",
+      "url": "https://www.cbr.com/greatest-single-player-rpgs-last-5-years-ranked/",
+      "summary": "From GTA 6 to Elden Ring to The Legend of Zelda, these are the best single-player games of the past 5 years.",
+      "publisher": "Comic Book Resources",
+      "category": "Gaming",
+      "publishedAt": "2026-12-18T23:15:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/06/elden-ring-monster.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Nintendo"
+    },
+    {
+      "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+      "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o",
+      "summary": "The Hong Kong activist's letters to friends have become a way to hold onto the city as his world stopped.",
+      "publisher": "BBC World News",
+      "category": "World News",
+      "publishedAt": "2026-12-18T23:01:59.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5cc8/live/5e593c70-fae4-11f1-9a3b-5d1eca5dc5f4.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "World Affairs"
+    },
+    {
+      "title": "Chainsaw Man Officially Brings Back Denji, Power & Makima for New Global Release",
+      "url": "https://www.cbr.com/chainsaw-man-devil-crush-global-release/",
+      "summary": "Chainsaw Man finally reunites Denji, Power and Makima as fans get their first look at an exciting new global release.",
+      "publisher": "Comic Book Resources",
+      "category": "World News",
+      "publishedAt": "2026-12-18T23:00:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2023/12/makima-chainsawman.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "World Affairs"
+    },
+    {
+      "title": "Stranger Things' Official Return Is Just One Month Away",
+      "url": "https://www.cbr.com/stranger-things-the-first-shadow-one-month-away/",
+      "summary": "One of the most underrated Stranger Things spin-off stories is about to make a major comeback.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-18T23:00:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/07/stranger-things-netflix.webp",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
+      "summary": "The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.",
+      "publisher": "BBC World News",
+      "category": "World News",
+      "publishedAt": "2026-12-18T22:41:40.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Business"
+    },
+    {
+      "title": "Dune Officially Returns in 2027 With Ultimate Trilogy Release",
+      "url": "https://www.cbr.com/dune-trilogy-steelbook-library-case/",
+      "summary": "The definitive cinematic Dune collection will arrive next year.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-18T22:39:17.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/dune-part-three-paul-atreides.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Trump’s Epstein bill veto was ‘worst thing he could have done for country, party and himself’, says critic Thomas Massie – US politics live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
+      "summary": "Outgoing congressman, who co-sponsored the legislation, says Trump ‘came out looking horrible’; survivors begin applications to force release of more files Sign up for the Breaking News US email Further to my last post, the House ethics committee said it had examined bank records that showed Cory Mills making a series of deposits at ATMs, “frequently made wi",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-18T22:38:29.000Z",
+      "image": "https://i.guim.co.uk/img/media/efeff617e2b1df899f811923c662adb9eb28409d/372_0_3724_2979/master/3724.jpg?width=140&quality=85&auto=format&fit=max&s=ac642219abf52cc2e6e21e3735d2f097",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Politics"
+    },
+    {
+      "title": "Scientists discover first new land mammal in the US for 88 years",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
+      "summary": "Tiny shrew has probably been around since Pleistocene era, scientists say, and is thriving in Colorado mountains Scientists have discovered the first new US land mammal in more than 80 years – a species of shrew, previously unknown to biology – in the remote San Juan mountains of south-west Colorado. The tiny mammal, measuring just 76mm (3in) long and weighi",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-18T22:38:28.000Z",
+      "image": "https://i.guim.co.uk/img/media/0aa94c72e36e56d0785c969f08e3e917c8e779b2/139_0_1349_1080/master/1349.jpg?width=140&quality=85&auto=format&fit=max&s=bdf0b53ba6d5999f2ac067878b9e49b5",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Environment"
+    },
+    {
+      "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
+      "summary": "Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’ Get our breaking news email , free app or daily news podcast The Australian government has failed to reach a funding deal with the European Space Agency (ESA) to send Australian of the Year, astronaut Katherine Bennell-Pegg, to the International Space Stat",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-18T22:26:37.000Z",
+      "image": "https://i.guim.co.uk/img/media/c6baf78604459d8fb5c9a31d3660562e2b810638/2549_920_4733_3787/master/4733.jpg?width=140&quality=85&auto=format&fit=max&s=765de6579d1365b59f599351d229e652",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Politics"
+    },
+    {
+      "title": "Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to be cancelled in the first place",
+      "url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
+      "summary": "Rules for third-party events on Steam are being changed to make things better for organizers, and to avoid the problem that brought down the Next Fest planned for February.",
+      "publisher": "PC Gamer",
+      "category": "Gaming",
+      "publishedAt": "2026-12-18T22:18:01.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/rb6dXdQqbw9PMGNwL5V5ha-1920-80.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "PC Gaming"
+    },
+    {
+      "title": "LEGO Officially Reveals New Free 168-Piece Set Coming December 23",
+      "url": "https://www.cbr.com/lego-officially-reveals-new-free-168-piece-set-coming-december-23/",
+      "summary": "LEGO has just unveiled a fairly rare, new 168-piece set celebrating a certain animal that will come for free for every purchaser this December.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-18T22:15:11.000Z",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "\"Marinette Dupain-Cheng\" Is an Action-Free Masterpiece Episode for Miraculous",
+      "url": "https://www.cbr.com/miraculous-tales-of-ladybug-cat-noir-season-7-episode-5-review/",
+      "summary": "\"Marinette Dupain-Cheng\" is all curveballs, and Miraculous fans will absolutely adore every minute of it.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-18T22:15:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/miraculous-s7-e5-p22.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "TV Shows"
+    },
+    {
+      "title": "Star Wars Boss Dave Filoni Reveals His 1 Rule for Bringing Back Anakin Skywalker",
+      "url": "https://www.cbr.com/dave-filoni-rule-anakin-skywalker-return-star-wars/",
+      "summary": "The new Star Wars co-head isn't messing with Anakin's legacy.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-18T22:13:21.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/anakin-skywalker-star-wars-ahsoka-red-lightsaber.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Luigi Mangione sentenced to 35 years in prison in killing of healthcare CEO – as it happened",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
+      "summary": "This live blog is now closed. You can read our full report here: Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO at the Manhattan courthouse Luigi Mangione is expected to wear normal attire to court rather than jail garb. Continue reading...",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-18T22:00:36.000Z",
+      "image": "https://i.guim.co.uk/img/media/17a98a4f0145f618635f838bf3ac8c5f3e255cd8/100_0_2832_2268/master/2832.jpg?width=140&quality=85&auto=format&fit=max&s=f9bac4688f837c2b9525a0f47bb72850",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Business"
+    },
+    {
+      "title": "7 Greatest Avengers: Doomsday Cameos, Ranked",
+      "url": "https://www.cbr.com/avengers-doomsday-biggest-cameos-surprises-list-ranked/",
+      "summary": "There are a few new chairs to add to Avengers: Doomsday's cast list now that the film is playing in theaters.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-18T22:00:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/doctor-doom-reaching-out-in-avengers-doomsday.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Comics"
+    },
+    {
+      "title": "And the award for passing the buck goes to … Howard Lutnick’s Nvidia testimony",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/howard-lutnick-senate-testimony-analysis",
+      "summary": "The US commerce secretary’s pugnacious performance at a Senate panel may have pleased Trump but left critics cold Howard Lutnick did enough to stay in favour with the one man who matters. The commerce secretary defended himself “very well”, Donald Trump told the Fox Business network , adding: “I can’t imagine he’ll need a pardon.” But his testimony on Thursd",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-18T21:54:43.000Z",
+      "image": "https://i.guim.co.uk/img/media/24b654c944545c0dfcf92274e2e5a7cc1a163de3/321_0_4736_3788/master/4736.jpg?width=140&quality=85&auto=format&fit=max&s=d3e773806e3f4cbe3e42f85928a7820c",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Politics"
+    },
+    {
+      "title": "Diaz and Upamecano earn Bayern win over Werder Bremen",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o",
+      "summary": "Watch highlights as Bayern Munich end 2026 with a comfortable home win over Werder Bremen in the Bundesliga.",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-18T21:46:09.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/b474/live/02d348d0-fb2c-11f1-b462-6bbda1ac84cb.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Football"
+    },
+    {
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "publisher": "BBC World News",
+      "category": "World News",
+      "publishedAt": "2026-12-18T21:45:15.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo",
+      "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+      "publisher": "BBC World News",
+      "category": "World News",
+      "publishedAt": "2026-12-18T21:18:24.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/dc02/live/1941a3d0-1a76-11ef-80aa-699d54c46324.png",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Plymouth boss Cleverley on brink of leaving for Rosenborg",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo",
+      "summary": "Plymouth Argyle boss Tom Cleverley on brink of joining Norwegian club Rosenborg.",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-18T21:17:26.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d789/live/12522b60-fb26-11f1-83aa-1be806eb3ef7.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Football"
+    },
+    {
+      "title": "Woman very seriously injured on ride at Glasgow indoor carnival",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
+      "summary": "Two others also in hospital after incident at Scottish Event Campus where Irn-Bru Carnival was taking place A 44-year-old woman is in a life-threatening condition after being injured on a ride at an indoor carnival in Glasgow. A nine-year-old girl and a 21-year-old woman are also in hospital after the incident at the Irn-Bru Carnival on Friday, which a witne",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-18T20:55:57.000Z",
+      "image": "https://i.guim.co.uk/img/media/d22190e6b42d6a2b4643fc66905eac019100c636/66_260_4825_3860/master/4825.jpg?width=140&quality=85&auto=format&fit=max&s=0a134d174f9944673a277e922b053dfc",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo",
+      "summary": "Federico Chiesa wants Serie A return, Real Madrid hope to complete JJ Gabriel signing, and Bruno Fernandes is wanted by European trio.",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-18T20:53:24.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a956/live/3b9f8320-fb24-11f1-b476-73bd23d0bc34.png",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Football"
+    },
+    {
+      "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+      "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+      "summary": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on Friday in Los Angeles at the age of 84. “With heavy hearts, we say goodbye to our belov",
+      "publisher": "The Guardian",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-18T20:48:02.000Z",
+      "image": "https://i.guim.co.uk/img/media/2b3fd70b82927bc37728029a9d62c1993e630769/20_0_4788_3832/master/4788.jpg?width=140&quality=85&auto=format&fit=max&s=2de15adac9c07a8ab452e48308612d90",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Movies"
+    },
+    {
+      "title": "Bitcoin likely to remain subdued next year after a painful 2026",
+      "url": "https://arynews.tv/bitcoin-likely-to-remain-subdued-next-year-after-a-painful-2026",
+      "summary": "Bitcoin likely to remain subdued next year after a painful 2026",
+      "publisher": "ARY News",
+      "category": "World News",
+      "publishedAt": "2026-12-18T20:32:20.000Z",
+      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/Bitcoin.jpg",
+      "regions": [
+        "PK"
+      ],
+      "subcategory": null
+    },
+    {
       "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
       "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o",
       "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
@@ -22,19 +385,6 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-18T20:23:54.000Z",
       "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Luigi Mangione sentencing updates: Brian Thompson’s family gives emotional impact statements - live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
-      "summary": "Mangione faces a potential life sentence after he pleaded guilty to federal stalking charges Mangione to be sentenced in Manhattan at the Manhattan courthouse Luigi Mangione is expected to wear normal attire to court rather than jail garb. Continue reading...",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "publishedAt": "2026-12-18T20:19:07.000Z",
-      "image": "https://i.guim.co.uk/img/media/7df582b882ca12ff992d390e68810bede4b6591f/333_0_3180_2544/master/3180.jpg?width=140&quality=85&auto=format&fit=max&s=6357bd20d7d83992b2f11b4fdc867643",
       "regions": [
         "GLOBAL"
       ],
@@ -78,19 +428,6 @@
         "GLOBAL"
       ],
       "subcategory": "Business"
-    },
-    {
-      "title": "Trump’s Epstein bill veto was ‘worst thing he could have done for country, party and himself’, says critic Thomas Massie – US politics live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
-      "summary": "Outgoing congressman, who co-sponsored the legislation, says Trump ‘came out looking horrible’; survivors begin applications to force release of more files Sign up for the Breaking News US email Further to my last post, the House ethics committee said it had examined bank records that showed Cory Mills making a series of deposits at ATMs, “frequently made wi",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "publishedAt": "2026-12-18T20:11:08.000Z",
-      "image": "https://i.guim.co.uk/img/media/efeff617e2b1df899f811923c662adb9eb28409d/372_0_3724_2979/master/3724.jpg?width=140&quality=85&auto=format&fit=max&s=ac642219abf52cc2e6e21e3735d2f097",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Politics"
     },
     {
       "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
@@ -195,19 +532,6 @@
         "GLOBAL"
       ],
       "subcategory": "Comics"
-    },
-    {
-      "title": "Woman in life-threatening condition after injury on ride at Glasgow indoor carnival",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
-      "summary": "Two others also in hospital after incident at Scottish Event Campus where Irn-Bru Carnival was taking place A woman is in a life-threatening condition after being injured on a ride at an indoor carnival in Glasgow. A nine-year-old girl and another woman are also in hospital after the incident at the Irn-Bru Carnival on Friday. Continue reading...",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "publishedAt": "2026-12-18T19:39:25.000Z",
-      "image": "https://i.guim.co.uk/img/media/d22190e6b42d6a2b4643fc66905eac019100c636/66_260_4825_3860/master/4825.jpg?width=140&quality=85&auto=format&fit=max&s=0a134d174f9944673a277e922b053dfc",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
     },
     {
       "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
@@ -401,19 +725,6 @@
       "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Chagai.jpg",
       "regions": [
         "PK",
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "publisher": "BBC World News",
-      "category": "World News",
-      "publishedAt": "2026-12-18T18:22:59.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
-      "regions": [
         "GLOBAL"
       ],
       "subcategory": null
@@ -64875,318 +65186,6 @@
         "GLOBAL"
       ],
       "subcategory": "World Affairs"
-    },
-    {
-      "title": "Delia Smith joins campaign against £1.2bn Norfolk datacentre",
-      "url": "https://www.theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks",
-      "summary": "Writer and broadcaster speaks out against environmental impacts of such developments and risks of AI She may have taught the nation to boil an egg, but now Delia Smith is hoping she can turn down the heat on climate change. The veteran food writer and broadcaster has joined campaigners in a fight against a £1.2bn datacentre in Norfolk. If approved, construct",
-      "publisher": "The Guardian",
-      "category": "Technology",
-      "publishedAt": "2026-11-30T19:48:14.000Z",
-      "image": "https://i.guim.co.uk/img/media/eaf0c3dffa36419eab8c6988461c58201d283524/0_296_5464_4369/master/5464.jpg?width=140&quality=85&auto=format&fit=max&s=d6f4ddaa58b1082e02717f23c46f5a1f",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Artificial Intelligence"
-    },
-    {
-      "title": "Italian court fines Netflix over movie joke about Michelangelo’s David’s penis",
-      "url": "https://www.theguardian.com/world/2026/nov/30/netflix-italian-court-michelangelo-joke",
-      "summary": "Court orders streamer to pay over €400,000 for comment in Michael Bay thriller 6 Underground, starring Ryan Reynolds A Florence court has ordered Netflix to pay more than €400,000 to Italy’s ministry of culture over an allegedly crude joke made in a film about the size of the penis on Michelangelo’s famous sculpture, David. The dispute centred on a digitised",
-      "publisher": "The Guardian",
-      "category": "Entertainment",
-      "publishedAt": "2026-11-30T19:45:38.000Z",
-      "image": "https://i.guim.co.uk/img/media/9707875537a020371e4dcc30e347a4e46ba13c14/643_0_6402_5125/master/6402.jpg?width=140&quality=85&auto=format&fit=max&s=01f4a665f929c6dddfe7765215584f4e",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
-      "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo",
-      "summary": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
-      "publisher": "BBC World News",
-      "category": "World News",
-      "publishedAt": "2026-11-30T19:37:09.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4f58/live/1f2919a0-ece1-11f1-bea7-dbdff43ac2cf.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Politics"
-    },
-    {
-      "title": "Riyadh’s localization forum targets SR510 billion in deals as Saudi Arabia pivots toward exports",
-      "url": "https://arynews.tv/riyadhs-localization-forum-targets-sr510-billion-in-deals-as-saudi-arabia-pivots-toward-exports",
-      "summary": "Riyadh’s localization forum targets SR510 billion in deals as Saudi Arabia pivots toward exports",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-11-30T19:34:02.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/Energy-minister-Energy-Minister.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Firefly Wedding ‒ Episode 8",
-      "url": "https://www.animenewsnetwork.com/review/firefly-wedding/episode-8/.244304",
-      "summary": "Shinpei has no intention of letting the two get off the island.",
-      "publisher": "Anime News Network",
-      "category": "Entertainment",
-      "publishedAt": "2026-11-30T19:30:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGA/cms/episode-review.5/244304/firefly-wedding-8.png.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "TV Shows"
-    },
-    {
-      "title": "MQM-P prepares protest strategy for Sindh Assembly session",
-      "url": "https://arynews.tv/mqm-p-prepares-protest-strategy-for-sindh-assembly-session",
-      "summary": "MQM-P prepares protest strategy for Sindh Assembly session",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-11-30T19:26:07.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/08/mqm.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "What Spain's election means for Europe",
-      "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o",
-      "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
-      "publisher": "BBC World News",
-      "category": "World News",
-      "publishedAt": "2026-11-30T19:23:04.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Politics"
-    },
-    {
-      "title": "Punjab introduces three ways to activate T-Cash Cards",
-      "url": "https://arynews.tv/punjab-introduces-three-ways-to-activate-t-cash-cards",
-      "summary": "Punjab introduces three ways to activate T-Cash Cards",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-11-30T19:22:59.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/T-card-1.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Kuwait seizes 362 Crypto mining rigs from five homes in Sabah Al-Ahmad",
-      "url": "https://arynews.tv/kuwait-seizes-362-crypto-mining-rigs-from-five-homes-in-sabah-al-ahmad",
-      "summary": "Kuwait seizes 362 Crypto mining rigs from five homes in Sabah Al-Ahmad",
-      "publisher": "ARY News",
-      "category": "Technology",
-      "publishedAt": "2026-11-30T19:03:05.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/Kuwait-Illegal-Crypto-Mining.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Archers to continue recording in Birmingham",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gnp3ndwnxo",
-      "summary": "Matt Brittin has confirmed to MPs the long-running soap will continue to be recorded in Birmingham.",
-      "publisher": "BBC Entertainment & Arts",
-      "category": "Entertainment",
-      "publishedAt": "2026-11-30T19:02:35.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/176f/live/b0e7ba10-ed02-11f1-acab-11ae6ecdc5c2.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Millwall release Baker-Boaitey after social media posts",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c64gnp3nxlpeo",
-      "summary": "Millwall terminate the contract of forward Benicio Baker-Boaitey after social media posts critical of senior figures at the club.",
-      "publisher": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-11-30T19:00:59.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/efda/live/fe5e1d50-ece6-11f1-bea7-dbdff43ac2cf.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Football"
-    },
-    {
-      "title": "Chief Justice of Pakistan launches nationwide free legal aid program",
-      "url": "https://arynews.tv/chief-justice-of-pakistan-launches-nationwide-free-legal-aid-program",
-      "summary": "Chief Justice of Pakistan launches nationwide free legal aid program",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-11-30T18:53:24.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/08/Supreme-Court.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "CM Punjab thanks Nobel Sustainability Trust for honour",
-      "url": "https://arynews.tv/cm-punjab-thanks-nobel-sustainability-trust-for-honour",
-      "summary": "CM Punjab thanks Nobel Sustainability Trust for honour",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-11-30T18:49:28.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/FotoJet-2026-11-30T232623.101.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo",
-      "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
-      "publisher": "BBC World News",
-      "category": "World News",
-      "publishedAt": "2026-11-30T18:41:40.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8d3e/live/87c0ff20-ecee-11f1-9371-396fb86471bd.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "OGRA loses authority to set LPG prices for consumers under new policy",
-      "url": "https://arynews.tv/ogra-loses-authority-to-set-lpg-prices-for-consumers-under-new-policy",
-      "summary": "OGRA loses authority to set LPG prices for consumers under new policy",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-11-30T18:39:43.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/10/Pakistan-Abolishes-LPG-Quota-System-Introduces-Competitive-Auctions.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "UK wants to be ready for war in 1000 days",
-      "url": "https://arynews.tv/uk-wants-to-be-ready-for-war-in-1000-days",
-      "summary": "UK wants to be ready for war in 1000 days",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-11-30T18:37:49.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/UK-War.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Conflicts"
-    },
-    {
-      "title": "Two burglar plead guilty after breaking into William and Kate’s Anmer Hall home",
-      "url": "https://arynews.tv/two-burglar-plead-guilty-after-breaking-into-william-and-kates-anmer-hall-home",
-      "summary": "Two burglar plead guilty after breaking into William and Kate’s Anmer Hall home",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-11-30T18:36:07.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Prince-William-Kate-Middleton.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Karachi: 23 buildings of ABAD members de-sealed after talks with government",
-      "url": "https://arynews.tv/karachi-23-buildings-of-abad-members-de-sealed-after-talks-with-government",
-      "summary": "Karachi: 23 buildings of ABAD members de-sealed after talks with government",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-11-30T18:32:30.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/ABAD-Karachi.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": "Politics"
-    },
-    {
-      "title": "Man dies after consuming apricot kernels",
-      "url": "https://arynews.tv/man-dies-after-consuming-apricot-kernels",
-      "summary": "Man dies after consuming apricot kernels",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-11-30T18:32:23.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/FotoJet-2026-11-30T223300.293.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "GTA 6 patch 1.003 fixes stuck missions, wild weather, and character swaps on PS5",
-      "url": "https://arynews.tv/gta-6-patch-1-003-fixes-stuck-missions-ps5",
-      "summary": "GTA 6 patch 1.003 fixes stuck missions, wild weather, and character swaps on PS5",
-      "publisher": "ARY News",
-      "category": "Gaming",
-      "publishedAt": "2026-11-30T18:32:14.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/GTA-6-PS5.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": "PlayStation"
-    },
-    {
-      "title": "NCCIA arrests suspect involved in Rs9.8m fraud through fake media house",
-      "url": "https://arynews.tv/nccia-arrests-suspect-involved-in-rs9-8m-fraud-through-fake-media-house",
-      "summary": "NCCIA arrests suspect involved in Rs9.8m fraud through fake media house",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-11-30T18:31:01.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/NCCIA-3.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Apple taps news publishers to power responses from Siri AI",
-      "url": "https://arynews.tv/apple-taps-siri-ai-news-publishers-to-power-responses",
-      "summary": "Apple taps news publishers to power responses from Siri AI",
-      "publisher": "ARY News",
-      "category": "Technology",
-      "publishedAt": "2026-11-30T18:31:00.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Apple-taps-Siri-AI.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": "Artificial Intelligence"
-    },
-    {
-      "title": "FX Fighter Kurumi-chan ‒ Episode 9",
-      "url": "https://www.animenewsnetwork.com/review/fx-fighter-kurumi-chan/episode-9/.244292",
-      "summary": "Someone has to lose so the winners can look more impressive, and as someone who specifically isn't the main character, Mebuki is the perfect choice. She's the goddamn Krillin of the foreign exchange fighting show.",
-      "publisher": "Anime News Network",
-      "category": "Entertainment",
-      "publishedAt": "2026-11-30T18:30:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gUD/cms/episode-review.5/244292/fxfk091.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "TV Shows"
-    },
-    {
-      "title": "Tactics, January spending and financial fears as Man Utd face relegation fight",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c64gnwre1z9wo",
-      "summary": "Manchester United are second bottom of the Premier League and haven't won since August - it is time to start thinking about what would happen if they went down?",
-      "publisher": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-11-30T18:28:53.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/efa9/live/22e8e820-ecde-11f1-a094-5fdc692f3e33.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Football"
     }
   ]
 }
