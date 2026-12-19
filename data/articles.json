@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:45:18.451Z",
+  "updatedAt": "2026-12-19T22:57:37.701Z",
   "articles": [
     {
       "title": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
@@ -15,6 +15,395 @@
       "subcategory": null
     },
     {
+      "title": "Match of the Day",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035znn",
+      "summary": "Five games from the Premier League, including high-flying Hull’s trip to Manchester City.",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-19T23:37:55.000Z",
+      "image": "https://ichef.bbci.co.uk/images/ic/1024x576/p0ptyp8n.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Football"
+    },
+    {
+      "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
+      "url": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
+      "summary": "\"Just swap 'em around, it'll work this time for sure.\"",
+      "publisher": "PC Gamer",
+      "category": "Gaming",
+      "publishedAt": "2026-12-19T22:50:57.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/cQ6vjk2kxQg9PjYKnYoLVV-1920-80.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Xbox"
+    },
+    {
+      "title": "Watkins attracting Premier League interest - Sunday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o",
+      "summary": "Ollie Watkins might be handed a route back to the Premier League, Manchester United are assessing left-back options, Dominik Szoboszlai is considering his Liverpool future, plus more.",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-19T22:50:08.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/6820/live/fc563ec0-fbe1-11f1-8a11-ef5424b11305.png",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Football"
+    },
+    {
+      "title": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+      "summary": "The attack is the latest in the Trump administration’s deadly campaign against alleged drug traffickers The US military says its latest attack on a small vessel in the eastern Pacific Ocean left three survivors, marking another strike in the Trump administration’s campaign against alleged drug traffickers in Latin America. US Southern Command said in a state",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-19T22:47:05.000Z",
+      "image": "https://i.guim.co.uk/img/media/70490da989c7b82acc4fce94e7a1c942e39275ff/296_180_2394_1917/master/2394.jpg?width=140&quality=85&auto=format&fit=max&s=2669cc66ce74f0c810fcbe99fa8ae67e",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Politics"
+    },
+    {
+      "title": "Six police injured during Tel Aviv protests against new Israeli government",
+      "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+      "summary": "Gadi Eisenkot calls for calm as police Netanyahu supporters throw rocks at officers and fire pyrotechnic devices Six Israeli police officers were wounded on Saturday, the force said, as supporters of the former prime minister Benjamin Netanyahu rallied in Tel Aviv against his newly elected replacement, Gadi Eisenkot. Earlier, Netanyahu had told his supporter",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-19T22:46:48.000Z",
+      "image": "https://i.guim.co.uk/img/media/7ebe000a103d851e117f11bafb33395908c0ea1d/819_0_4167_3335/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=1c05f4d06f14a3295e9a4f956b87d053",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Politics"
+    },
+    {
+      "title": "'Thief of our own wallets again' - Reedijk bemoans Hibs collapse",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c67020dp5117o",
+      "summary": "After yet another disappointing result at Easter Road, Hibernian head coach Marink Reedijk bemoans the \"easy mistakes\" made by his players.",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-19T22:44:58.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/fd8c/live/58424ef0-fbe1-11f1-8a11-ef5424b11305.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Football"
+    },
+    {
+      "title": "Persona 4 Revival's new graphics come with some beefy recommended hardware",
+      "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
+      "summary": "Don't take it Persona-lly.",
+      "publisher": "PC Gamer",
+      "category": "Technology",
+      "publishedAt": "2026-12-19T22:41:42.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/MMKtGTRMH4GYhxPut6LeF4-1920-80.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/",
+      "summary": "CD Projekt and BioWare have a lot of shared history.",
+      "publisher": "PC Gamer",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-19T22:41:17.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/AkFacW76y85sYo8Pq9Br5-1920-80.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Spurs crying out for a goalscorer - and a penalty",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o",
+      "summary": "Tottenham Hotspur desperately need a goalscorer, with Dominic Solanke missing a sitter in the defeat at Liverpool and penalties proving elusive.",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-19T22:40:02.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2ee7/live/2ab143f0-fbec-11f1-8dc0-6d86132c68dd.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Football"
+    },
+    {
+      "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
+      "summary": "Organizers reportedly play pre-recorded cheers as critics disrupt remarks at event founded by late Charlie Kirk JD Vance was met with a mix of cheers and loud boos at Turning Point USA’s annual convention in Phoenix, Arizona, on Saturday, fueling further speculation about the viability of his likely presidential bid as he focused on promoting his vision for",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-19T22:38:37.000Z",
+      "image": "https://i.guim.co.uk/img/media/627dcb495558d289c7bb0dc46264ceb1c6fb31f8/242_0_2423_1939/master/2423.jpg?width=140&quality=85&auto=format&fit=max&s=f40160651f29251ea44f0eefae15edfd",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Pochettino was once his 'protection', now Arteta is the benchmark",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo",
+      "summary": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-19T22:30:48.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5cb2/live/8e1253c0-fb2a-11f1-8cff-032d5705a4e0.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Football"
+    },
+    {
+      "title": "What's Coming to Peacock in January 2027? Everything Arriving Next Month",
+      "url": "https://www.cbr.com/what-coming-peacock-january-2027-full-list/",
+      "summary": "December is a month of joy and Christmas movies, but January will feature brand-new releases on Peacock.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-19T22:30:11.000Z",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Movies"
+    },
+    {
+      "title": "ARY News Update 222017",
+      "url": "https://arynews.tv/ary-news-update-222017",
+      "summary": "ARY News Update 222017",
+      "publisher": "ARY News",
+      "category": "World News",
+      "publishedAt": "2026-12-19T22:20:18.000Z",
+      "image": "https://arynews.tv/assets/images/default-post.webp",
+      "regions": [
+        "PK"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Black Clover Season 2, Episode 12 Review",
+      "url": "https://www.cbr.com/black-clover-season-2-episode-12-review/",
+      "summary": "The return of Yami and Nacht gives Black Clover Season 2, Episode 12 a welcome boost as the heroes struggle against Lucifero.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-19T22:20:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/asta-wields-his-sword-while-using-his-new-devil-union-form-in-black-clover-season-2-episode-12.png",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "TV Shows"
+    },
+    {
+      "title": "10 Anime Series You Can Finish in a Weekend That Are 10/10, No Notes",
+      "url": "https://www.cbr.com/perfect-single-weekend-anime-binges/",
+      "summary": "A weekend is best spent with a bowl of popcorn and a small anime series, and these ten masterpieces can be completed in a two-day window easily.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-19T22:15:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/10/david-and-lucy-look-at-each-other-in-cyberpunk-edgerunners-1.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Anime"
+    },
+    {
+      "title": "David Lynch's Surreal Cult Classic Is a Streaming Hit After Announcing Its First Video Game",
+      "url": "https://www.cbr.com/twin-peaks-streaming-success-december-2026/",
+      "summary": "This cult classic mystery series is suddenly rising in the streaming charts.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-19T22:00:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/01/david-lynch-twin-peaks.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "TV Shows"
+    },
+    {
+      "title": "35 Most Popular Marvel Characters, Ranked",
+      "url": "https://www.cbr.com/most-popular-marvel-characters-ranked/",
+      "summary": "Whether they received popularity from the MCU or they've always been fan favorites, everyone knows the names of Marvel's most popular characters.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-19T22:00:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/07/marvel-collage-with-doctor-strange-spider-man-and-thanos.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "8 Sci-Fi Movies Released Since 2020 That Are 10/10 Masterpieces",
+      "url": "https://www.cbr.com/best-sci-fi-movies-released-since-2020-list/",
+      "summary": "The 2020s have been a powerhouse of a decade for sci-fi, and some 10/10 masterpieces from cinema's best directors prove it.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-19T22:00:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/10/ryan-gosling-as-ryland-grace-in-project-hail-mary-teaser.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Movies"
+    },
+    {
+      "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o",
+      "summary": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-19T21:58:13.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/0112/live/24de22a0-fbeb-11f1-a108-ebdb8a0af33b.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Football"
+    },
+    {
+      "title": "Strictly Come Dancing crowns its latest winner",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo",
+      "summary": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
+      "publisher": "BBC Entertainment & Arts",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-19T21:49:01.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/82f3/live/4df56ab0-fbf3-11f1-b462-6bbda1ac84cb.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "TV Shows"
+    },
+    {
+      "title": "Star Trek's Most Controversial Era Is Already Becoming a Modern Sci-Fi Classic",
+      "url": "https://www.cbr.com/star-trek-most-controversial-era-becoming-modern-sci-fi-classic/",
+      "summary": "The most recent era of Star Trek is coming to an end, and despite being mired in controversy, it could become a series of sci-fi classics, as before.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-19T21:30:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2023/07/ensigns-brad-boimler-and-beckett-mariner-standing-in-the-enterprise-transporter-room-in-star-trek-strange-new-worlds.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "TV Shows"
+    },
+    {
+      "title": "10 Masterpiece Modern Anime That Feel Like Classic Toonami",
+      "url": "https://www.cbr.com/masterpiece-modern-anime-like-classic-toonami/",
+      "summary": "Some shows call back to the rough edge of late-night action, while others build on character drama that made older favorites so memorable.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-19T21:15:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/09/izuku-midoriya-3840x2160-25013-1.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Anime"
+    },
+    {
+      "title": "All 5 MCU Avengers Movies Ranked after Doomsday, According to Rotten Tomatoes",
+      "url": "https://www.cbr.com/avengers-doomsday-movies-ranked-rotten-tomatoes/",
+      "summary": "With the release of Avengers: Doomsday, the MCU's most iconic franchise now has a definitive Rotten Tomatoes ranking.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-19T21:00:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/08/avengers-infinity-war_trmntu.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Comics"
+    },
+    {
+      "title": "The Witcher’s Geralt Faces His Most Deceptive Foe Yet in New Graphic Novel Adaptation",
+      "url": "https://www.cbr.com/the-witcher-eternal-flame-hardcover-release-date-confirmed/",
+      "summary": "The Witcher is bringing back Geralt for a gorgeous new graphic novel adaptation of one of the series' underrated entries.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-19T21:00:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/05/witcher-3-geralt.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Comics"
+    },
+    {
+      "title": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo",
+      "summary": "Tottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool.",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-19T20:41:48.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/cbe4/live/404f4820-fbeb-11f1-83aa-1be806eb3ef7.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Football"
+    },
+    {
+      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
+      "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+      "publisher": "BBC World News",
+      "category": "World News",
+      "publishedAt": "2026-12-19T20:38:17.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "McClaren takes interim charge of Rotherham after Bruce sacking",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o",
+      "summary": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge and replace him with head of football Steve McClaren.",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-19T20:35:02.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2255/live/1f79a1a0-fbea-11f1-83aa-1be806eb3ef7.png",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Football"
+    },
+    {
+      "title": "Liverpool deserved win in 'high-level' game - Iraola",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c60mdmy8lv92o",
+      "summary": "Andoni Iraola reacts to his Liverpool side's 2-1 win over Tottenham in an \"open and entertaining\" contest at Anfield.",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-19T20:29:47.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/b7ad/live/d65a9b50-fbe9-11f1-83aa-1be806eb3ef7.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Football"
+    },
+    {
+      "title": "Govt sets sugarcane minimum price at Rs 425 per maund",
+      "url": "https://arynews.tv/govt-sets-sugarcane-minimum-price-at-rs-425-per-maund",
+      "summary": "Govt sets sugarcane minimum price at Rs 425 per maund",
+      "publisher": "ARY News",
+      "category": "World News",
+      "publishedAt": "2026-12-19T20:18:15.000Z",
+      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/Sugar.gif",
+      "regions": [
+        "PK"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo",
+      "summary": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-19T20:17:15.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2ca6/live/64d88f80-fbe6-11f1-b462-6bbda1ac84cb.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Football"
+    },
+    {
       "title": "Watch Sportscene highlights",
       "url": "https://www.bbc.co.uk/iplayer/episode/m00361v1",
       "summary": "Extended highlights from the afternoon's fixtures in the Scottish Premiership.",
@@ -26,6 +415,84 @@
         "GLOBAL"
       ],
       "subcategory": "TV Shows"
+    },
+    {
+      "title": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
+      "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
+      "summary": "PM resists call for ‘leak inquiry’ after government sources quoted criticising king’s intervention over proposals for Lords reform Andy Burnham has said unauthorised briefings against King Charles must “stop immediately” as the row over his plan to abolish the House of Lords deepened on Saturday. The prime minister is facing opposition calls for a “leak inqu",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-19T20:11:49.000Z",
+      "image": "https://i.guim.co.uk/img/media/583bcc1313ca61cbac4607d6d50a604fcb581226/369_0_4531_3624/master/4531.jpg?width=140&quality=85&auto=format&fit=max&s=8e9ac1e5b9b6ff5630bb5c45aa32779c",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Politics"
+    },
+    {
+      "title": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'",
+      "url": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
+      "summary": "\"Being beautiful should be the least interesting thing about this new species.\"",
+      "publisher": "PC Gamer",
+      "category": "Gaming",
+      "publishedAt": "2026-12-19T20:09:16.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/mJes9DSxmpjnH8fCVxz7Qk-1920-80.png",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Coventry earn late point to extend Bournemouth's winless run",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmy8611vnp78o",
+      "summary": "Substitute Tatsuhiro Sakamoto's 89th-minute equaliser earns Coventry City a 1-1 away draw at Bournemouth, as Marco Rose's side go six games without a win in all competitions.",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-19T20:00:40.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/89dd/live/e8172b20-fbde-11f1-857b-116d6e26972c.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Football"
+    },
+    {
+      "title": "Barnes scores twice as Newcastle come back to thrash Brentford",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o",
+      "summary": "Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stadium in the Premier League.",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-19T20:00:34.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/53aa/live/5a76c380-fbd3-11f1-857b-116d6e26972c.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Football"
+    },
+    {
+      "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o",
+      "summary": "Dominic Calvert-Lewin scores twice as Leeds United beat 10-man Fulham 3-0 at Elland Road, to move up to fifth in the Premier League table.",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-19T20:00:31.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2c8c/live/811b9d40-fbe1-11f1-b462-6bbda1ac84cb.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Football"
+    },
+    {
+      "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no",
+      "summary": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table.",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-19T20:00:18.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1641/live/bb0414a0-fbe7-11f1-b462-6bbda1ac84cb.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Football"
     },
     {
       "title": "New Harry Potter Star Gets Daniel Radcliffe's Seal of Approval After Officially Meeting: 'He's Incredible'",
@@ -64718,478 +65185,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/wVNDmKCJ4JNVAVdzfHU5Gd-1920-80.jpg",
       "regions": [
         "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Freedman in talks over Forest sporting director job",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c65y190e0rnmo",
-      "summary": "Nottingham Forest are in talks with Dougie Freedman over becoming the club's new sporting director.",
-      "publisher": "BBC Sport",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-01T20:55:47.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9b4c/live/90b51c30-edc3-11f1-b7a3-452f692948d0.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Democrats pick Chuck Schumer for Senate leader despite progressive challenge",
-      "url": "https://www.theguardian.com/us-news/2026/dec/01/democrats-senate-leader-chris-van-hollen-chuck-schumer",
-      "summary": "Schumer and challenger Chris Van Hollen hold joint press conference after vote to downplay any party divisions US politics live – latest updates Democratic senators on Tuesday re-elected Chuck Schumer as their leader for the upcoming Congress, turning away a challenge from Chris Van Hollen who had argued that a change in leadership was necessary to deliver o",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "publishedAt": "2026-12-01T20:55:23.000Z",
-      "image": "https://i.guim.co.uk/img/media/b74eaa6232a4b494cf28f37764264cc79da50493/1677_688_4155_3325/master/4155.jpg?width=140&quality=85&auto=format&fit=max&s=68f7ec6fd55534801ed2d0c7c8775e60",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Politics"
-    },
-    {
-      "title": "Florida officials identify victim in 44-year-old cold case of missing teen found in rock pit",
-      "url": "https://www.theguardian.com/us-news/2026/dec/01/florida-missing-teen-rock-pit",
-      "summary": "Authorities are seeking help finding a suspect after using DNA technology and a clay reconstruction to find the victim Detectives in Florida have made key progress in a decades-old cold case by identifying the remains of a 16-year-old girl who went missing in 1982 and was found dumped in a rock pit. Dawn Celeste Steele vanished from her home near Fort Lauder",
-      "publisher": "The Guardian",
-      "category": "Technology",
-      "publishedAt": "2026-12-01T20:54:39.000Z",
-      "image": "https://i.guim.co.uk/img/media/c981a0e2e928f317d13f0dc9ccb158683f63c2c3/558_196_1068_855/master/1068.jpg?width=140&quality=85&auto=format&fit=max&s=5f715887c0141650a8609bfca3b340d0",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Inter Miami Lionel Messi leads 2026 MLS Best XI",
-      "url": "https://arynews.tv/inter-miami-lionel-messi-leads-2026-mls-best-xi",
-      "summary": "Inter Miami Lionel Messi leads 2026 MLS Best XI",
-      "publisher": "ARY News",
-      "category": "Sports",
-      "publishedAt": "2026-12-01T20:49:16.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/FotoJet-2026-12-02T013838.955.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Attacks decline, militant fatalities rise in November",
-      "url": "https://www.nation.com.pk/02-Dec-2026/attacks-decline-militant-fatalities-rise-november",
-      "summary": "ISLAMABAD - Pakistan witnessed improvement in several key security indicators during November 2026, with militant attacks declining for the second consecutive month, fatalities among security forces personnel and civilians in these attacks decreasing and losses among militants increasing significantly.",
-      "publisher": "The Nation",
-      "category": "World News",
-      "publishedAt": "2026-12-01T20:36:00.000Z",
-      "image": "https://www.nation.com.pk/epaper_image/medium/2026-12-02/Lahore/epaper_img_1796177211.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Fazlur Rehman’s sons approach IHC against sealing of his residence",
-      "url": "https://www.nation.com.pk/02-Dec-2026/fazlur-rehman-s-sons-approach-ihc-sealing-residence",
-      "summary": "ISLAMABAD - Sons of Jamiat Ulema-e-Islam (JUI-F) chief, Maulana Fazlur Rehman have approached the Islamabad High Court (IHC), challenging the sealing of their residence in the federal capital and seeking an order for its de-sealing.",
-      "publisher": "The Nation",
-      "category": "World News",
-      "publishedAt": "2026-12-01T20:36:00.000Z",
-      "image": "https://www.nation.com.pk/epaper_image/medium/2026-12-02/Lahore/epaper_img_1796177211.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Rashid Bashir Virk takes oath as MNA after winning NA-77 By-Election",
-      "url": "https://www.nation.com.pk/02-Dec-2026/rashid-bashir-virk-takes-oath-mna-winning-na-77-by-election",
-      "summary": "ISLAMABAD - Newly elected Member of the National Assembly (MNA) Rashid Bashir Virk took oath on Tuesday after winning the by-election in NA-77 Gujranwala as a Pakistan Muslim League-Nawaz (PML-N) candidate.",
-      "publisher": "The Nation",
-      "category": "World News",
-      "publishedAt": "2026-12-01T20:35:00.000Z",
-      "image": "https://www.nation.com.pk/epaper_image/medium/2026-12-02/Lahore/epaper_img_1796177211.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": "Politics"
-    },
-    {
-      "title": "NA offers Fateha for late MPs, victims of terrorism, other tragedies",
-      "url": "https://www.nation.com.pk/02-Dec-2026/na-offers-fateha-late-mps-victims-terrorism-tragedies",
-      "summary": "ISLAMABAD - The National Assembly on Tuesday offered Fateha for the departed souls of parliamentarian Chaudhry Liaquat Abbas Bhatti, relatives of lawmakers, security personnel, labourers, and other victims who lost their lives in different tragic incidents across the country.",
-      "publisher": "The Nation",
-      "category": "World News",
-      "publishedAt": "2026-12-01T20:35:00.000Z",
-      "image": "https://www.nation.com.pk/epaper_image/medium/2026-12-02/Lahore/epaper_img_1796177211.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": "World Affairs"
-    },
-    {
-      "title": "CM Maryam receives international recognition for environmental initiatives",
-      "url": "https://www.nation.com.pk/02-Dec-2026/cm-maryam-receives-international-recognition-environmental-initiatives",
-      "summary": "LAHORE - Punjab Chief Minister Maryam Nawaz Sharif received an overwhelming response at the Nobel Sustainability Trust (NST) Hong Kong Summit, emerging as a centre of attention during the event.",
-      "publisher": "The Nation",
-      "category": "World News",
-      "publishedAt": "2026-12-01T20:35:00.000Z",
-      "image": "https://www.nation.com.pk/print_images/large/2026-12-02/cm-maryam-receives-international-recognition-environmental-initiatives-1796157304-1435.jpg",
-      "regions": [
-        "PK",
-        "GLOBAL"
-      ],
-      "subcategory": "World Affairs"
-    },
-    {
-      "title": "At UN, Pakistan calls for full implementation of Gaza peace plan",
-      "url": "https://www.nation.com.pk/02-Dec-2026/un-pakistan-calls-full-implementation-gaza-peace-plan",
-      "summary": "UNITED NATIONS - Pakistan has urged the full and good-faith implementation of UN Security Council Resolution 2803, which endorsed the U.",
-      "publisher": "The Nation",
-      "category": "World News",
-      "publishedAt": "2026-12-01T20:34:00.000Z",
-      "image": "https://www.nation.com.pk/epaper_image/medium/2026-12-02/Lahore/epaper_img_1796177211.jpg",
-      "regions": [
-        "PK",
-        "GLOBAL"
-      ],
-      "subcategory": "World Affairs"
-    },
-    {
-      "title": "Trump says US looking for long-term solution to war with Iran",
-      "url": "https://www.nation.com.pk/02-Dec-2026/trump-says-us-looking-long-term-solution-war-iran",
-      "summary": "WASHINGTON - US President Donald Trump claimed on Tuesday he can end the Iran war whenever he wants but is seeking a long-term solution to the threats posed by the Islamic Republic.",
-      "publisher": "The Nation",
-      "category": "World News",
-      "publishedAt": "2026-12-01T20:33:00.000Z",
-      "image": "https://www.nation.com.pk/epaper_image/medium/2026-12-02/Lahore/epaper_img_1796177211.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Conflicts"
-    },
-    {
-      "title": "Pakistan issues guidelines for workers traveling to Saudi Arabia",
-      "url": "https://arynews.tv/pakistan-issues-guidelines-for-workers-traveling-to-saudi-arabia",
-      "summary": "Pakistan issues guidelines for workers traveling to Saudi Arabia",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-12-01T20:12:03.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Saudi-Flag.jpg",
-      "regions": [
-        "PK",
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Sophie Cunningham says money is the real reason NBA players get along better than WNBA players",
-      "url": "https://arynews.tv/sophie-cunningham-says-money-is-the-real-reason-nba-players-get-along-better-than-wnba-players",
-      "summary": "Sophie Cunningham says money is the real reason NBA players get along better than WNBA players",
-      "publisher": "ARY News",
-      "category": "Sports",
-      "publishedAt": "2026-12-01T20:06:10.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Sophie-Cunningham-13.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": "Basketball"
-    },
-    {
-      "title": "Firms warned by Saudi Ministry of Interior of fines up to SR100,000 over expatriate labor violations",
-      "url": "https://arynews.tv/firms-warned-by-saudi-ministry-of-interior-of-fines-up-to-sr100000-over-expatriate-labor-violations",
-      "summary": "Firms warned by Saudi Ministry of Interior of fines up to SR100,000 over expatriate labor violations",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-12-01T20:02:27.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/Saudi-Firms.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Real Housewives star on her mews house 'for guests' and going viral",
-      "url": "https://www.bbc.co.uk/news/videos/cq1j690kr7reo",
-      "summary": "TV personality Karen Loderick-Peace says she wasn't aware she had become a social media hit until her daughter told her.",
-      "publisher": "BBC Entertainment & Arts",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-01T19:44:55.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4943/live/b61a9190-eda4-11f1-99a1-253766e7ad8b.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "TV Shows"
-    },
-    {
-      "title": "Trump given ‘magnificent’ rug with his face on it",
-      "url": "https://www.bbc.co.uk/news/videos/cm62pvkkrl56o",
-      "summary": "Azerbaijani president Ilham Aliyev gifted US president Donald Trump the rug featuring his face, which Trump called a \"magnificent masterpiece\".",
-      "publisher": "BBC World News",
-      "category": "World News",
-      "publishedAt": "2026-12-01T19:43:01.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5be1/live/5d9bf5e0-edbd-11f1-a094-5fdc692f3e33.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Politics"
-    },
-    {
-      "title": "Wilcox out, anyone else? What does it mean for Pochettino and Man Utd?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o",
-      "summary": "Manchester United director of football Jason Wilcox has followed head coach Michael Carrick out of the club. What is going on at Old Trafford?",
-      "publisher": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-01T19:34:05.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/bb83/live/d7d23a00-edad-11f1-99b6-a35a62fa4264.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Football"
-    },
-    {
-      "title": "Trump hails talks with Eisenkot as Israeli opposition leader closes in on coalition deal",
-      "url": "https://www.theguardian.com/world/2026/dec/01/trump-says-he-and-eisenkot-on-same-wavelength-after-first-direct-talks",
-      "summary": "US president says he’s on ‘same wavelength’ as Gadi Eisenkot, who moves closer to replacing Netanyahu as PM Donald Trump said he and Gadi Eisenkot were “on the same wavelength” during their first direct talks as the Israeli opposition leader grew close to sealing a coalition and replacing Benjamin Netanyahu as prime minister. Trump said Tuesday’s conversatio",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "publishedAt": "2026-12-01T19:30:34.000Z",
-      "image": "https://i.guim.co.uk/img/media/16425d7e89b2cbd90abf8c37e4e7f657e2469bb7/764_326_2914_2332/master/2914.jpg?width=140&quality=85&auto=format&fit=max&s=daf038bc5f58ddd6cac0c8ba21931999",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Politics"
-    },
-    {
-      "title": "How primary schools could teach pupils to spot online conspiracy theories",
-      "url": "https://www.theguardian.com/education/2026/dec/01/how-primary-schools-could-teach-children-to-spot-online-conspiracy-theories",
-      "summary": "Topical talks sessions on digital and media literacy are recommended as part of curriculum reform in England Can a conspiracy theory convince people to reject numbers? Duchess, a year 6 pupil at Harris academy in Chobham, east London, fears that any conspiracy can be convincing if it comes from an influential enough source. “On social media, conspiracy theor",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "publishedAt": "2026-12-01T19:28:45.000Z",
-      "image": "https://i.guim.co.uk/img/media/02fbe668ac68824025325807fc54e37ef2b72d9a/682_0_6829_5464/master/6829.jpg?width=140&quality=85&auto=format&fit=max&s=5d7511b303742fa06e6cdcda0a75bfa4",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Young disabled people could lose hundreds a month under benefits overhaul, modelling shows",
-      "url": "https://www.theguardian.com/world/2026/dec/01/young-disabled-people-lose-hundreds-benefits-overhaul",
-      "summary": "Charities warn Milburn proposals to scrap disability benefits for most under-25s risk deepening poverty and harming job prospects Young disabled people could lose hundreds of pounds a month, plunging them into poverty and reducing their job prospects, if proposals to scrap disability benefits for under-25s go ahead, according to new estimates. The Milburn re",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "publishedAt": "2026-12-01T19:28:41.000Z",
-      "image": "https://i.guim.co.uk/img/media/8d6a70f62bcd0eb75bc061ce40a3898fe7c628ff/1430_337_3054_2443/master/3054.jpg?width=140&quality=85&auto=format&fit=max&s=caea3a37062b1c1135326c9509a05b4d",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "World Affairs"
-    },
-    {
-      "title": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
-      "url": "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo",
-      "summary": "The International Organization for Migration says the move comes after Cameroon refused to improve the conditions of migrants deported there.",
-      "publisher": "BBC World News",
-      "category": "World News",
-      "publishedAt": "2026-12-01T19:24:34.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/9a64/live/e9eb9860-edb9-11f1-841d-a532edfc37e5.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "World Affairs"
-    },
-    {
-      "title": "A man spent 10 years behind bars for a 1-Year sentence",
-      "url": "https://arynews.tv/a-man-spent-10-years-behind-bars-for-a-1-year-sentence",
-      "summary": "A man spent 10 years behind bars for a 1-Year sentence",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-12-01T19:17:21.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/Inmate.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Pakistan, Russia call for ensuring Afghan soil not used by terrorist groups",
-      "url": "https://www.dawn.com/news/2048306/pakistan-russia-call-for-ensuring-afghan-soil-not-used-by-terrorist-groups",
-      "summary": "Pakistan and Russia on Tuesday called for measures to ensure that Afghan soil was not used by terrorist groups to threaten the security of neighbouring countries and the wider region. A joint statement, posted by the Foreign Office (FO) on social media, followed a bilateral meeting between Prime Minister Shehbaz Sharif and Russian President Vladimir Putin, a",
-      "publisher": "Dawn",
-      "category": "World News",
-      "publishedAt": "2026-12-01T19:07:04.000Z",
-      "image": "https://i.dawn.com/large/2026/12/0123204474ca2d4.webp",
-      "regions": [
-        "PK",
-        "GLOBAL"
-      ],
-      "subcategory": "Politics"
-    },
-    {
-      "title": "Inside a West Bank church set on fire by Israeli extremists",
-      "url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o",
-      "summary": "Two churches have been damaged in arson attacks, with attackers leaving graffiti that reads 'religious war'.",
-      "publisher": "BBC World News",
-      "category": "World News",
-      "publishedAt": "2026-12-01T19:05:05.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/f5dd/live/b50071c0-ee22-11f1-a094-5fdc692f3e33.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Conflicts"
-    },
-    {
-      "title": "'We are getting more deranged': Caves of Qud's upcoming DLC is letting its devs get even weirder",
-      "url": "https://www.pcgamer.com/games/roguelike/we-are-getting-more-deranged-caves-of-quds-upcoming-dlc-is-letting-its-devs-get-even-weirder/",
-      "summary": "\"We're in our inadvisable era.\"",
-      "publisher": "PC Gamer",
-      "category": "Gaming",
-      "publishedAt": "2026-12-01T19:01:52.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/b5so2tzrV2KXj8GnQKr7Mm-1920-80.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Pre-eclampsia in pregnancy doubles risk of later-life heart attack – study",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/01/pre-eclampsia-pregnancy-doubles-risk-later-life-heart-attack",
-      "summary": "Women in England from some minority ethnic backgrounds at even higher risk of developing cardiovascular disease, says analysis Women who develop high blood pressure disorders during pregnancy such as pre-eclampsia are twice as likely to experience a heart attack in later life, with women from some minority ethnic backgrounds at higher risk, a study has found",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "publishedAt": "2026-12-01T19:00:09.000Z",
-      "image": "https://i.guim.co.uk/img/media/bfa267cceee24df05e3c2b7cc3ed6b08e2e0a92e/661_0_6631_5304/master/6631.jpg?width=140&quality=85&auto=format&fit=max&s=b57465524888bb5d721dfc5cdea48c82",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Highlights: Northern Ireland beat Greece in friendly",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm04wvn0n41po",
-      "summary": "Watch highlights as Northern Ireland beat Greece 4-1 in a friendly international at Inver Park.",
-      "publisher": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-01T18:56:56.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/c557/live/9bc04330-edb8-11f1-99b6-a35a62fa4264.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Football"
-    },
-    {
-      "title": "Sir Michael Caine: Extraordinary life of an icon of British cinema",
-      "url": "https://www.bbc.co.uk/news/articles/cqqnkze7xzwo",
-      "summary": "Oscar-winning elder statesman of British cinema who made more than 100 films.",
-      "publisher": "BBC Entertainment & Arts",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-01T18:32:36.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/d650/live/129612b0-edb3-11f1-99a1-253766e7ad8b.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Movies"
-    },
-    {
-      "title": "How to get Tar Graphene in Subnautica 2",
-      "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2-tar-graphene-location/",
-      "summary": "You'll need this mineral for the new Tadpole module.",
-      "publisher": "PC Gamer",
-      "category": "Gaming",
-      "publishedAt": "2026-12-01T18:25:32.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/Zbtc9CuGGqVr5nnuyJgtkE-1920-80.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "How to get the Tadpole Depth Module MK.2 in Subnautica 2",
-      "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2-tadpole-depth-module-mk-2-location/",
-      "summary": "Improve your depth rating so you can explore the new Tar Delta.",
-      "publisher": "PC Gamer",
-      "category": "Gaming",
-      "publishedAt": "2026-12-01T18:25:28.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/qyaUXy4xo4TE2YgYr9es5j-1920-80.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Former Man Utd coach Binnion named Blackpool boss",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e73zd28po",
-      "summary": "The 40-year-old, who also coached at Sheffield United's academy, replaces Ian Evatt who was sacked last month.",
-      "publisher": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-01T18:08:58.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/5cb9/live/12900830-ed03-11f1-99b6-a35a62fa4264.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Football"
-    },
-    {
-      "title": "What Is rhabdomyolysis? Two young marathon deaths spark renewed warning for runners",
-      "url": "https://arynews.tv/what-is-rhabdomyolysis-two-young-marathon-deaths-spark-renewed-warning-for-runners",
-      "summary": "What Is rhabdomyolysis? Two young marathon deaths spark renewed warning for runners",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-12-01T18:06:52.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/Rhabdomyolysis-rare-condition.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Sir Michael Caine: A life in pictures",
-      "url": "https://www.bbc.co.uk/news/articles/c6p2elxqp2xo",
-      "summary": "A look back at the life of the veteran award-winning British star who has died at the age of 93.",
-      "publisher": "BBC Entertainment & Arts",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-01T18:04:14.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/769d/live/767e41e0-edb7-11f1-99b6-a35a62fa4264.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-      "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o",
-      "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
-      "publisher": "BBC World News",
-      "category": "World News",
-      "publishedAt": "2026-12-01T17:47:29.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1e1e/live/9ff28f20-eda0-11f1-a094-5fdc692f3e33.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Conflicts"
-    },
-    {
-      "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – as it happened",
-      "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-      "summary": "Russia has launched a wave of deadly missile attacks on Ukrainian cities UK ambassador’s Kyiv residence damaged amid Russian strikes Rutte claims that Russia is “not doing well” in its war against Ukraine, saying the Russian president, Vladimir Putin, is “sacrificing” about 50,000 soldiers a month who are killed or seriously injured in the conflict. He said",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "publishedAt": "2026-12-01T17:43:22.000Z",
-      "image": "https://i.guim.co.uk/img/media/c725f82c6e1b12f4811fa29c0def108b793739cd/714_0_6215_4972/master/6215.jpg?width=140&quality=85&auto=format&fit=max&s=c6ce87352b5dfe6422dfe6ff6a56242b",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Conflicts"
-    },
-    {
-      "title": "New petrol and diesel prices announced by OGRA",
-      "url": "https://arynews.tv/petrol-price-in-pakistan-for-december-2",
-      "summary": "New petrol and diesel prices announced by OGRA",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-12-01T17:38:03.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/07/Petrol-3.jpg",
-      "regions": [
-        "PK"
       ],
       "subcategory": null
     }
