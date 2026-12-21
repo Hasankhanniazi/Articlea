@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T22:16:54.324Z",
+  "updatedAt": "2026-12-21T01:31:31.901Z",
   "articles": [
     {
       "title": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
@@ -9,6 +9,253 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-25T15:36:25.000Z",
       "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/506c/live/e4fce9c0-f341-11f1-99a1-253766e7ad8b.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Heated Rivalry Star's New Sci-Fi Thriller Gets Redemption on Streaming After Being Panned by Critics",
+      "url": "https://www.cbr.com/connor-storrie-april-x-sci-fi-thriller-success-hbo-december-2026/",
+      "summary": "Heated Rivalry's Connor Storrie's latest sci-fi thriller, April X, is one of the most-watched movies on streaming.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-21T01:30:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/connor-storrie-as-baxter-in-april-x.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "TV Shows"
+    },
+    {
+      "title": "5 Best Turn-Based RPGs for Becoming Overpowered Early",
+      "url": "https://www.cbr.com/best-turn-based-rpgs-overpowered-early/",
+      "summary": "Masterpiece RPGs like Final Fantasy VIII can be broken with ease.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-21T01:30:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/12/final-fantasy-viii-rinoa.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+      "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email , free app or daily news podcast In the thousands they came. Battling a sharp Melbourne sun, holding signs and draped in flags, they descended on Victoria’s parliament. Inside, the new premier, Jess Wilson wa",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-21T01:18:53.000Z",
+      "image": "https://i.guim.co.uk/img/media/652447a60b7c6e59a086e11d6fda8347508df53d/1440_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=b08f5da605d1142998c5f46d8c95bb86",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Politics"
+    },
+    {
+      "title": "10 Anime Series That Are 10/10 From Start to Finish",
+      "url": "https://www.cbr.com/perfect-anime-series-start-to-finish-list/",
+      "summary": "Anime like Cowboy Bebop are so perfectly written that they never lose steam, from the beginning to the very end.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-21T01:15:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/11/cowboy-bebop-cast-header.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Anime"
+    },
+    {
+      "title": "Crystal Lake Season 2 May Be Setting Up the Return of Friday the 13th's Roy Burns",
+      "url": "https://www.cbr.com/crystal-lake-season-2-friday-the-13th-new-beginning/",
+      "summary": "Friday the 13th fans are convinced the divisive sequel will be acknowledged by Crystal Lake Season 2.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-21T01:10:36.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/07/roy-burns-friday-the-13th-5.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "TV Shows"
+    },
+    {
+      "title": "Zelda: Ocarina of Time Drops New Holiday Nintendo Store Release Available Now",
+      "url": "https://www.cbr.com/zelda-ocarina-of-time-new-nintendo-store-release-available-now/",
+      "summary": "The Nintendo Store has added a new Zelda: Ocarina of Time available for 500 Platinum Points.",
+      "publisher": "Comic Book Resources",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T01:10:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/a6c95360-bf2f-4e61-b2de-01926ff15103-1.jpeg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Nintendo"
+    },
+    {
+      "title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
+      "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
+      "summary": "Alundra and Team Buddies both have Steam pages, but no official announcement.",
+      "publisher": "PC Gamer",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T01:05:14.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/LZX2V4XU2JeBrTpea6juFZ-1920-80.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "PC Gaming"
+    },
+    {
+      "title": "Willy Wonka: The Controversial Truth Behind the Oompa Loompas",
+      "url": "https://www.cbr.com/willy-wonka-oompa-loompa-slaves-roald-dahl/",
+      "summary": "Willy Wonka’s chocolate factory was one of secrecy. The cheerful songsters Oompa Loompas revealed the dirty truth behind the chocolatier’s success.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-21T01:00:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/06/wonka-oompa-loompa.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "2024's Record-Breaking Fantasy Returns as a Global Streaming Hit 2 Years Later",
+      "url": "https://www.cbr.com/wicked-fantasy-apple-tv-success-december-2026/",
+      "summary": "One of the biggest fantasy movies of all time is officially finding new life on streaming years after its release.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-21T01:00:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/jeff-goldblum-speechless-in-wicked.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "TV Shows"
+    },
+    {
+      "title": "The 6-Part Apple TV Crime Thriller Stephen King Hailed as a 'Masterpiece'",
+      "url": "https://www.cbr.com/apple-tv-black-bird-stephen-king-praise/",
+      "summary": "Stephen King had every reason to praise the riveting Apple TV crime thriller Black Bird.",
+      "publisher": "Comic Book Resources",
+      "category": "Technology",
+      "publishedAt": "2026-12-21T01:00:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/10/stephen-king-on-the-set-of-rose-red.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "10 Star Wars Villains Who Would Work In The Marvel Universe",
+      "url": "https://www.cbr.com/star-wars-villains-who-would-work-in-the-marvel-universe/",
+      "summary": "These Star Wars villains are terrifying in their own universe and would cause death and destruction in a new world.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-21T01:00:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/07/darth-vader-from-obi-wan-kenobi.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "10 Greatest Single-Player Games Released Before 2010, Ranked",
+      "url": "https://www.cbr.com/greatest-single-player-games-released-before-2010/",
+      "summary": "Games like Chrono Trigger and Silent Hill 2 showcase how great single-player gaming was before 2010.",
+      "publisher": "Comic Book Resources",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T01:00:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/12/portal-companion-cube.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "US Senate passes export-control bill amid Nvidia concerns",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+      "summary": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO. The Senate-passed bill – which is",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-21T00:19:42.000Z",
+      "image": "https://i.guim.co.uk/img/media/ad3ba3a683f5fbb4b9e6cc29e5bddcace08680ac/205_0_4655_3724/master/4655.jpg?width=140&quality=85&auto=format&fit=max&s=7102d49f307366955474cc6e67f33602",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Politics"
+    },
+    {
+      "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
+      "summary": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday Get our breaking news email , free app or daily news podcast Large parts of Australia will face a sweltering lead-up to Christmas as the Bureau of Meteorology issued heatwave warnings for New South Wales, Victoria, Tasmania, South Australia an",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-21T00:09:06.000Z",
+      "image": "https://i.guim.co.uk/img/media/7ce6bed6a28b6d2bb136fd69fe1bb22058d02830/668_0_3332_2666/master/3332.jpg?width=140&quality=85&auto=format&fit=max&s=6baace4542e52ef290614bd7498f6d14",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Christmas pudding rises to the occasion as lighter options get their just deserts",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/21/christmas-pudding-rises-to-the-occasion-waitrose",
+      "summary": "Traditional heavy pud thought to be in steady decline in Britain but Waitrose is reporting strong sales growth Like sending cards and going carolling, it was thought that tucking into a Christmas pudding was a festive tradition in terminal decline as Britons swapped the stodgy pud for lighter treats. But according to one supermarket, the traditional festive",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-21T00:01:19.000Z",
+      "image": "https://i.guim.co.uk/img/media/c23387a2bb3946850840f63815be1f3f0a34ff5a/315_4015_4905_3922/master/4905.jpg?width=140&quality=85&auto=format&fit=max&s=012fe8299f882a802b4325b2aef9b9e5",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo",
+      "summary": "Match of the Day pundits Alan Shearer and Wayne Rooney disagree with VAR for upholding the referee's on-field decision to award a penalty for Gabriel's grab on Harry Maguire, as the Manchester United defender was looking to go to ground in anticipation of the contact from the Arsenal centre half.",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-21T00:00:44.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/85b0/live/fbb73200-fcc5-11f1-83aa-1be806eb3ef7.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Football"
+    },
+    {
+      "title": "William Tyrrell inquest: coroner delivers open finding over three-year-old’s 2014 disappearance",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/21/william-tyrrell-inquest-coroner-open-finding-ntwnfb",
+      "summary": "Despite an inquest stretching over seven years, coroner Harriet Grahame says she is ‘not in possession of evidence which could ground conclusive findings over what has occurred’ Get our breaking news email , free app or daily news podcast More than 12 years after three-year-old William Tyrrell disappeared, his family still do not have any answers as to what",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-20T23:31:20.000Z",
+      "image": "https://i.guim.co.uk/img/media/6e28c85c351db2a6199409a30b672cac4464f4a6/0_0_1758_1406/master/1758.jpg?width=140&quality=85&auto=format&fit=max&s=34293297ffbc6d408555e626225da895",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Man Utd players need to acknowledge relegation battle - Rooney",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do",
+      "summary": "Match of the Day pundits Alan Shearer and Wayne Rooney believe Manchester United's players need to accept they are at risk of being relegated from the Premier League before they can start to turn things around under Mauricio Pochettino at Old Trafford.",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-20T23:17:20.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/1736/live/00df1b00-fcce-11f1-b462-6bbda1ac84cb.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Football"
+    },
+    {
+      "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+      "summary": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call the Trump administration ’s “petty and unlawful” renaming of Lake Ontario to Lake America. Amid an escalating trade war with Canada that he started, Donald Trump signed an executi",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-20T23:07:02.000Z",
+      "image": "https://i.guim.co.uk/img/media/e44905997f5cadb38f09f93a87fc8f2f8d371861/74_0_4006_3207/master/4006.jpg?width=140&quality=85&auto=format&fit=max&s=b6a2b12afea94fdfae2d6bbc2e3d77ac",
       "regions": [
         "GLOBAL"
       ],
@@ -28,6 +275,58 @@
       "subcategory": null
     },
     {
+      "title": "Ipswich sack manager O'Neil after just six months",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo",
+      "summary": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-20T22:54:58.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2927/live/85424d60-fcae-11f1-83aa-1be806eb3ef7.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Football"
+    },
+    {
+      "title": "Bayern confident of Ngumoha deal - Monday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo",
+      "summary": "Bayern Munich believe they can convince Rio Ngumoha to leave Liverpool, Juventus want a permanent Nick Woltemade deal, Atletico Madrid are eyeing Amad Diallo, plus more.",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-20T22:48:41.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a770/live/18cd3a70-fcb1-11f1-be28-a1b0fc90eb15.png",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Football"
+    },
+    {
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "publisher": "BBC World News",
+      "category": "World News",
+      "publishedAt": "2026-12-20T22:19:15.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "State of play as European football enters winter break",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6800ekrn2j1o",
+      "summary": "As many of Europe's top leagues pause for a winter break, BBC Sport looks at the state of play across the continent.",
+      "publisher": "BBC Sport",
+      "category": "Sports",
+      "publishedAt": "2026-12-20T22:18:55.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2d2f/live/d0d80390-fcaf-11f1-be28-a1b0fc90eb15.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Football"
+    },
+    {
       "title": "10 Perfect Action Anime That Make Solo Leveling's Power System Look Conventional",
       "url": "https://www.cbr.com/perfect-action-anime-power-systems-better-than-solo-leveling/",
       "summary": "These flawless action anime offer innovative power systems that put Solo Leveling's to shame.",
@@ -39,6 +338,19 @@
         "GLOBAL"
       ],
       "subcategory": "Anime"
+    },
+    {
+      "title": "Witcher 4 director says there is 'a promise' to the shot of Ciri fighting alongside newcomer Zayin: 'There is some light and hope in the people that we are coping with'",
+      "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/",
+      "summary": "The Path's a little more crowded than it was before.",
+      "publisher": "PC Gamer",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-20T22:13:44.000Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/MyNbd39ZKV5QmnJLteJjwA-1920-80.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
     },
     {
       "title": "Slow Horses actor says dementia diagnosis needs more than a leaflet",
@@ -236,19 +548,6 @@
       "subcategory": "Football"
     },
     {
-      "title": "Bayern confident of Ngumoha deal - Monday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo",
-      "summary": "Bayern Munich believe they can convince Rio Ngumoha to leave Liverpool, Juventus want a permanent Nick Woltemade deal, Atletico Madrid are eyeing Amad Diallo, plus more.",
-      "publisher": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-20T20:46:36.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/a770/live/18cd3a70-fcb1-11f1-be28-a1b0fc90eb15.png",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Football"
-    },
-    {
       "title": "The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window",
       "url": "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/",
       "summary": "Grand Theft Articuno.",
@@ -299,19 +598,6 @@
         "GLOBAL"
       ],
       "subcategory": "Politics"
-    },
-    {
-      "title": "Ipswich sack manager O'Neil after just six months",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo",
-      "summary": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
-      "publisher": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-20T20:18:17.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2927/live/85424d60-fcae-11f1-83aa-1be806eb3ef7.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Football"
     },
     {
       "title": "Birmingham beat West Ham to end five-game losing run",
@@ -412,19 +698,6 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-20T19:59:36.000Z",
       "image": "https://cdn.mos.cms.futurecdn.net/tptPhk6DiijKG5ipJThGM8-1920-80.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
-      "summary": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday Get our breaking news email , free app or daily news podcast Large parts of Australia will face a sweltering lead-up to Christmas as the Bureau of Meteorology issued heatwave warnings for New South Wales, Victoria, Tasmania, South Australia an",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "publishedAt": "2026-12-20T19:53:55.000Z",
-      "image": "https://i.guim.co.uk/img/media/7ce6bed6a28b6d2bb136fd69fe1bb22058d02830/668_0_3332_2666/master/3332.jpg?width=140&quality=85&auto=format&fit=max&s=6baace4542e52ef290614bd7498f6d14",
       "regions": [
         "GLOBAL"
       ],
@@ -1132,19 +1405,6 @@
         "GLOBAL"
       ],
       "subcategory": "Politics"
-    },
-    {
-      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
-      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "publisher": "BBC World News",
-      "category": "World News",
-      "publishedAt": "2026-12-20T15:50:30.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
     },
     {
       "title": "PM orders uninterrupted gas supply in cold areas of Balochistan from 6am to 11pm",
@@ -64928,270 +65188,6 @@
         "GLOBAL"
       ],
       "subcategory": "Football"
-    },
-    {
-      "title": "Heartbreak for Palace as Chelsea end losing streak in dramatic fashion",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cr8948xy92y9o",
-      "summary": "Chelsea strike twice in stoppage time to secure a dramatic victory just as Crystal Palace stood on their brink of their first Premier League win under new manager Thomas Frank.",
-      "publisher": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-02T22:31:21.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/63bf/live/415d8480-ee9d-11f1-a094-5fdc692f3e33.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Football"
-    },
-    {
-      "title": "Innocent Bellingham 'in prison' after losing appeal - Mourinho",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crd91zpll9gpo",
-      "summary": "Real Madrid boss Jose Mourinho says Jude Bellingham \"was in prison\" as he served a one-match ban for his side's 4-0 win at Real Sociedad on Wednesday.",
-      "publisher": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-02T22:27:57.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4a2e/live/6ca5f120-ee68-11f1-96aa-933bdc599977.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Football"
-    },
-    {
-      "title": "The PC Gamer Holiday Gift Guide: Ideas to help you win this holiday season",
-      "url": "https://www.pcgamer.com/hardware/the-ultimate-pc-gamer-gift-guide-gift-ideas-to-help-you-win-this-holiday-season/",
-      "summary": "Whether they're for you or someone you love, these gifts are going to be a hit with gamers.",
-      "publisher": "PC Gamer",
-      "category": "Gaming",
-      "publishedAt": "2026-12-02T21:50:56.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/y27emgMMv5yPZk5xxaxNcd-1920-80.png",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "PC Gaming"
-    },
-    {
-      "title": "Rockstar co-founder Dan Houser's new GTA-like game is in 'full-scale development'",
-      "url": "https://www.pcgamer.com/games/action/rockstar-co-founder-dan-housers-new-gta-like-game-is-in-full-scale-development/",
-      "summary": "The former Rockstar head writer is developing his own satirical open world adventure.",
-      "publisher": "PC Gamer",
-      "category": "Gaming",
-      "publishedAt": "2026-12-02T21:13:12.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/TGnMkngHyqVbn7UkeTz2tf-1920-80.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Actor Jackman 'on verge of Norwich investment'",
-      "url": "https://www.bbc.co.uk/news/articles/cr3wg72nzjq7o",
-      "summary": "The Greatest Showman star has been a keen supporter of the Championship side since he was a boy.",
-      "publisher": "BBC Sport",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-02T21:12:25.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/02f7/live/747fb620-3fd7-11ef-a353-59fe49dd12b2.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Punjab, Hong Kong agree to deepen coop on environmental protection",
-      "url": "https://www.nation.com.pk/03-Dec-2026/punjab-hong-kong-agree-deepen-coop-environmental-protection",
-      "summary": "LAHORE - Punjab Chief Minister Maryam Nawaz Sharif and Hong Kong Chief Executive John Lee Ka-chiu met in Hong Kong to bolster ties in environmental protection, trade, and investment.",
-      "publisher": "The Nation",
-      "category": "World News",
-      "publishedAt": "2026-12-02T20:46:00.000Z",
-      "image": "https://www.nation.com.pk/epaper_image/medium/2026-12-03/Lahore/epaper_img_1796263503.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "NAB itself declared £190m frozen in UK ‘clean money’, Imran’s counsel tells IHC",
-      "url": "https://www.nation.com.pk/03-Dec-2026/nab-declared-pound-190m-frozen-uk-clean-money-imran-s-counsel-tells-ihc",
-      "summary": "ISLAMABAD - The counsel representing Pakistan Tehreek-e-Insaf (PTI) founder Imran Khan and his wife, Bushra Bibi, argued before the Islamabad High Court (IHC) on Wednesday that the National Accountability Bureau (NAB) had itself declared the &pound;190 million belonging to property tycoon Malik Riaz—which was frozen by Britain’s.",
-      "publisher": "The Nation",
-      "category": "World News",
-      "publishedAt": "2026-12-02T20:44:00.000Z",
-      "image": "https://www.nation.com.pk/epaper_image/medium/2026-12-03/Lahore/epaper_img_1796263503.jpg",
-      "regions": [
-        "PK",
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "German FM to arrive in Islamabad on Dec 6",
-      "url": "https://www.nation.com.pk/03-Dec-2026/german-fm-arrive-islamabad-dec-6",
-      "summary": "ISLAMABAD - Germany’s Foreign Minister Dr Johann Wadephul is scheduled to arrive in Islamabad on December 6 for a two-day official visit aimed at strengthening bilateral relations, expanding economic cooperation, and exchanging views on regional and global developments as Pakistan and Germany celebrate 75 years of diplomatic.",
-      "publisher": "The Nation",
-      "category": "World News",
-      "publishedAt": "2026-12-02T20:43:00.000Z",
-      "image": "https://www.nation.com.pk/epaper_image/medium/2026-12-03/Lahore/epaper_img_1796263503.jpg",
-      "regions": [
-        "PK",
-        "GLOBAL"
-      ],
-      "subcategory": "World Affairs"
-    },
-    {
-      "title": "Six ANF men martyred, 16 terrorists killed in Balochistan operations: ISPR",
-      "url": "https://www.nation.com.pk/03-Dec-2026/six-anf-men-martyred-16-terrorists-killed-balochistan-operations-ispr",
-      "summary": "ISLAMABAD - Security forces have killed 16 terrorists belonging to the Indian proxy Fitna al Hindustan during multiple intelligence-based operations (IBOs) across Balochistan’s Chaghi, Kalat, and Washuk districts since November 29, while six Anti-Narcotics Force (ANF) personnel laid down their lives in an ambush in Washuk, the Inter-Services.",
-      "publisher": "The Nation",
-      "category": "World News",
-      "publishedAt": "2026-12-02T20:42:00.000Z",
-      "image": "https://www.nation.com.pk/epaper_image/medium/2026-12-03/Lahore/epaper_img_1796263503.jpg",
-      "regions": [
-        "PK",
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Aurangzeb arrives in Washington for talks with IMF, US Treasury officials",
-      "url": "https://www.nation.com.pk/03-Dec-2026/aurangzeb-arrives-washington-talks-imf-us-treasury-officials",
-      "summary": "Islamabad - Finance Minister Muhammad Aurangzeb arrived in the US capital on Wednesday for a series of bilateral and multilateral meetings with senior American officials and the leadership of the International Monetary Fund (IMF).",
-      "publisher": "The Nation",
-      "category": "World News",
-      "publishedAt": "2026-12-02T20:42:00.000Z",
-      "image": "https://www.nation.com.pk/epaper_image/medium/2026-12-03/Lahore/epaper_img_1796263503.jpg",
-      "regions": [
-        "PK",
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Punjab notifies winter holidays for schools from Dec 24",
-      "url": "https://www.nation.com.pk/03-Dec-2026/punjab-notifies-winter-holidays-schools-dec-24",
-      "summary": "LAHORE - The Punjab government on Wednesday issued an official notification announcing winter vacations for all public and private schools across the province starting Thursday, December 24.",
-      "publisher": "The Nation",
-      "category": "World News",
-      "publishedAt": "2026-12-02T20:41:00.000Z",
-      "image": "https://www.nation.com.pk/epaper_image/medium/2026-12-03/Lahore/epaper_img_1796263503.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": "Politics"
-    },
-    {
-      "title": "Three schoolchildren martyred in Bannu roadside blast",
-      "url": "https://www.nation.com.pk/03-Dec-2026/three-schoolchildren-martyred-bannu-roadside-blast",
-      "summary": "BANNU - At least three schoolchildren and a rickshaw driver were killed and more than a dozen others—mostly students—were injured on Wednesday when a roadside improvised explosive device (IED) detonated on the Bannu-Miranshah Road in Khyber Pakhtunkhwa’s Bannu district.",
-      "publisher": "The Nation",
-      "category": "World News",
-      "publishedAt": "2026-12-02T20:41:00.000Z",
-      "image": "https://www.nation.com.pk/epaper_image/medium/2026-12-03/Lahore/epaper_img_1796263503.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Bungie finally adds safe pockets to Marathon's extraction mode, but only if you play Rook",
-      "url": "https://www.pcgamer.com/games/fps/bungie-finally-adds-safe-pockets-to-marathons-extraction-mode-but-only-if-you-play-rook/",
-      "summary": "Extraction will \"still be the fastest way to get rich\" in Marathon after Symbiosis update.",
-      "publisher": "PC Gamer",
-      "category": "Gaming",
-      "publishedAt": "2026-12-02T20:30:15.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/pP7o5Hxg8SXqCBNXL74x2c-1920-80.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "The cozy game launches in December are sparse but there are several DLCs for games I already love",
-      "url": "https://www.pcgamer.com/games/new-cozy-games-december-2026/",
-      "summary": "Honestly, I could stand to spend this month catching up on my backlog anyhow.",
-      "publisher": "PC Gamer",
-      "category": "Gaming",
-      "publishedAt": "2026-12-02T20:19:40.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/pCgiyR3Kyn8QbUBnHuWRj6-1920-80.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Game Releases"
-    },
-    {
-      "title": "Liverpool offer Mac Allister new deal - Thursday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqm2l1rlgkpwo",
-      "summary": "Liverpool offer Alexis Mac Allister a new deal, AC Milan are ready to make a bid for Real Madrid's Endrick, plus more.",
-      "publisher": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-02T20:16:50.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/7224/live/16d37060-ee86-11f1-a094-5fdc692f3e33.png",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Football"
-    },
-    {
-      "title": "Twitch CEO Dan Clancy is stepping down",
-      "url": "https://www.pcgamer.com/hardware/streaming/twitch-ceo-dan-clancy-is-stepping-down/",
-      "summary": "The executive says he will keep streaming on the site while exploring issues related to \"the role technology plays in our society and how people connect.\"",
-      "publisher": "PC Gamer",
-      "category": "Technology",
-      "publishedAt": "2026-12-02T19:02:09.000Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/7X22t5JdfdjLDvvptckum4-1920-80.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Brit Awards spotlights next big stars with Critics' Choice nominees",
-      "url": "https://www.bbc.co.uk/news/articles/cvde164y7ypjo",
-      "summary": "Three artists have been shortlisted for the award which showcases up-and-coming talent.",
-      "publisher": "BBC Entertainment & Arts",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-02T18:51:26.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4ffe/live/e03059a0-ee77-11f1-b90e-97940d1d4fba.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "China clamps down on vulgarity in booming microdrama sector",
-      "url": "https://arynews.tv/china-clamps-down-on-vulgarity-in-booming-microdrama-sector",
-      "summary": "China clamps down on vulgarity in booming microdrama sector",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-12-02T18:09:41.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/FotoJet-2-1.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Minister of State for Finance reviews progress on Cashless Pakistan initiative",
-      "url": "https://arynews.tv/minister-of-state-for-finance-reviews-progress-on-cashless-pakistan-initiative",
-      "summary": "Minister of State for Finance reviews progress on Cashless Pakistan initiative",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-12-02T18:07:37.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/FotoJet-1-1.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": "Politics"
-    },
-    {
-      "title": "Michael Sheen to play King Henry VIII in new drama series",
-      "url": "https://www.bbc.co.uk/news/articles/cvkg5990k5w5o",
-      "summary": "Sheen is known for playing real-life roles, from Andrew Mountbatten-Windsor to ex-PM Tony Blair.",
-      "publisher": "BBC Entertainment & Arts",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-02T18:01:27.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/624a/live/2cdf91c0-ee5b-11f1-b874-cd6f22e3a956.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "TV Shows"
     }
   ]
 }
