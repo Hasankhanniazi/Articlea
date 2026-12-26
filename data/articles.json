@@ -1,6 +1,201 @@
 {
-  "updatedAt": "2026-12-25T21:32:29.778Z",
+  "updatedAt": "2026-12-26T01:41:33.252Z",
   "articles": [
+    {
+      "title": "Dolph Lundgren's The Raid Meets Extraction Action Thriller With 100% RT Is a Netflix Hit",
+      "url": "https://www.cbr.com/one-last-shot-netflix-streaming-success-december-2026/",
+      "summary": "The third and final movie in this action trilogy is rising in the Netflix charts.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-26T01:30:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/mcdonsh_ec010-1.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "TV Shows"
+    },
+    {
+      "title": "Say Hello to the Next 5 Big Fantasy Books",
+      "url": "https://www.cbr.com/biggest-upcoming-fantasy-books-2027-list/",
+      "summary": "2027 is almost here, and so are the biggest upcoming fantasy books.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-26T01:30:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/by-13.jpeg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Animal Crossing Meets Pokémon in New Cozy Game You Can Try for Free",
+      "url": "https://www.cbr.com/animal-crossing-meets-pokemon-sanctuary-of-small-things/",
+      "summary": "Forget Pokémon Pokopia, this game feels more like Animal Crossing and Pokémon, and right now you can check it out for free.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-26T01:30:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/sanctuary-of-small-things-feature-image.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Anime"
+    },
+    {
+      "title": "Yu Yu Hakusho Officially Returns With a Brand-New Story for Its Original '90s Anime Cast",
+      "url": "https://www.cbr.com/yu-yu-hakusho-burning-spirit-release/",
+      "summary": "Yu Yu Hakusho's latest release is tentatively listed for March 2027.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-26T01:25:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/04/the-main-cast-of-yu-yu-hakusho-smile-and-pose-for-a-photo.png",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Anime"
+    },
+    {
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+      "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+      "publisher": "BBC World News",
+      "category": "World News",
+      "publishedAt": "2026-12-26T01:15:47.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Conflicts"
+    },
+    {
+      "title": "5 Anime Series Where the Hero's Mentor Becomes the Villain",
+      "url": "https://www.cbr.com/anime-mentor-villain-turn-list/",
+      "summary": "In anime like Chainsaw Man, characters like Makima who appear to be mentors eventually reveal themselves as villains.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-26T01:15:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/makima-chainsaw-man-1.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Anime"
+    },
+    {
+      "title": "23 Years Later, This Frank Miller Quote About Superhero Romance Is Still True Today",
+      "url": "https://www.cbr.com/frank-miller-superhero-romance-quote-relevancy/",
+      "summary": "Back in 2003, Frank Miller had a very interesting take on superhero romance.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-26T01:00:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2022/08/948d95b654ef70d5e5cf1b2ae5cf16da.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Comics"
+    },
+    {
+      "title": "10 Lesser-Known PS2 Games That Deserve a Second Look",
+      "url": "https://www.cbr.com/underrated-ps2-games-list/",
+      "summary": "PS2 games like Shadow Hearts are 10/10 masterpieces but never get the credit they deserve.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-26T01:00:12.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/shadow-hearts-on-the-ps2.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": null
+    },
+    {
+      "title": "Anime Series With Over 100 Episodes That Are 10/10, No Notes",
+      "url": "https://www.cbr.com/anime-series-over-100-episodes-perfect-no-notes/",
+      "summary": "Maintaining excellence across hundreds of episodes is a remarkable achievement that these long-running anime make look easy.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-26T00:45:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/10/gintama-s-sadaharu-kagura-gintoki-and-shinpachi-walking-down-the-street.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Anime"
+    },
+    {
+      "title": "Clint Eastwood's 102-Minute Action Thriller Masterpiece Is a Streaming Hit 55 Years Later",
+      "url": "https://www.cbr.com/clint-eastwood-dirty-harry/",
+      "summary": "The timing isn't coincidental, but the hit action thriller often returned to the charts.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-26T00:30:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/10/unbreakable-5.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "TV Shows"
+    },
+    {
+      "title": "The Movie That Launched One of Hollywood's Biggest Post-Apocalyptic Franchises Is Coming to Peacock",
+      "url": "https://www.cbr.com/mad-max-launched-hollywood-apocalyptic-franchise-peacock-streaming/",
+      "summary": "It's an absolute classic that spawned a total of four other films, and it's on the way to Peacock.",
+      "publisher": "Comic Book Resources",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-26T00:15:11.000Z",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/mel-gibson-in-mad-max-beyond-thunderdome.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Movies"
+    },
+    {
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo",
+      "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+      "publisher": "BBC Technology",
+      "category": "Technology",
+      "publishedAt": "2026-12-26T00:15:05.000Z",
+      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Artificial Intelligence"
+    },
+    {
+      "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+      "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+      "summary": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a Russian cruise missile. “While ‌Finland’s air force safely and successfully intercepted",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-25T22:54:57.000Z",
+      "image": "https://i.guim.co.uk/img/media/26eda609d8ab78542c224729eec2679aac512315/110_0_1000_800/master/1000.jpg?width=140&quality=85&auto=format&fit=max&s=0330622dcee848ace042035bd27aa029",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Conflicts"
+    },
+    {
+      "title": "Seven Seas Licenses A Big Rabbit Has Taken a Liking to Me?! Manga, 17 More Titles",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-25/seven-seas-licenses-a-big-rabbit-has-taken-a-liking-to-me-manga-17-more-titles/.244636",
+      "summary": "Volume 1 ships in November 2027",
+      "publisher": "Anime News Network",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-25T21:55:34.000Z",
+      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gF8/cms/news.10/244636/big-rabbit-m1-coverfront-jpn.jpg",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Manga"
+    },
+    {
+      "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+      "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+      "summary": "First of three truces over holiday period largely holds but Moscow rejects calls for extension A truce between Russia and Ukraine ended on Friday evening without reports of major strikes, although both sides accused each other of violating the ceasefire. Russia rejected Ukrainian and European calls for the truce to be extended. Continue reading...",
+      "publisher": "The Guardian",
+      "category": "World News",
+      "publishedAt": "2026-12-25T21:54:32.000Z",
+      "image": "https://i.guim.co.uk/img/media/85c261800d41cbc392c2a449ba348b02f0f92672/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=a88420fa7ebf86e66964e4354dc03739",
+      "regions": [
+        "GLOBAL"
+      ],
+      "subcategory": "Conflicts"
+    },
     {
       "title": "Dwayne Johnson's $962M Action-Adventure Is a Streaming Hit Just 1 Day Before Sequel",
       "url": "https://www.cbr.com/dwayne-johnson-jumanji-welcome-to-the-jungle-disney-plus-success-december-2026/",
@@ -52,19 +247,6 @@
         "GLOBAL"
       ],
       "subcategory": null
-    },
-    {
-      "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
-      "summary": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
-      "publisher": "BBC World News",
-      "category": "World News",
-      "publishedAt": "2026-12-25T21:14:34.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Conflicts"
     },
     {
       "title": "Bruce Willis' wife calls for US dementia registry",
@@ -1352,19 +1534,6 @@
         "GLOBAL"
       ],
       "subcategory": "PC Gaming"
-    },
-    {
-      "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
-      "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-      "summary": "Moscow and Kyiv accuse each other of breaches but first of three ceasefires over holiday period largely holding Russian attacks on Ukraine have killed two people and wounded eight more as Moscow and Kyiv continue to accuse each other of violating the first in a series of 48-hour ceasefire agreements planned for the Christmas and new year period. The first of",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "publishedAt": "2026-12-25T11:58:39.000Z",
-      "image": "https://i.guim.co.uk/img/media/85c261800d41cbc392c2a449ba348b02f0f92672/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=a88420fa7ebf86e66964e4354dc03739",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
     },
     {
       "title": "NASA Curiosity rover sets longest-operating Mars mission record",
@@ -65018,176 +65187,6 @@
         "PK"
       ],
       "subcategory": null
-    },
-    {
-      "title": "The unexpected and surprising details in the 958-page Man City document",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o",
-      "summary": "The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details.",
-      "publisher": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-07T18:37:10.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/2538/live/75119ab0-f266-11f1-96a0-edd3735fea89.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Football"
-    },
-    {
-      "title": "Pakistan offers condolences to Australia and South Africa over Reko Diq attack victims",
-      "url": "https://arynews.tv/pakistan-offers-condolences-to-australia-and-south-africa-over-reko-diq-attack-victims",
-      "summary": "Pakistan offers condolences to Australia and South Africa over Reko Diq attack victims",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-12-07T18:32:39.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/Pakistan-condolence.jpg",
-      "regions": [
-        "PK",
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Belgian woman who killed her husband escapes prison by swapping clothes with daughter",
-      "url": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter",
-      "summary": "Investigation launched as police search for Jessica Lancini, 44, who escaped Haren prison in Brussels on Sunday An investigation has been launched after a woman serving 30 years for the murder of her husband escaped a prison in Belgium by swapping clothes with her daughter. Jessica Lancini, 44, escaped from Haren prison in north Brussels on Sunday by changin",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "publishedAt": "2026-12-07T18:30:23.000Z",
-      "image": "https://i.guim.co.uk/img/media/35c9e0f4b901440ecbaaabaa099f9085eef52525/637_0_561_449/master/561.jpg?width=140&quality=85&auto=format&fit=max&s=bdf0f5c6bf20712bd30e595d21a5fb1a",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "World Affairs"
-    },
-    {
-      "title": "A Certain Dark Item ‒ Episodes 8-9",
-      "url": "https://www.animenewsnetwork.com/review/a-certain-dark-item/episodes-8-9/.244540",
-      "summary": "Just like with Mugino, Enemy ITEM underestimates Choubi—and it's a mistake that may cost them everything.",
-      "publisher": "Anime News Network",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-07T18:30:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHC/cms/episode-review.5/244540/dark-item-08-09.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Kilmarnock appoint ex-Hibs boss Gray as manager",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckdd1qp7q23jo",
-      "summary": "Kilmarnock appoint David Gray as their new manager, three months on from his sacking as Hibernian head coach.",
-      "publisher": "BBC Sport",
-      "category": "Sports",
-      "publishedAt": "2026-12-07T18:23:54.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/48e4/live/f52dca30-f26a-11f1-a094-5fdc692f3e33.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Football"
-    },
-    {
-      "title": "Vincent Bollore slapped by man over Michel Rocard dispute",
-      "url": "https://arynews.tv/vincent-bollore-slapped-by-man-over-michel-rocard-dispute",
-      "summary": "Vincent Bollore slapped by man over Michel Rocard dispute",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-12-07T18:21:50.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/FotoJet-32.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Dame Prue Leith says Welsh cakes dish was the worst thing she has judged on TV",
-      "url": "https://www.bbc.co.uk/news/articles/crgj30z11l51o",
-      "summary": "The Great British Bake Off judge says chef Angela Hartnett agreed the pudding was \"a dreadful idea\".",
-      "publisher": "BBC Entertainment & Arts",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-07T18:18:45.000Z",
-      "image": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/8645/live/ed9183a0-f253-11f1-ab47-41c52e61b6df.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "TV Shows"
-    },
-    {
-      "title": "K Manga Adds The Academy's Strongest Healer Manga",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-07/k-manga-adds-the-academy-strongest-healer-manga/.244528",
-      "summary": "Series launched on April 18",
-      "publisher": "Anime News Network",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-07T18:15:00.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gS6/cms/news.10/244528/hyl3urrakaamusi.jpg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Manga"
-    },
-    {
-      "title": "Free Fire: Daybreak Anime Reveals Main Cast",
-      "url": "https://www.animenewsnetwork.com/news/2026-12-07/free-fire-daybreak-anime-reveals-main-cast/.244559",
-      "summary": "Kana Ichinose, Karin Nanao, Seiichiro Yamashita star in April 2027 anime",
-      "publisher": "Anime News Network",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-07T18:14:56.000Z",
-      "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKC/cms/news.9/239972/free-fire-daybreak.jfif.jpeg",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Anime"
-    },
-    {
-      "title": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales – as it happened",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
-      "summary": "Ukrainian president warned Russia wants to ‘destroy’ Britain’s financial markets ahead of his meeting at No 10 Zelenskyy said Ukraine has not let its moral standards slip in the way Russia had during the war. He said: We have not become the dragon in our fight against the dragon. Our drones do not hunt children. It is very important that Britain has taken up",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "publishedAt": "2026-12-07T18:12:00.000Z",
-      "image": "https://i.guim.co.uk/img/media/2d9ddc5043d966732c341275cd04a2db4aa3944c/1006_1190_4958_3966/master/4958.jpg?width=140&quality=85&auto=format&fit=max&s=94261db1fdc574634132dff4d87811e6",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Politics"
-    },
-    {
-      "title": "Elon Musk’s Tesla and SpaceX end merger talks",
-      "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks",
-      "summary": "Carmaker reveals valuation was a sticking point as it says tech companies were ‘unable to reach agreement’ The billionaire Elon Musk’s Tesla and SpaceX ventures have abruptly abandoned talks about a mooted mega merger that would have created one of the world’s biggest companies. In a filing to the US stock exchange on Monday, Tesla said both companies had be",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "publishedAt": "2026-12-07T18:08:42.000Z",
-      "image": "https://i.guim.co.uk/img/media/5ab2cb0916af2221f2996062a3e1b0ff434e3958/917_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=3f159849b7bbe357d76f85f5eb830df0",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Business"
-    },
-    {
-      "title": "How a blocked drain and delayed slope work led to the Shap train derailment in Cumbria",
-      "url": "https://arynews.tv/how-a-blocked-drain-and-delayed-slope-work-led-to-the-shap-train-derailment-in-cumbria",
-      "summary": "How a blocked drain and delayed slope work led to the Shap train derailment in Cumbria",
-      "publisher": "ARY News",
-      "category": "World News",
-      "publishedAt": "2026-12-07T18:07:51.000Z",
-      "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/Shap-train-derailment.jpg",
-      "regions": [
-        "PK"
-      ],
-      "subcategory": null
-    },
-    {
-      "title": "Severe weather in Gaza damages more than 100,000 tents sheltering displaced Palestinians",
-      "url": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents",
-      "summary": "Hundreds of thousands affected as local authorities declare more than 1,000 camps disaster areas Gaza has been hit by the most severe weather yet this winter, with high winds and heavy rain flooding or damaging the homes of hundreds of thousands of displaced Palestinians. Local authorities have declared more than 1,000 displacement sites disaster areas, with",
-      "publisher": "The Guardian",
-      "category": "World News",
-      "publishedAt": "2026-12-07T18:07:21.000Z",
-      "image": "https://i.guim.co.uk/img/media/99e1233375f4889725444592e94ed5b46938893e/560_0_5600_4480/master/5600.jpg?width=140&quality=85&auto=format&fit=max&s=10ea67707e530ae7142daca5c79a9ff5",
-      "regions": [
-        "GLOBAL"
-      ],
-      "subcategory": "Environment"
     }
   ]
 }
